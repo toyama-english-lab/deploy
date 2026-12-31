@@ -1,0 +1,7432 @@
+﻿[
+    {
+        "image":  "A.png",
+        "word":  "A",
+        "audio":  "audio/A.mp3"
+    },
+    {
+        "image":  "accident (1).gif",
+        "word":  "accident",
+        "audio":  "audio/accident.mp3"
+    },
+    {
+        "image":  "accident.gif",
+        "word":  "accident",
+        "audio":  "audio/accident.mp3"
+    },
+    {
+        "image":  "accordion.gif",
+        "word":  "accordion",
+        "audio":  "audio/accordion.mp3"
+    },
+    {
+        "image":  "acorn.jpg",
+        "word":  "acorn",
+        "audio":  "audio/acorn.mp3"
+    },
+    {
+        "image":  "airplane.webp",
+        "word":  "airplane",
+        "audio":  "audio/airplane.mp3"
+    },
+    {
+        "image":  "alarm clock.gif",
+        "word":  "alarm clock",
+        "audio":  "audio/alarm clock.mp3"
+    },
+    {
+        "image":  "alien.png",
+        "word":  "alien",
+        "audio":  "audio/alien.mp3"
+    },
+    {
+        "image":  "aligator.jpg",
+        "word":  "aligator",
+        "audio":  "audio/aligator.mp3"
+    },
+    {
+        "image":  "anchor.webp",
+        "word":  "anchor",
+        "audio":  "audio/anchor.mp3"
+    },
+    {
+        "image":  "angry.gif",
+        "word":  "angry",
+        "audio":  "audio/angry.mp3"
+    },
+    {
+        "image":  "angry.jpg",
+        "word":  "angry",
+        "audio":  "audio/angry.mp3"
+    },
+    {
+        "image":  "angry.png",
+        "word":  "angry",
+        "audio":  "audio/angry.mp3"
+    },
+    {
+        "image":  "ant.jpg",
+        "word":  "ant",
+        "audio":  "audio/ant.mp3"
+    },
+    {
+        "image":  "ant.png",
+        "word":  "ant",
+        "audio":  "audio/ant.mp3"
+    },
+    {
+        "image":  "apple.jpeg",
+        "word":  "apple",
+        "audio":  "audio/apple.mp3"
+    },
+    {
+        "image":  "apple.png",
+        "word":  "apple",
+        "audio":  "audio/apple.mp3"
+    },
+    {
+        "image":  "apple.webp",
+        "word":  "apple",
+        "audio":  "audio/apple.mp3"
+    },
+    {
+        "image":  "arm.jpg",
+        "word":  "arm",
+        "audio":  "audio/arm.mp3"
+    },
+    {
+        "image":  "arm.png",
+        "word":  "arm",
+        "audio":  "audio/arm.mp3"
+    },
+    {
+        "image":  "artist.jpg",
+        "word":  "artist",
+        "audio":  "audio/artist.mp3"
+    },
+    {
+        "image":  "artist.png",
+        "word":  "artist",
+        "audio":  "audio/artist.mp3"
+    },
+    {
+        "image":  "ash.webp",
+        "word":  "ash",
+        "audio":  "audio/ash.mp3"
+    },
+    {
+        "image":  "autumn.webp",
+        "word":  "autumn",
+        "audio":  "audio/autumn.mp3"
+    },
+    {
+        "image":  "avocados.jpg",
+        "word":  "avocados",
+        "audio":  "audio/avocados.mp3"
+    },
+    {
+        "image":  "axe(2).png",
+        "word":  "axe",
+        "audio":  "audio/axe.mp3"
+    },
+    {
+        "image":  "axe.png",
+        "word":  "axe",
+        "audio":  "audio/axe.mp3"
+    },
+    {
+        "image":  "b.png",
+        "word":  "b",
+        "audio":  "audio/b.mp3"
+    },
+    {
+        "image":  "baby.jpg",
+        "word":  "baby",
+        "audio":  "audio/baby.mp3"
+    },
+    {
+        "image":  "backpack.PNG",
+        "word":  "backpack",
+        "audio":  "audio/backpack.mp3"
+    },
+    {
+        "image":  "bad teeth.jpg",
+        "word":  "bad teeth",
+        "audio":  "audio/bad teeth.mp3"
+    },
+    {
+        "image":  "bag.jpg",
+        "word":  "bag",
+        "audio":  "audio/bag.mp3"
+    },
+    {
+        "image":  "bald.png",
+        "word":  "bald",
+        "audio":  "audio/bald.mp3"
+    },
+    {
+        "image":  "balloon.JPG",
+        "word":  "balloon",
+        "audio":  "audio/balloon.mp3"
+    },
+    {
+        "image":  "balloon.png",
+        "word":  "balloon",
+        "audio":  "audio/balloon.mp3"
+    },
+    {
+        "image":  "balloons.webp",
+        "word":  "balloons",
+        "audio":  "audio/balloons.mp3"
+    },
+    {
+        "image":  "banana (2).PNG",
+        "word":  "banana",
+        "audio":  "audio/banana.mp3"
+    },
+    {
+        "image":  "banana(1).webp",
+        "word":  "banana",
+        "audio":  "audio/banana.mp3"
+    },
+    {
+        "image":  "banana(2).jpg",
+        "word":  "banana",
+        "audio":  "audio/banana.mp3"
+    },
+    {
+        "image":  "banana.jpg",
+        "word":  "banana",
+        "audio":  "audio/banana.mp3"
+    },
+    {
+        "image":  "banana.png",
+        "word":  "banana",
+        "audio":  "audio/banana.mp3"
+    },
+    {
+        "image":  "barista(1).webp",
+        "word":  "barista",
+        "audio":  "audio/barista.mp3"
+    },
+    {
+        "image":  "barista.webp",
+        "word":  "barista",
+        "audio":  "audio/barista.mp3"
+    },
+    {
+        "image":  "barrel.webp",
+        "word":  "barrel",
+        "audio":  "audio/barrel.mp3"
+    },
+    {
+        "image":  "barrier.gif",
+        "word":  "barrier",
+        "audio":  "audio/barrier.mp3"
+    },
+    {
+        "image":  "baseball (1).gif",
+        "word":  "baseball",
+        "audio":  "audio/baseball.mp3"
+    },
+    {
+        "image":  "baseball.jpg",
+        "word":  "baseball",
+        "audio":  "audio/baseball.mp3"
+    },
+    {
+        "image":  "basket.jpg",
+        "word":  "basket",
+        "audio":  "audio/basket.mp3"
+    },
+    {
+        "image":  "basket.png",
+        "word":  "basket",
+        "audio":  "audio/basket.mp3"
+    },
+    {
+        "image":  "basketball.jpg",
+        "word":  "basketball",
+        "audio":  "audio/basketball.mp3"
+    },
+    {
+        "image":  "basketball.png",
+        "word":  "basketball",
+        "audio":  "audio/basketball.mp3"
+    },
+    {
+        "image":  "bat (2).jpg",
+        "word":  "bat",
+        "audio":  "audio/bat.mp3"
+    },
+    {
+        "image":  "bat.gif",
+        "word":  "bat",
+        "audio":  "audio/bat.mp3"
+    },
+    {
+        "image":  "bat.jpg",
+        "word":  "bat",
+        "audio":  "audio/bat.mp3"
+    },
+    {
+        "image":  "bat.png",
+        "word":  "bat",
+        "audio":  "audio/bat.mp3"
+    },
+    {
+        "image":  "bat.webp",
+        "word":  "bat",
+        "audio":  "audio/bat.mp3"
+    },
+    {
+        "image":  "bath.jpg",
+        "word":  "bath",
+        "audio":  "audio/bath.mp3"
+    },
+    {
+        "image":  "BBQ.png",
+        "word":  "BBQ",
+        "audio":  "audio/BBQ.mp3"
+    },
+    {
+        "image":  "beach.jpg",
+        "word":  "beach",
+        "audio":  "audio/beach.mp3"
+    },
+    {
+        "image":  "beach.webp",
+        "word":  "beach",
+        "audio":  "audio/beach.mp3"
+    },
+    {
+        "image":  "beans.jpg",
+        "word":  "beans",
+        "audio":  "audio/beans.mp3"
+    },
+    {
+        "image":  "bear(3).jpg",
+        "word":  "bear",
+        "audio":  "audio/bear.mp3"
+    },
+    {
+        "image":  "bear.JPG",
+        "word":  "bear",
+        "audio":  "audio/bear.mp3"
+    },
+    {
+        "image":  "bear.png",
+        "word":  "bear",
+        "audio":  "audio/bear.mp3"
+    },
+    {
+        "image":  "beard hair.gif",
+        "word":  "beard hair",
+        "audio":  "audio/beard hair.mp3"
+    },
+    {
+        "image":  "beaver(1).jpeg",
+        "word":  "beaver",
+        "audio":  "audio/beaver.mp3"
+    },
+    {
+        "image":  "beaver.jpg",
+        "word":  "beaver",
+        "audio":  "audio/beaver.mp3"
+    },
+    {
+        "image":  "beaver.png",
+        "word":  "beaver",
+        "audio":  "audio/beaver.mp3"
+    },
+    {
+        "image":  "bed.jpg",
+        "word":  "bed",
+        "audio":  "audio/bed.mp3"
+    },
+    {
+        "image":  "bed.png",
+        "word":  "bed",
+        "audio":  "audio/bed.mp3"
+    },
+    {
+        "image":  "bee keeper.jpeg",
+        "word":  "bee keeper",
+        "audio":  "audio/bee keeper.mp3"
+    },
+    {
+        "image":  "bee(1).jpg",
+        "word":  "bee",
+        "audio":  "audio/bee.mp3"
+    },
+    {
+        "image":  "bee(2).webp",
+        "word":  "bee",
+        "audio":  "audio/bee.mp3"
+    },
+    {
+        "image":  "bee(3).webp",
+        "word":  "bee",
+        "audio":  "audio/bee.mp3"
+    },
+    {
+        "image":  "bee(45).jpg",
+        "word":  "bee",
+        "audio":  "audio/bee.mp3"
+    },
+    {
+        "image":  "bee.gif",
+        "word":  "bee",
+        "audio":  "audio/bee.mp3"
+    },
+    {
+        "image":  "bee.webp",
+        "word":  "bee",
+        "audio":  "audio/bee.mp3"
+    },
+    {
+        "image":  "beef.webp",
+        "word":  "beef",
+        "audio":  "audio/beef.mp3"
+    },
+    {
+        "image":  "beetle.png",
+        "word":  "beetle",
+        "audio":  "audio/beetle.mp3"
+    },
+    {
+        "image":  "bell.jpg",
+        "word":  "bell",
+        "audio":  "audio/bell.mp3"
+    },
+    {
+        "image":  "bell.png",
+        "word":  "bell",
+        "audio":  "audio/bell.mp3"
+    },
+    {
+        "image":  "belly.JPG",
+        "word":  "belly",
+        "audio":  "audio/belly.mp3"
+    },
+    {
+        "image":  "bench.webp",
+        "word":  "bench",
+        "audio":  "audio/bench.mp3"
+    },
+    {
+        "image":  "bend(1).gif",
+        "word":  "bend",
+        "audio":  "audio/bend.mp3"
+    },
+    {
+        "image":  "bend.gif",
+        "word":  "bend",
+        "audio":  "audio/bend.mp3"
+    },
+    {
+        "image":  "big drum.webp",
+        "word":  "big drum",
+        "audio":  "audio/big drum.mp3"
+    },
+    {
+        "image":  "big.jpg",
+        "word":  "big",
+        "audio":  "audio/big.mp3"
+    },
+    {
+        "image":  "bigh mouth.gif",
+        "word":  "bigh mouth",
+        "audio":  "audio/bigh mouth.mp3"
+    },
+    {
+        "image":  "bike(1).webp",
+        "word":  "bike",
+        "audio":  "audio/bike.mp3"
+    },
+    {
+        "image":  "bike.webp",
+        "word":  "bike",
+        "audio":  "audio/bike.mp3"
+    },
+    {
+        "image":  "binoculars.jpg",
+        "word":  "binoculars",
+        "audio":  "audio/binoculars.mp3"
+    },
+    {
+        "image":  "bird.jpg",
+        "word":  "bird",
+        "audio":  "audio/bird.mp3"
+    },
+    {
+        "image":  "bird.png",
+        "word":  "bird",
+        "audio":  "audio/bird.mp3"
+    },
+    {
+        "image":  "birthday cake.png",
+        "word":  "birthday cake",
+        "audio":  "audio/birthday cake.mp3"
+    },
+    {
+        "image":  "biscuit.jpg",
+        "word":  "biscuit",
+        "audio":  "audio/biscuit.mp3"
+    },
+    {
+        "image":  "black hole.jpg",
+        "word":  "black hole",
+        "audio":  "audio/black hole.mp3"
+    },
+    {
+        "image":  "blanket.jpg",
+        "word":  "blanket",
+        "audio":  "audio/blanket.mp3"
+    },
+    {
+        "image":  "blinking.gif",
+        "word":  "blinking",
+        "audio":  "audio/blinking.mp3"
+    },
+    {
+        "image":  "blow your nose.gif",
+        "word":  "blow your nose",
+        "audio":  "audio/blow your nose.mp3"
+    },
+    {
+        "image":  "blowing bubbles.gif",
+        "word":  "blowing bubbles",
+        "audio":  "audio/blowing bubbles.mp3"
+    },
+    {
+        "image":  "blueberries.png",
+        "word":  "blueberries",
+        "audio":  "audio/blueberries.mp3"
+    },
+    {
+        "image":  "blueberry.jpeg",
+        "word":  "blueberry",
+        "audio":  "audio/blueberry.mp3"
+    },
+    {
+        "image":  "boat on a lake.webp",
+        "word":  "boat on a lake",
+        "audio":  "audio/boat on a lake.mp3"
+    },
+    {
+        "image":  "boiled egg.jpg",
+        "word":  "boiled egg",
+        "audio":  "audio/boiled egg.mp3"
+    },
+    {
+        "image":  "bomb.png",
+        "word":  "bomb",
+        "audio":  "audio/bomb.mp3"
+    },
+    {
+        "image":  "bone.png",
+        "word":  "bone",
+        "audio":  "audio/bone.mp3"
+    },
+    {
+        "image":  "books.jpg",
+        "word":  "books",
+        "audio":  "audio/books.mp3"
+    },
+    {
+        "image":  "boomerang.png",
+        "word":  "boomerang",
+        "audio":  "audio/boomerang.mp3"
+    },
+    {
+        "image":  "bored.gif",
+        "word":  "bored",
+        "audio":  "audio/bored.mp3"
+    },
+    {
+        "image":  "bow(1).gif",
+        "word":  "bow",
+        "audio":  "audio/bow.mp3"
+    },
+    {
+        "image":  "bow.gif",
+        "word":  "bow",
+        "audio":  "audio/bow.mp3"
+    },
+    {
+        "image":  "bowling ball.webp",
+        "word":  "bowling ball",
+        "audio":  "audio/bowling ball.mp3"
+    },
+    {
+        "image":  "bowling pins.jpg",
+        "word":  "bowling pins",
+        "audio":  "audio/bowling pins.mp3"
+    },
+    {
+        "image":  "bowling.png",
+        "word":  "bowling",
+        "audio":  "audio/bowling.mp3"
+    },
+    {
+        "image":  "box.JPG",
+        "word":  "box",
+        "audio":  "audio/box.mp3"
+    },
+    {
+        "image":  "boxing.jpg",
+        "word":  "boxing",
+        "audio":  "audio/boxing.mp3"
+    },
+    {
+        "image":  "boy and girl.jpg",
+        "word":  "boy and girl",
+        "audio":  "audio/boy and girl.mp3"
+    },
+    {
+        "image":  "boy.JPG",
+        "word":  "boy",
+        "audio":  "audio/boy.mp3"
+    },
+    {
+        "image":  "brain (1).webp",
+        "word":  "brain",
+        "audio":  "audio/brain.mp3"
+    },
+    {
+        "image":  "brain.webp",
+        "word":  "brain",
+        "audio":  "audio/brain.mp3"
+    },
+    {
+        "image":  "bread(1).webp",
+        "word":  "bread",
+        "audio":  "audio/bread.mp3"
+    },
+    {
+        "image":  "bread.jpeg",
+        "word":  "bread",
+        "audio":  "audio/bread.mp3"
+    },
+    {
+        "image":  "bread.png",
+        "word":  "bread",
+        "audio":  "audio/bread.mp3"
+    },
+    {
+        "image":  "break.gif",
+        "word":  "break",
+        "audio":  "audio/break.mp3"
+    },
+    {
+        "image":  "breakfast.webp",
+        "word":  "breakfast",
+        "audio":  "audio/breakfast.mp3"
+    },
+    {
+        "image":  "bricks.webp",
+        "word":  "bricks",
+        "audio":  "audio/bricks.mp3"
+    },
+    {
+        "image":  "bride and groom.png",
+        "word":  "bride and groom",
+        "audio":  "audio/bride and groom.mp3"
+    },
+    {
+        "image":  "bride.png",
+        "word":  "bride",
+        "audio":  "audio/bride.mp3"
+    },
+    {
+        "image":  "broccoli.jpg",
+        "word":  "broccoli",
+        "audio":  "audio/broccoli.mp3"
+    },
+    {
+        "image":  "broccoli.png",
+        "word":  "broccoli",
+        "audio":  "audio/broccoli.mp3"
+    },
+    {
+        "image":  "broken.jpg",
+        "word":  "broken",
+        "audio":  "audio/broken.mp3"
+    },
+    {
+        "image":  "brushing hair.gif",
+        "word":  "brushing hair",
+        "audio":  "audio/brushing hair.mp3"
+    },
+    {
+        "image":  "bubble.jpg",
+        "word":  "bubble",
+        "audio":  "audio/bubble.mp3"
+    },
+    {
+        "image":  "bubbles(1).webp",
+        "word":  "bubbles",
+        "audio":  "audio/bubbles.mp3"
+    },
+    {
+        "image":  "bubbles.jpg",
+        "word":  "bubbles",
+        "audio":  "audio/bubbles.mp3"
+    },
+    {
+        "image":  "bubbles.png",
+        "word":  "bubbles",
+        "audio":  "audio/bubbles.mp3"
+    },
+    {
+        "image":  "bucket.png",
+        "word":  "bucket",
+        "audio":  "audio/bucket.mp3"
+    },
+    {
+        "image":  "buffalo.jpg",
+        "word":  "buffalo",
+        "audio":  "audio/buffalo.mp3"
+    },
+    {
+        "image":  "bug.png",
+        "word":  "bug",
+        "audio":  "audio/bug.mp3"
+    },
+    {
+        "image":  "bugs.gif",
+        "word":  "bugs",
+        "audio":  "audio/bugs.mp3"
+    },
+    {
+        "image":  "bugs.jpg",
+        "word":  "bugs",
+        "audio":  "audio/bugs.mp3"
+    },
+    {
+        "image":  "builder.png",
+        "word":  "builder",
+        "audio":  "audio/builder.mp3"
+    },
+    {
+        "image":  "bull.jpg",
+        "word":  "bull",
+        "audio":  "audio/bull.mp3"
+    },
+    {
+        "image":  "bull.png",
+        "word":  "bull",
+        "audio":  "audio/bull.mp3"
+    },
+    {
+        "image":  "bullseye.png",
+        "word":  "bullseye",
+        "audio":  "audio/bullseye.mp3"
+    },
+    {
+        "image":  "buns.jpg",
+        "word":  "buns",
+        "audio":  "audio/buns.mp3"
+    },
+    {
+        "image":  "bus.jpg",
+        "word":  "bus",
+        "audio":  "audio/bus.mp3"
+    },
+    {
+        "image":  "butt.gif",
+        "word":  "butt",
+        "audio":  "audio/butt.mp3"
+    },
+    {
+        "image":  "butterfly.gif",
+        "word":  "butterfly",
+        "audio":  "audio/butterfly.mp3"
+    },
+    {
+        "image":  "butterfly.png",
+        "word":  "butterfly",
+        "audio":  "audio/butterfly.mp3"
+    },
+    {
+        "image":  "bye.gif",
+        "word":  "bye",
+        "audio":  "audio/bye.mp3"
+    },
+    {
+        "image":  "C.png",
+        "word":  "C",
+        "audio":  "audio/C.mp3"
+    },
+    {
+        "image":  "cactus.jpg",
+        "word":  "cactus",
+        "audio":  "audio/cactus.mp3"
+    },
+    {
+        "image":  "cactus.png",
+        "word":  "cactus",
+        "audio":  "audio/cactus.mp3"
+    },
+    {
+        "image":  "cactus.webp",
+        "word":  "cactus",
+        "audio":  "audio/cactus.mp3"
+    },
+    {
+        "image":  "cake(1).webp",
+        "word":  "cake",
+        "audio":  "audio/cake.mp3"
+    },
+    {
+        "image":  "cake.jpg",
+        "word":  "cake",
+        "audio":  "audio/cake.mp3"
+    },
+    {
+        "image":  "calandar.jpg",
+        "word":  "calandar",
+        "audio":  "audio/calandar.mp3"
+    },
+    {
+        "image":  "camel (2).jpg",
+        "word":  "camel",
+        "audio":  "audio/camel.mp3"
+    },
+    {
+        "image":  "camel (2).png",
+        "word":  "camel",
+        "audio":  "audio/camel.mp3"
+    },
+    {
+        "image":  "camel(2).png",
+        "word":  "camel",
+        "audio":  "audio/camel.mp3"
+    },
+    {
+        "image":  "camel.jpg",
+        "word":  "camel",
+        "audio":  "audio/camel.mp3"
+    },
+    {
+        "image":  "camel.png",
+        "word":  "camel",
+        "audio":  "audio/camel.mp3"
+    },
+    {
+        "image":  "cameleon.jpg",
+        "word":  "cameleon",
+        "audio":  "audio/cameleon.mp3"
+    },
+    {
+        "image":  "camera.jpg",
+        "word":  "camera",
+        "audio":  "audio/camera.mp3"
+    },
+    {
+        "image":  "camping.png",
+        "word":  "camping",
+        "audio":  "audio/camping.mp3"
+    },
+    {
+        "image":  "can 2.jpg",
+        "word":  "can",
+        "audio":  "audio/can.mp3"
+    },
+    {
+        "image":  "can.jpg",
+        "word":  "can",
+        "audio":  "audio/can.mp3"
+    },
+    {
+        "image":  "candle.png",
+        "word":  "candle",
+        "audio":  "audio/candle.mp3"
+    },
+    {
+        "image":  "candy.png",
+        "word":  "candy",
+        "audio":  "audio/candy.mp3"
+    },
+    {
+        "image":  "canoe.png",
+        "word":  "canoe",
+        "audio":  "audio/canoe.mp3"
+    },
+    {
+        "image":  "cap.jpg",
+        "word":  "cap",
+        "audio":  "audio/cap.mp3"
+    },
+    {
+        "image":  "cap.png",
+        "word":  "cap",
+        "audio":  "audio/cap.mp3"
+    },
+    {
+        "image":  "capybara.jpg",
+        "word":  "capybara",
+        "audio":  "audio/capybara.mp3"
+    },
+    {
+        "image":  "car.jpg",
+        "word":  "car",
+        "audio":  "audio/car.mp3"
+    },
+    {
+        "image":  "car.webp",
+        "word":  "car",
+        "audio":  "audio/car.mp3"
+    },
+    {
+        "image":  "carrots.jpg",
+        "word":  "carrots",
+        "audio":  "audio/carrots.mp3"
+    },
+    {
+        "image":  "castle.webp",
+        "word":  "castle",
+        "audio":  "audio/castle.mp3"
+    },
+    {
+        "image":  "castle1.webp",
+        "word":  "castle1",
+        "audio":  "audio/castle1.mp3"
+    },
+    {
+        "image":  "cat (2).webp",
+        "word":  "cat",
+        "audio":  "audio/cat.mp3"
+    },
+    {
+        "image":  "cat 3.jpg",
+        "word":  "cat",
+        "audio":  "audio/cat.mp3"
+    },
+    {
+        "image":  "cat(2).webp",
+        "word":  "cat",
+        "audio":  "audio/cat.mp3"
+    },
+    {
+        "image":  "cat.PNG",
+        "word":  "cat",
+        "audio":  "audio/cat.mp3"
+    },
+    {
+        "image":  "cat.webp",
+        "word":  "cat",
+        "audio":  "audio/cat.mp3"
+    },
+    {
+        "image":  "cauliflower.jpg",
+        "word":  "cauliflower",
+        "audio":  "audio/cauliflower.mp3"
+    },
+    {
+        "image":  "chameleon.gif",
+        "word":  "chameleon",
+        "audio":  "audio/chameleon.mp3"
+    },
+    {
+        "image":  "cheers.gif",
+        "word":  "cheers",
+        "audio":  "audio/cheers.mp3"
+    },
+    {
+        "image":  "cheese.jpg",
+        "word":  "cheese",
+        "audio":  "audio/cheese.mp3"
+    },
+    {
+        "image":  "cheese.png",
+        "word":  "cheese",
+        "audio":  "audio/cheese.mp3"
+    },
+    {
+        "image":  "cheese.webp",
+        "word":  "cheese",
+        "audio":  "audio/cheese.mp3"
+    },
+    {
+        "image":  "cheetah.jpg",
+        "word":  "cheetah",
+        "audio":  "audio/cheetah.mp3"
+    },
+    {
+        "image":  "chef.webp",
+        "word":  "chef",
+        "audio":  "audio/chef.mp3"
+    },
+    {
+        "image":  "cherry.png",
+        "word":  "cherry",
+        "audio":  "audio/cherry.mp3"
+    },
+    {
+        "image":  "chess.webp",
+        "word":  "chess",
+        "audio":  "audio/chess.mp3"
+    },
+    {
+        "image":  "chew.gif",
+        "word":  "chew",
+        "audio":  "audio/chew.mp3"
+    },
+    {
+        "image":  "chewing.gif",
+        "word":  "chewing",
+        "audio":  "audio/chewing.mp3"
+    },
+    {
+        "image":  "chicken (2).jpg",
+        "word":  "chicken",
+        "audio":  "audio/chicken.mp3"
+    },
+    {
+        "image":  "chicken (2).png",
+        "word":  "chicken",
+        "audio":  "audio/chicken.mp3"
+    },
+    {
+        "image":  "chicken(1).png",
+        "word":  "chicken",
+        "audio":  "audio/chicken.mp3"
+    },
+    {
+        "image":  "chicken(3).jpg",
+        "word":  "chicken",
+        "audio":  "audio/chicken.mp3"
+    },
+    {
+        "image":  "chicken.jpg",
+        "word":  "chicken",
+        "audio":  "audio/chicken.mp3"
+    },
+    {
+        "image":  "chicken.png",
+        "word":  "chicken",
+        "audio":  "audio/chicken.mp3"
+    },
+    {
+        "image":  "chicken.webp",
+        "word":  "chicken",
+        "audio":  "audio/chicken.mp3"
+    },
+    {
+        "image":  "chocolate cake.jpg",
+        "word":  "chocolate cake",
+        "audio":  "audio/chocolate cake.mp3"
+    },
+    {
+        "image":  "chop(1).gif",
+        "word":  "chop",
+        "audio":  "audio/chop.mp3"
+    },
+    {
+        "image":  "chop.gif",
+        "word":  "chop",
+        "audio":  "audio/chop.mp3"
+    },
+    {
+        "image":  "chopping.gif",
+        "word":  "chopping",
+        "audio":  "audio/chopping.mp3"
+    },
+    {
+        "image":  "chopsticks.png",
+        "word":  "chopsticks",
+        "audio":  "audio/chopsticks.mp3"
+    },
+    {
+        "image":  "christmas present.png",
+        "word":  "christmas present",
+        "audio":  "audio/christmas present.mp3"
+    },
+    {
+        "image":  "christmas tree (2).png",
+        "word":  "christmas tree",
+        "audio":  "audio/christmas tree.mp3"
+    },
+    {
+        "image":  "christmas tree.png",
+        "word":  "christmas tree",
+        "audio":  "audio/christmas tree.mp3"
+    },
+    {
+        "image":  "christmas tree.webp",
+        "word":  "christmas tree",
+        "audio":  "audio/christmas tree.mp3"
+    },
+    {
+        "image":  "church(1).png",
+        "word":  "church",
+        "audio":  "audio/church.mp3"
+    },
+    {
+        "image":  "church.png",
+        "word":  "church",
+        "audio":  "audio/church.mp3"
+    },
+    {
+        "image":  "ciccada.webp",
+        "word":  "ciccada",
+        "audio":  "audio/ciccada.mp3"
+    },
+    {
+        "image":  "circle.png",
+        "word":  "circle",
+        "audio":  "audio/circle.mp3"
+    },
+    {
+        "image":  "circus(1).gif",
+        "word":  "circus",
+        "audio":  "audio/circus.mp3"
+    },
+    {
+        "image":  "circus.gif",
+        "word":  "circus",
+        "audio":  "audio/circus.mp3"
+    },
+    {
+        "image":  "clam.webp",
+        "word":  "clam",
+        "audio":  "audio/clam.mp3"
+    },
+    {
+        "image":  "clapping.gif",
+        "word":  "clapping",
+        "audio":  "audio/clapping.mp3"
+    },
+    {
+        "image":  "cleaning.gif",
+        "word":  "cleaning",
+        "audio":  "audio/cleaning.mp3"
+    },
+    {
+        "image":  "climb.gif",
+        "word":  "climb",
+        "audio":  "audio/climb.mp3"
+    },
+    {
+        "image":  "climbing a ladder(1).gif",
+        "word":  "climbing a ladder",
+        "audio":  "audio/climbing a ladder.mp3"
+    },
+    {
+        "image":  "climbing a ladder.gif",
+        "word":  "climbing a ladder",
+        "audio":  "audio/climbing a ladder.mp3"
+    },
+    {
+        "image":  "climbing.png",
+        "word":  "climbing",
+        "audio":  "audio/climbing.mp3"
+    },
+    {
+        "image":  "clock.webp",
+        "word":  "clock",
+        "audio":  "audio/clock.mp3"
+    },
+    {
+        "image":  "clothes.webp",
+        "word":  "clothes",
+        "audio":  "audio/clothes.mp3"
+    },
+    {
+        "image":  "cloud.png",
+        "word":  "cloud",
+        "audio":  "audio/cloud.mp3"
+    },
+    {
+        "image":  "clouds.png",
+        "word":  "clouds",
+        "audio":  "audio/clouds.mp3"
+    },
+    {
+        "image":  "cloudy.jpg",
+        "word":  "cloudy",
+        "audio":  "audio/cloudy.mp3"
+    },
+    {
+        "image":  "clown.png",
+        "word":  "clown",
+        "audio":  "audio/clown.mp3"
+    },
+    {
+        "image":  "coat.PNG",
+        "word":  "coat",
+        "audio":  "audio/coat.mp3"
+    },
+    {
+        "image":  "cockroach(1).jpg",
+        "word":  "cockroach",
+        "audio":  "audio/cockroach.mp3"
+    },
+    {
+        "image":  "cockroach(2).jpg",
+        "word":  "cockroach",
+        "audio":  "audio/cockroach.mp3"
+    },
+    {
+        "image":  "cockroach.png",
+        "word":  "cockroach",
+        "audio":  "audio/cockroach.mp3"
+    },
+    {
+        "image":  "coconut.jpg",
+        "word":  "coconut",
+        "audio":  "audio/coconut.mp3"
+    },
+    {
+        "image":  "coffee.jpg",
+        "word":  "coffee",
+        "audio":  "audio/coffee.mp3"
+    },
+    {
+        "image":  "coins.jpg",
+        "word":  "coins",
+        "audio":  "audio/coins.mp3"
+    },
+    {
+        "image":  "cold.gif",
+        "word":  "cold",
+        "audio":  "audio/cold.mp3"
+    },
+    {
+        "image":  "cold.png",
+        "word":  "cold",
+        "audio":  "audio/cold.mp3"
+    },
+    {
+        "image":  "come one let\u0027s go.gif",
+        "word":  "come one let\u0027s go",
+        "audio":  "audio/come one let\u0027s go.mp3"
+    },
+    {
+        "image":  "compass.png",
+        "word":  "compass",
+        "audio":  "audio/compass.mp3"
+    },
+    {
+        "image":  "computer.webp",
+        "word":  "computer",
+        "audio":  "audio/computer.mp3"
+    },
+    {
+        "image":  "construction worker.png",
+        "word":  "construction worker",
+        "audio":  "audio/construction worker.mp3"
+    },
+    {
+        "image":  "cook.png",
+        "word":  "cook",
+        "audio":  "audio/cook.mp3"
+    },
+    {
+        "image":  "cookies.jpg",
+        "word":  "cookies",
+        "audio":  "audio/cookies.mp3"
+    },
+    {
+        "image":  "cooking.gif",
+        "word":  "cooking",
+        "audio":  "audio/cooking.mp3"
+    },
+    {
+        "image":  "cool.webp",
+        "word":  "cool",
+        "audio":  "audio/cool.mp3"
+    },
+    {
+        "image":  "coral.gif",
+        "word":  "coral",
+        "audio":  "audio/coral.mp3"
+    },
+    {
+        "image":  "coral.jpg",
+        "word":  "coral",
+        "audio":  "audio/coral.mp3"
+    },
+    {
+        "image":  "coral.png",
+        "word":  "coral",
+        "audio":  "audio/coral.mp3"
+    },
+    {
+        "image":  "corn.jpg",
+        "word":  "corn",
+        "audio":  "audio/corn.mp3"
+    },
+    {
+        "image":  "cow (2).png",
+        "word":  "cow",
+        "audio":  "audio/cow.mp3"
+    },
+    {
+        "image":  "cow(23).jpg",
+        "word":  "cow",
+        "audio":  "audio/cow.mp3"
+    },
+    {
+        "image":  "cow.gif",
+        "word":  "cow",
+        "audio":  "audio/cow.mp3"
+    },
+    {
+        "image":  "cow.jpg",
+        "word":  "cow",
+        "audio":  "audio/cow.mp3"
+    },
+    {
+        "image":  "cow.png",
+        "word":  "cow",
+        "audio":  "audio/cow.mp3"
+    },
+    {
+        "image":  "cozy.gif",
+        "word":  "cozy",
+        "audio":  "audio/cozy.mp3"
+    },
+    {
+        "image":  "crab(1).webp",
+        "word":  "crab",
+        "audio":  "audio/crab.mp3"
+    },
+    {
+        "image":  "crab.jpg",
+        "word":  "crab",
+        "audio":  "audio/crab.mp3"
+    },
+    {
+        "image":  "crawling.webp",
+        "word":  "crawling",
+        "audio":  "audio/crawling.mp3"
+    },
+    {
+        "image":  "crayon.jpg",
+        "word":  "crayon",
+        "audio":  "audio/crayon.mp3"
+    },
+    {
+        "image":  "crayons (1).jpg",
+        "word":  "crayons",
+        "audio":  "audio/crayons.mp3"
+    },
+    {
+        "image":  "crayons (3).jpg",
+        "word":  "crayons",
+        "audio":  "audio/crayons.mp3"
+    },
+    {
+        "image":  "crayons.jpg",
+        "word":  "crayons",
+        "audio":  "audio/crayons.mp3"
+    },
+    {
+        "image":  "crazy.gif",
+        "word":  "crazy",
+        "audio":  "audio/crazy.mp3"
+    },
+    {
+        "image":  "cresent moon.png",
+        "word":  "cresent moon",
+        "audio":  "audio/cresent moon.mp3"
+    },
+    {
+        "image":  "cricket.png",
+        "word":  "cricket",
+        "audio":  "audio/cricket.mp3"
+    },
+    {
+        "image":  "crow.webp",
+        "word":  "crow",
+        "audio":  "audio/crow.mp3"
+    },
+    {
+        "image":  "crown.png",
+        "word":  "crown",
+        "audio":  "audio/crown.mp3"
+    },
+    {
+        "image":  "cry (2).gif",
+        "word":  "cry",
+        "audio":  "audio/cry.mp3"
+    },
+    {
+        "image":  "cry.gif",
+        "word":  "cry",
+        "audio":  "audio/cry.mp3"
+    },
+    {
+        "image":  "crying(1).gif",
+        "word":  "crying",
+        "audio":  "audio/crying.mp3"
+    },
+    {
+        "image":  "crying.gif",
+        "word":  "crying",
+        "audio":  "audio/crying.mp3"
+    },
+    {
+        "image":  "crystal.gif",
+        "word":  "crystal",
+        "audio":  "audio/crystal.mp3"
+    },
+    {
+        "image":  "crystal.webp",
+        "word":  "crystal",
+        "audio":  "audio/crystal.mp3"
+    },
+    {
+        "image":  "cucumber slices.png",
+        "word":  "cucumber slices",
+        "audio":  "audio/cucumber slices.mp3"
+    },
+    {
+        "image":  "cup.jpg",
+        "word":  "cup",
+        "audio":  "audio/cup.mp3"
+    },
+    {
+        "image":  "curry rice.jpg",
+        "word":  "curry rice",
+        "audio":  "audio/curry rice.mp3"
+    },
+    {
+        "image":  "cut your nails.gif",
+        "word":  "cut your nails",
+        "audio":  "audio/cut your nails.mp3"
+    },
+    {
+        "image":  "cut.gif",
+        "word":  "cut",
+        "audio":  "audio/cut.mp3"
+    },
+    {
+        "image":  "cute.png",
+        "word":  "cute",
+        "audio":  "audio/cute.mp3"
+    },
+    {
+        "image":  "D.png",
+        "word":  "D",
+        "audio":  "audio/D.mp3"
+    },
+    {
+        "image":  "dad.png",
+        "word":  "dad",
+        "audio":  "audio/dad.mp3"
+    },
+    {
+        "image":  "damaged.png",
+        "word":  "damaged",
+        "audio":  "audio/damaged.mp3"
+    },
+    {
+        "image":  "dancing (2).gif",
+        "word":  "dancing",
+        "audio":  "audio/dancing.mp3"
+    },
+    {
+        "image":  "dancing.gif",
+        "word":  "dancing",
+        "audio":  "audio/dancing.mp3"
+    },
+    {
+        "image":  "dandilion.jpg",
+        "word":  "dandilion",
+        "audio":  "audio/dandilion.mp3"
+    },
+    {
+        "image":  "dandilion.png",
+        "word":  "dandilion",
+        "audio":  "audio/dandilion.mp3"
+    },
+    {
+        "image":  "day and night.webp",
+        "word":  "day and night",
+        "audio":  "audio/day and night.mp3"
+    },
+    {
+        "image":  "daytime nightime.gif",
+        "word":  "daytime nightime",
+        "audio":  "audio/daytime nightime.mp3"
+    },
+    {
+        "image":  "dead.png",
+        "word":  "dead",
+        "audio":  "audio/dead.mp3"
+    },
+    {
+        "image":  "decorate.gif",
+        "word":  "decorate",
+        "audio":  "audio/decorate.mp3"
+    },
+    {
+        "image":  "deep fry.gif",
+        "word":  "deep fry",
+        "audio":  "audio/deep fry.mp3"
+    },
+    {
+        "image":  "deer.png",
+        "word":  "deer",
+        "audio":  "audio/deer.mp3"
+    },
+    {
+        "image":  "desert(1).png",
+        "word":  "desert",
+        "audio":  "audio/desert.mp3"
+    },
+    {
+        "image":  "desert.jpg",
+        "word":  "desert",
+        "audio":  "audio/desert.mp3"
+    },
+    {
+        "image":  "desert.png",
+        "word":  "desert",
+        "audio":  "audio/desert.mp3"
+    },
+    {
+        "image":  "devil.webp",
+        "word":  "devil",
+        "audio":  "audio/devil.mp3"
+    },
+    {
+        "image":  "dice.jpg",
+        "word":  "dice",
+        "audio":  "audio/dice.mp3"
+    },
+    {
+        "image":  "dig.avif",
+        "word":  "dig",
+        "audio":  "audio/dig.mp3"
+    },
+    {
+        "image":  "dig.gif",
+        "word":  "dig",
+        "audio":  "audio/dig.mp3"
+    },
+    {
+        "image":  "dig.jpg",
+        "word":  "dig",
+        "audio":  "audio/dig.mp3"
+    },
+    {
+        "image":  "digging.gif",
+        "word":  "digging",
+        "audio":  "audio/digging.mp3"
+    },
+    {
+        "image":  "dinosaur(1).webp",
+        "word":  "dinosaur",
+        "audio":  "audio/dinosaur.mp3"
+    },
+    {
+        "image":  "dinosaur.jpg",
+        "word":  "dinosaur",
+        "audio":  "audio/dinosaur.mp3"
+    },
+    {
+        "image":  "dinosaur.webp",
+        "word":  "dinosaur",
+        "audio":  "audio/dinosaur.mp3"
+    },
+    {
+        "image":  "dip (2).gif",
+        "word":  "dip",
+        "audio":  "audio/dip.mp3"
+    },
+    {
+        "image":  "dip.gif",
+        "word":  "dip",
+        "audio":  "audio/dip.mp3"
+    },
+    {
+        "image":  "dirty clean.gif",
+        "word":  "dirty clean",
+        "audio":  "audio/dirty clean.mp3"
+    },
+    {
+        "image":  "divide.gif",
+        "word":  "divide",
+        "audio":  "audio/divide.mp3"
+    },
+    {
+        "image":  "dizzy(1).gif",
+        "word":  "dizzy",
+        "audio":  "audio/dizzy.mp3"
+    },
+    {
+        "image":  "dizzy.gif",
+        "word":  "dizzy",
+        "audio":  "audio/dizzy.mp3"
+    },
+    {
+        "image":  "dizzy.png",
+        "word":  "dizzy",
+        "audio":  "audio/dizzy.mp3"
+    },
+    {
+        "image":  "DJ(1).webp",
+        "word":  "DJ",
+        "audio":  "audio/DJ.mp3"
+    },
+    {
+        "image":  "DJ.webp",
+        "word":  "DJ",
+        "audio":  "audio/DJ.mp3"
+    },
+    {
+        "image":  "doctor(2).png",
+        "word":  "doctor",
+        "audio":  "audio/doctor.mp3"
+    },
+    {
+        "image":  "doctor.jpg",
+        "word":  "doctor",
+        "audio":  "audio/doctor.mp3"
+    },
+    {
+        "image":  "doctor.png",
+        "word":  "doctor",
+        "audio":  "audio/doctor.mp3"
+    },
+    {
+        "image":  "doctor.webp",
+        "word":  "doctor",
+        "audio":  "audio/doctor.mp3"
+    },
+    {
+        "image":  "dog (2).webp",
+        "word":  "dog",
+        "audio":  "audio/dog.mp3"
+    },
+    {
+        "image":  "dog house.jpg",
+        "word":  "dog house",
+        "audio":  "audio/dog house.mp3"
+    },
+    {
+        "image":  "dog(435).webp",
+        "word":  "dog",
+        "audio":  "audio/dog.mp3"
+    },
+    {
+        "image":  "dog.jpg",
+        "word":  "dog",
+        "audio":  "audio/dog.mp3"
+    },
+    {
+        "image":  "dog.png",
+        "word":  "dog",
+        "audio":  "audio/dog.mp3"
+    },
+    {
+        "image":  "dog.webp",
+        "word":  "dog",
+        "audio":  "audio/dog.mp3"
+    },
+    {
+        "image":  "dohnuts.jpg",
+        "word":  "dohnuts",
+        "audio":  "audio/dohnuts.mp3"
+    },
+    {
+        "image":  "doll.png",
+        "word":  "doll",
+        "audio":  "audio/doll.mp3"
+    },
+    {
+        "image":  "dolphin(1).webp",
+        "word":  "dolphin",
+        "audio":  "audio/dolphin.mp3"
+    },
+    {
+        "image":  "dolphin.jpg",
+        "word":  "dolphin",
+        "audio":  "audio/dolphin.mp3"
+    },
+    {
+        "image":  "dolphin.png",
+        "word":  "dolphin",
+        "audio":  "audio/dolphin.mp3"
+    },
+    {
+        "image":  "don\u0027t do that..png",
+        "word":  "don\u0027t do that.",
+        "audio":  "audio/don\u0027t do that..mp3"
+    },
+    {
+        "image":  "don\u0027t drink.png",
+        "word":  "don\u0027t drink",
+        "audio":  "audio/don\u0027t drink.mp3"
+    },
+    {
+        "image":  "door handle.jpg",
+        "word":  "door handle",
+        "audio":  "audio/door handle.mp3"
+    },
+    {
+        "image":  "door handle.png",
+        "word":  "door handle",
+        "audio":  "audio/door handle.mp3"
+    },
+    {
+        "image":  "dot.png",
+        "word":  "dot",
+        "audio":  "audio/dot.mp3"
+    },
+    {
+        "image":  "dots.gif",
+        "word":  "dots",
+        "audio":  "audio/dots.mp3"
+    },
+    {
+        "image":  "dragon(1).webp",
+        "word":  "dragon",
+        "audio":  "audio/dragon.mp3"
+    },
+    {
+        "image":  "dragon.jpg",
+        "word":  "dragon",
+        "audio":  "audio/dragon.mp3"
+    },
+    {
+        "image":  "dragon.png",
+        "word":  "dragon",
+        "audio":  "audio/dragon.mp3"
+    },
+    {
+        "image":  "dragon.webp",
+        "word":  "dragon",
+        "audio":  "audio/dragon.mp3"
+    },
+    {
+        "image":  "dragonfly.jpg",
+        "word":  "dragonfly",
+        "audio":  "audio/dragonfly.mp3"
+    },
+    {
+        "image":  "drawer.jpg",
+        "word":  "drawer",
+        "audio":  "audio/drawer.mp3"
+    },
+    {
+        "image":  "drawing.jpg",
+        "word":  "drawing",
+        "audio":  "audio/drawing.mp3"
+    },
+    {
+        "image":  "drawing.webp",
+        "word":  "drawing",
+        "audio":  "audio/drawing.mp3"
+    },
+    {
+        "image":  "dress.jpg",
+        "word":  "dress",
+        "audio":  "audio/dress.mp3"
+    },
+    {
+        "image":  "drinking water.jpg",
+        "word":  "drinking water",
+        "audio":  "audio/drinking water.mp3"
+    },
+    {
+        "image":  "dripping.gif",
+        "word":  "dripping",
+        "audio":  "audio/dripping.mp3"
+    },
+    {
+        "image":  "drool.gif",
+        "word":  "drool",
+        "audio":  "audio/drool.mp3"
+    },
+    {
+        "image":  "drow.gif",
+        "word":  "drow",
+        "audio":  "audio/drow.mp3"
+    },
+    {
+        "image":  "drum(1).webp",
+        "word":  "drum",
+        "audio":  "audio/drum.mp3"
+    },
+    {
+        "image":  "drum.webp",
+        "word":  "drum",
+        "audio":  "audio/drum.mp3"
+    },
+    {
+        "image":  "dry your hair.gif",
+        "word":  "dry your hair",
+        "audio":  "audio/dry your hair.mp3"
+    },
+    {
+        "image":  "duck.png",
+        "word":  "duck",
+        "audio":  "audio/duck.mp3"
+    },
+    {
+        "image":  "duck.webp",
+        "word":  "duck",
+        "audio":  "audio/duck.mp3"
+    },
+    {
+        "image":  "dust.gif",
+        "word":  "dust",
+        "audio":  "audio/dust.mp3"
+    },
+    {
+        "image":  "DVD player.jpg",
+        "word":  "DVD player",
+        "audio":  "audio/DVD player.mp3"
+    },
+    {
+        "image":  "E.png",
+        "word":  "E",
+        "audio":  "audio/E.mp3"
+    },
+    {
+        "image":  "ear (2).png",
+        "word":  "ear",
+        "audio":  "audio/ear.mp3"
+    },
+    {
+        "image":  "ear.png",
+        "word":  "ear",
+        "audio":  "audio/ear.mp3"
+    },
+    {
+        "image":  "ears.jpg",
+        "word":  "ears",
+        "audio":  "audio/ears.mp3"
+    },
+    {
+        "image":  "earth.webp",
+        "word":  "earth",
+        "audio":  "audio/earth.mp3"
+    },
+    {
+        "image":  "earwax.webp",
+        "word":  "earwax",
+        "audio":  "audio/earwax.mp3"
+    },
+    {
+        "image":  "eat.gif",
+        "word":  "eat",
+        "audio":  "audio/eat.mp3"
+    },
+    {
+        "image":  "eating 1.gif",
+        "word":  "eating",
+        "audio":  "audio/eating.mp3"
+    },
+    {
+        "image":  "eating(1).gif",
+        "word":  "eating",
+        "audio":  "audio/eating.mp3"
+    },
+    {
+        "image":  "egg.jpg",
+        "word":  "egg",
+        "audio":  "audio/egg.mp3"
+    },
+    {
+        "image":  "egg.png",
+        "word":  "egg",
+        "audio":  "audio/egg.mp3"
+    },
+    {
+        "image":  "eggplant.jpg",
+        "word":  "eggplant",
+        "audio":  "audio/eggplant.mp3"
+    },
+    {
+        "image":  "eggplant.png",
+        "word":  "eggplant",
+        "audio":  "audio/eggplant.mp3"
+    },
+    {
+        "image":  "eight.png",
+        "word":  "eight",
+        "audio":  "audio/eight.mp3"
+    },
+    {
+        "image":  "electric shock.gif",
+        "word":  "electric shock",
+        "audio":  "audio/electric shock.mp3"
+    },
+    {
+        "image":  "elephant.jpg",
+        "word":  "elephant",
+        "audio":  "audio/elephant.mp3"
+    },
+    {
+        "image":  "elephant.png",
+        "word":  "elephant",
+        "audio":  "audio/elephant.mp3"
+    },
+    {
+        "image":  "empty full.gif",
+        "word":  "empty full",
+        "audio":  "audio/empty full.mp3"
+    },
+    {
+        "image":  "evil.png",
+        "word":  "evil",
+        "audio":  "audio/evil.mp3"
+    },
+    {
+        "image":  "eww.gif",
+        "word":  "eww",
+        "audio":  "audio/eww.mp3"
+    },
+    {
+        "image":  "exercise(1).gif",
+        "word":  "exercise",
+        "audio":  "audio/exercise.mp3"
+    },
+    {
+        "image":  "exercise.gif",
+        "word":  "exercise",
+        "audio":  "audio/exercise.mp3"
+    },
+    {
+        "image":  "eye(1).gif",
+        "word":  "eye",
+        "audio":  "audio/eye.mp3"
+    },
+    {
+        "image":  "eye.gif",
+        "word":  "eye",
+        "audio":  "audio/eye.mp3"
+    },
+    {
+        "image":  "eye.png",
+        "word":  "eye",
+        "audio":  "audio/eye.mp3"
+    },
+    {
+        "image":  "eyes.png",
+        "word":  "eyes",
+        "audio":  "audio/eyes.mp3"
+    },
+    {
+        "image":  "F.png",
+        "word":  "F",
+        "audio":  "audio/F.mp3"
+    },
+    {
+        "image":  "fairy.webp",
+        "word":  "fairy",
+        "audio":  "audio/fairy.mp3"
+    },
+    {
+        "image":  "falling.gif",
+        "word":  "falling",
+        "audio":  "audio/falling.mp3"
+    },
+    {
+        "image":  "family (2).jpg",
+        "word":  "family",
+        "audio":  "audio/family.mp3"
+    },
+    {
+        "image":  "family(1).png",
+        "word":  "family",
+        "audio":  "audio/family.mp3"
+    },
+    {
+        "image":  "family.jpg",
+        "word":  "family",
+        "audio":  "audio/family.mp3"
+    },
+    {
+        "image":  "family.webp",
+        "word":  "family",
+        "audio":  "audio/family.mp3"
+    },
+    {
+        "image":  "fan.gif",
+        "word":  "fan",
+        "audio":  "audio/fan.mp3"
+    },
+    {
+        "image":  "far.jpeg",
+        "word":  "far",
+        "audio":  "audio/far.mp3"
+    },
+    {
+        "image":  "farm.webp",
+        "word":  "farm",
+        "audio":  "audio/farm.mp3"
+    },
+    {
+        "image":  "farmer.png",
+        "word":  "farmer",
+        "audio":  "audio/farmer.mp3"
+    },
+    {
+        "image":  "farming (2).webp",
+        "word":  "farming",
+        "audio":  "audio/farming.mp3"
+    },
+    {
+        "image":  "farming.webp",
+        "word":  "farming",
+        "audio":  "audio/farming.mp3"
+    },
+    {
+        "image":  "fart.gif",
+        "word":  "fart",
+        "audio":  "audio/fart.mp3"
+    },
+    {
+        "image":  "fart.jpg",
+        "word":  "fart",
+        "audio":  "audio/fart.mp3"
+    },
+    {
+        "image":  "farting.gif",
+        "word":  "farting",
+        "audio":  "audio/farting.mp3"
+    },
+    {
+        "image":  "fat(1).webp",
+        "word":  "fat",
+        "audio":  "audio/fat.mp3"
+    },
+    {
+        "image":  "fat.gif",
+        "word":  "fat",
+        "audio":  "audio/fat.mp3"
+    },
+    {
+        "image":  "fat.jpg",
+        "word":  "fat",
+        "audio":  "audio/fat.mp3"
+    },
+    {
+        "image":  "feed the baby.gif",
+        "word":  "feed the baby",
+        "audio":  "audio/feed the baby.mp3"
+    },
+    {
+        "image":  "feet.jpg",
+        "word":  "feet",
+        "audio":  "audio/feet.mp3"
+    },
+    {
+        "image":  "fig.webp",
+        "word":  "fig",
+        "audio":  "audio/fig.mp3"
+    },
+    {
+        "image":  "fight.gif",
+        "word":  "fight",
+        "audio":  "audio/fight.mp3"
+    },
+    {
+        "image":  "fiip.gif",
+        "word":  "fiip",
+        "audio":  "audio/fiip.mp3"
+    },
+    {
+        "image":  "finger.PNG",
+        "word":  "finger",
+        "audio":  "audio/finger.mp3"
+    },
+    {
+        "image":  "fire truck.png",
+        "word":  "fire truck",
+        "audio":  "audio/fire truck.mp3"
+    },
+    {
+        "image":  "fire.gif",
+        "word":  "fire",
+        "audio":  "audio/fire.mp3"
+    },
+    {
+        "image":  "fire.png",
+        "word":  "fire",
+        "audio":  "audio/fire.mp3"
+    },
+    {
+        "image":  "fire.webp",
+        "word":  "fire",
+        "audio":  "audio/fire.mp3"
+    },
+    {
+        "image":  "firefighter.png",
+        "word":  "firefighter",
+        "audio":  "audio/firefighter.mp3"
+    },
+    {
+        "image":  "firefly.webp",
+        "word":  "firefly",
+        "audio":  "audio/firefly.mp3"
+    },
+    {
+        "image":  "fireplace(1).gif",
+        "word":  "fireplace",
+        "audio":  "audio/fireplace.mp3"
+    },
+    {
+        "image":  "fireplace.gif",
+        "word":  "fireplace",
+        "audio":  "audio/fireplace.mp3"
+    },
+    {
+        "image":  "fireworks.gif",
+        "word":  "fireworks",
+        "audio":  "audio/fireworks.mp3"
+    },
+    {
+        "image":  "fireworks.jpg",
+        "word":  "fireworks",
+        "audio":  "audio/fireworks.mp3"
+    },
+    {
+        "image":  "fireworks.png",
+        "word":  "fireworks",
+        "audio":  "audio/fireworks.mp3"
+    },
+    {
+        "image":  "fish (2).gif",
+        "word":  "fish",
+        "audio":  "audio/fish.mp3"
+    },
+    {
+        "image":  "fish (3).gif",
+        "word":  "fish",
+        "audio":  "audio/fish.mp3"
+    },
+    {
+        "image":  "fish(1).webp",
+        "word":  "fish",
+        "audio":  "audio/fish.mp3"
+    },
+    {
+        "image":  "fish(4).webp",
+        "word":  "fish",
+        "audio":  "audio/fish.mp3"
+    },
+    {
+        "image":  "fish(5).webp",
+        "word":  "fish",
+        "audio":  "audio/fish.mp3"
+    },
+    {
+        "image":  "fish.gif",
+        "word":  "fish",
+        "audio":  "audio/fish.mp3"
+    },
+    {
+        "image":  "fish.jpg",
+        "word":  "fish",
+        "audio":  "audio/fish.mp3"
+    },
+    {
+        "image":  "fish.webp",
+        "word":  "fish",
+        "audio":  "audio/fish.mp3"
+    },
+    {
+        "image":  "fishing (2).png",
+        "word":  "fishing",
+        "audio":  "audio/fishing.mp3"
+    },
+    {
+        "image":  "fishing.png",
+        "word":  "fishing",
+        "audio":  "audio/fishing.mp3"
+    },
+    {
+        "image":  "fist bump.gif",
+        "word":  "fist bump",
+        "audio":  "audio/fist bump.mp3"
+    },
+    {
+        "image":  "five.png",
+        "word":  "five",
+        "audio":  "audio/five.mp3"
+    },
+    {
+        "image":  "flamingo.png",
+        "word":  "flamingo",
+        "audio":  "audio/flamingo.mp3"
+    },
+    {
+        "image":  "flipping through the book.gif",
+        "word":  "flipping through the book",
+        "audio":  "audio/flipping through the book.mp3"
+    },
+    {
+        "image":  "flower.png",
+        "word":  "flower",
+        "audio":  "audio/flower.mp3"
+    },
+    {
+        "image":  "fly (2).jpg",
+        "word":  "fly",
+        "audio":  "audio/fly.mp3"
+    },
+    {
+        "image":  "fly(1).gif",
+        "word":  "fly",
+        "audio":  "audio/fly.mp3"
+    },
+    {
+        "image":  "fly(1).webp",
+        "word":  "fly",
+        "audio":  "audio/fly.mp3"
+    },
+    {
+        "image":  "fly.jpg",
+        "word":  "fly",
+        "audio":  "audio/fly.mp3"
+    },
+    {
+        "image":  "flying.gif",
+        "word":  "flying",
+        "audio":  "audio/flying.mp3"
+    },
+    {
+        "image":  "fog 4.jpg",
+        "word":  "fog",
+        "audio":  "audio/fog.mp3"
+    },
+    {
+        "image":  "fog.gif",
+        "word":  "fog",
+        "audio":  "audio/fog.mp3"
+    },
+    {
+        "image":  "food.gif",
+        "word":  "food",
+        "audio":  "audio/food.mp3"
+    },
+    {
+        "image":  "foot.png",
+        "word":  "foot",
+        "audio":  "audio/foot.mp3"
+    },
+    {
+        "image":  "football.png",
+        "word":  "football",
+        "audio":  "audio/football.mp3"
+    },
+    {
+        "image":  "forest.jpg",
+        "word":  "forest",
+        "audio":  "audio/forest.mp3"
+    },
+    {
+        "image":  "forest.webp",
+        "word":  "forest",
+        "audio":  "audio/forest.mp3"
+    },
+    {
+        "image":  "four.png",
+        "word":  "four",
+        "audio":  "audio/four.mp3"
+    },
+    {
+        "image":  "fox (2).jpg",
+        "word":  "fox",
+        "audio":  "audio/fox.mp3"
+    },
+    {
+        "image":  "fox(1).webp",
+        "word":  "fox",
+        "audio":  "audio/fox.mp3"
+    },
+    {
+        "image":  "fox.jpg",
+        "word":  "fox",
+        "audio":  "audio/fox.mp3"
+    },
+    {
+        "image":  "fox.webp",
+        "word":  "fox",
+        "audio":  "audio/fox.mp3"
+    },
+    {
+        "image":  "french fries(1).jpg",
+        "word":  "french fries",
+        "audio":  "audio/french fries.mp3"
+    },
+    {
+        "image":  "french fries.jpg",
+        "word":  "french fries",
+        "audio":  "audio/french fries.mp3"
+    },
+    {
+        "image":  "fridge freezer.jpg",
+        "word":  "fridge freezer",
+        "audio":  "audio/fridge freezer.mp3"
+    },
+    {
+        "image":  "fried egg on toast.jpg",
+        "word":  "fried egg on toast",
+        "audio":  "audio/fried egg on toast.mp3"
+    },
+    {
+        "image":  "fried egg.webp",
+        "word":  "fried egg",
+        "audio":  "audio/fried egg.mp3"
+    },
+    {
+        "image":  "fried egg1.webp",
+        "word":  "fried egg1",
+        "audio":  "audio/fried egg1.mp3"
+    },
+    {
+        "image":  "frog (2).png",
+        "word":  "frog",
+        "audio":  "audio/frog.mp3"
+    },
+    {
+        "image":  "frog(1).webp",
+        "word":  "frog",
+        "audio":  "audio/frog.mp3"
+    },
+    {
+        "image":  "frog.jpg",
+        "word":  "frog",
+        "audio":  "audio/frog.mp3"
+    },
+    {
+        "image":  "frog.png",
+        "word":  "frog",
+        "audio":  "audio/frog.mp3"
+    },
+    {
+        "image":  "frog.webp",
+        "word":  "frog",
+        "audio":  "audio/frog.mp3"
+    },
+    {
+        "image":  "fruits.jpg",
+        "word":  "fruits",
+        "audio":  "audio/fruits.mp3"
+    },
+    {
+        "image":  "full.gif",
+        "word":  "full",
+        "audio":  "audio/full.mp3"
+    },
+    {
+        "image":  "G.png",
+        "word":  "G",
+        "audio":  "audio/G.mp3"
+    },
+    {
+        "image":  "galexy.avif",
+        "word":  "galexy",
+        "audio":  "audio/galexy.mp3"
+    },
+    {
+        "image":  "garden.webp",
+        "word":  "garden",
+        "audio":  "audio/garden.mp3"
+    },
+    {
+        "image":  "gardening.webp",
+        "word":  "gardening",
+        "audio":  "audio/gardening.mp3"
+    },
+    {
+        "image":  "ghost (2).png",
+        "word":  "ghost",
+        "audio":  "audio/ghost.mp3"
+    },
+    {
+        "image":  "ghost.gif",
+        "word":  "ghost",
+        "audio":  "audio/ghost.mp3"
+    },
+    {
+        "image":  "ghost.png",
+        "word":  "ghost",
+        "audio":  "audio/ghost.mp3"
+    },
+    {
+        "image":  "ginger.jpg",
+        "word":  "ginger",
+        "audio":  "audio/ginger.mp3"
+    },
+    {
+        "image":  "giraffe.jpg",
+        "word":  "giraffe",
+        "audio":  "audio/giraffe.mp3"
+    },
+    {
+        "image":  "giraffe.png",
+        "word":  "giraffe",
+        "audio":  "audio/giraffe.mp3"
+    },
+    {
+        "image":  "giraffe.webp",
+        "word":  "giraffe",
+        "audio":  "audio/giraffe.mp3"
+    },
+    {
+        "image":  "girl.jpg",
+        "word":  "girl",
+        "audio":  "audio/girl.mp3"
+    },
+    {
+        "image":  "give up.gif",
+        "word":  "give up",
+        "audio":  "audio/give up.mp3"
+    },
+    {
+        "image":  "glasses.png",
+        "word":  "glasses",
+        "audio":  "audio/glasses.mp3"
+    },
+    {
+        "image":  "globe.webp",
+        "word":  "globe",
+        "audio":  "audio/globe.mp3"
+    },
+    {
+        "image":  "glue stick.jpg",
+        "word":  "glue stick",
+        "audio":  "audio/glue stick.mp3"
+    },
+    {
+        "image":  "go to school.jpg",
+        "word":  "go to school",
+        "audio":  "audio/go to school.mp3"
+    },
+    {
+        "image":  "goat.png",
+        "word":  "goat",
+        "audio":  "audio/goat.mp3"
+    },
+    {
+        "image":  "goat.webp",
+        "word":  "goat",
+        "audio":  "audio/goat.mp3"
+    },
+    {
+        "image":  "goldfish(2).webp",
+        "word":  "goldfish",
+        "audio":  "audio/goldfish.mp3"
+    },
+    {
+        "image":  "goldfish.jpg",
+        "word":  "goldfish",
+        "audio":  "audio/goldfish.mp3"
+    },
+    {
+        "image":  "golf.gif",
+        "word":  "golf",
+        "audio":  "audio/golf.mp3"
+    },
+    {
+        "image":  "goo.gif",
+        "word":  "goo",
+        "audio":  "audio/goo.mp3"
+    },
+    {
+        "image":  "good and evil.jpg",
+        "word":  "good and evil",
+        "audio":  "audio/good and evil.mp3"
+    },
+    {
+        "image":  "good(1).gif",
+        "word":  "good",
+        "audio":  "audio/good.mp3"
+    },
+    {
+        "image":  "good.gif",
+        "word":  "good",
+        "audio":  "audio/good.mp3"
+    },
+    {
+        "image":  "goose.png",
+        "word":  "goose",
+        "audio":  "audio/goose.mp3"
+    },
+    {
+        "image":  "gorilla (2).jpg",
+        "word":  "gorilla",
+        "audio":  "audio/gorilla.mp3"
+    },
+    {
+        "image":  "gorilla (3).jpg",
+        "word":  "gorilla",
+        "audio":  "audio/gorilla.mp3"
+    },
+    {
+        "image":  "gorilla.jpg",
+        "word":  "gorilla",
+        "audio":  "audio/gorilla.mp3"
+    },
+    {
+        "image":  "gorilla.png",
+        "word":  "gorilla",
+        "audio":  "audio/gorilla.mp3"
+    },
+    {
+        "image":  "grandma.webp",
+        "word":  "grandma",
+        "audio":  "audio/grandma.mp3"
+    },
+    {
+        "image":  "grandmother.webp",
+        "word":  "grandmother",
+        "audio":  "audio/grandmother.mp3"
+    },
+    {
+        "image":  "grapes (2).png",
+        "word":  "grapes",
+        "audio":  "audio/grapes.mp3"
+    },
+    {
+        "image":  "grapes(1).webp",
+        "word":  "grapes",
+        "audio":  "audio/grapes.mp3"
+    },
+    {
+        "image":  "grapes.png",
+        "word":  "grapes",
+        "audio":  "audio/grapes.mp3"
+    },
+    {
+        "image":  "great wall of china.webp",
+        "word":  "great wall of china",
+        "audio":  "audio/great wall of china.mp3"
+    },
+    {
+        "image":  "grilled fish.webp",
+        "word":  "grilled fish",
+        "audio":  "audio/grilled fish.mp3"
+    },
+    {
+        "image":  "groom.png",
+        "word":  "groom",
+        "audio":  "audio/groom.mp3"
+    },
+    {
+        "image":  "gross.PNG",
+        "word":  "gross",
+        "audio":  "audio/gross.mp3"
+    },
+    {
+        "image":  "grow.webp",
+        "word":  "grow",
+        "audio":  "audio/grow.mp3"
+    },
+    {
+        "image":  "gum.jpg",
+        "word":  "gum",
+        "audio":  "audio/gum.mp3"
+    },
+    {
+        "image":  "gun.gif",
+        "word":  "gun",
+        "audio":  "audio/gun.mp3"
+    },
+    {
+        "image":  "gym.png",
+        "word":  "gym",
+        "audio":  "audio/gym.mp3"
+    },
+    {
+        "image":  "H.png",
+        "word":  "H",
+        "audio":  "audio/H.mp3"
+    },
+    {
+        "image":  "hairy ear.jpg",
+        "word":  "hairy ear",
+        "audio":  "audio/hairy ear.mp3"
+    },
+    {
+        "image":  "hairy nose.jpg",
+        "word":  "hairy nose",
+        "audio":  "audio/hairy nose.mp3"
+    },
+    {
+        "image":  "half.png",
+        "word":  "half",
+        "audio":  "audio/half.mp3"
+    },
+    {
+        "image":  "ham (2).jpg",
+        "word":  "ham",
+        "audio":  "audio/ham.mp3"
+    },
+    {
+        "image":  "ham.jpg",
+        "word":  "ham",
+        "audio":  "audio/ham.mp3"
+    },
+    {
+        "image":  "hamburger and fries.webp",
+        "word":  "hamburger and fries",
+        "audio":  "audio/hamburger and fries.mp3"
+    },
+    {
+        "image":  "hamburger.jpg",
+        "word":  "hamburger",
+        "audio":  "audio/hamburger.mp3"
+    },
+    {
+        "image":  "hamburger.png",
+        "word":  "hamburger",
+        "audio":  "audio/hamburger.mp3"
+    },
+    {
+        "image":  "hammer.png",
+        "word":  "hammer",
+        "audio":  "audio/hammer.mp3"
+    },
+    {
+        "image":  "hamster.webp",
+        "word":  "hamster",
+        "audio":  "audio/hamster.mp3"
+    },
+    {
+        "image":  "hand shake.gif",
+        "word":  "hand shake",
+        "audio":  "audio/hand shake.mp3"
+    },
+    {
+        "image":  "Handsome (2).jpg",
+        "word":  "Handsome",
+        "audio":  "audio/Handsome.mp3"
+    },
+    {
+        "image":  "handsome.jpg",
+        "word":  "handsome",
+        "audio":  "audio/Handsome.mp3"
+    },
+    {
+        "image":  "Handsome.png",
+        "word":  "Handsome",
+        "audio":  "audio/Handsome.mp3"
+    },
+    {
+        "image":  "happy and sad.jpg",
+        "word":  "happy and sad",
+        "audio":  "audio/happy and sad.mp3"
+    },
+    {
+        "image":  "harp.png",
+        "word":  "harp",
+        "audio":  "audio/harp.mp3"
+    },
+    {
+        "image":  "hat.png",
+        "word":  "hat",
+        "audio":  "audio/hat.mp3"
+    },
+    {
+        "image":  "He can fly.gif",
+        "word":  "He can fly",
+        "audio":  "audio/He can fly.mp3"
+    },
+    {
+        "image":  "He has a beard.png",
+        "word":  "He has a beard",
+        "audio":  "audio/He has a beard.mp3"
+    },
+    {
+        "image":  "He has a big nose..jpg",
+        "word":  "He has a big nose.",
+        "audio":  "audio/He has a big nose..mp3"
+    },
+    {
+        "image":  "He has a big present.gif",
+        "word":  "He has a big present",
+        "audio":  "audio/He has a big present.mp3"
+    },
+    {
+        "image":  "He has a camera.png",
+        "word":  "He has a camera",
+        "audio":  "audio/He has a camera.mp3"
+    },
+    {
+        "image":  "He has a lot of popcorn.gif",
+        "word":  "He has a lot of popcorn",
+        "audio":  "audio/He has a lot of popcorn.mp3"
+    },
+    {
+        "image":  "He has big ears.jpg",
+        "word":  "He has big ears",
+        "audio":  "audio/He has big ears.mp3"
+    },
+    {
+        "image":  "He has big ears.webp",
+        "word":  "He has big ears",
+        "audio":  "audio/He has big ears.mp3"
+    },
+    {
+        "image":  "He has blue hair.webp",
+        "word":  "He has blue hair",
+        "audio":  "audio/He has blue hair.mp3"
+    },
+    {
+        "image":  "He has grey hair.webp",
+        "word":  "He has grey hair",
+        "audio":  "audio/He has grey hair.mp3"
+    },
+    {
+        "image":  "He has long legs.jpg",
+        "word":  "He has long legs",
+        "audio":  "audio/He has long legs.mp3"
+    },
+    {
+        "image":  "He has pink hair.webp",
+        "word":  "He has pink hair",
+        "audio":  "audio/He has pink hair.mp3"
+    },
+    {
+        "image":  "He has skinny legs.gif",
+        "word":  "He has skinny legs",
+        "audio":  "audio/He has skinny legs.mp3"
+    },
+    {
+        "image":  "He has white hair.webp",
+        "word":  "He has white hair",
+        "audio":  "audio/He has white hair.mp3"
+    },
+    {
+        "image":  "He is angry.jpg",
+        "word":  "He is angry",
+        "audio":  "audio/He is angry.mp3"
+    },
+    {
+        "image":  "He is angry.webp",
+        "word":  "He is angry",
+        "audio":  "audio/He is angry.mp3"
+    },
+    {
+        "image":  "He is bald..jpg",
+        "word":  "He is bald.",
+        "audio":  "audio/He is bald..mp3"
+    },
+    {
+        "image":  "He is bald.png",
+        "word":  "He is bald",
+        "audio":  "audio/He is bald.mp3"
+    },
+    {
+        "image":  "He is camping.jpg",
+        "word":  "He is camping",
+        "audio":  "audio/He is camping.mp3"
+    },
+    {
+        "image":  "He is catching bugs.png",
+        "word":  "He is catching bugs",
+        "audio":  "audio/He is catching bugs.mp3"
+    },
+    {
+        "image":  "He is cleaning.png",
+        "word":  "He is cleaning",
+        "audio":  "audio/He is cleaning.mp3"
+    },
+    {
+        "image":  "He is cold.gif",
+        "word":  "He is cold",
+        "audio":  "audio/He is cold.mp3"
+    },
+    {
+        "image":  "He is cool.jpg",
+        "word":  "He is cool",
+        "audio":  "audio/He is cool.mp3"
+    },
+    {
+        "image":  "He is crying.gif",
+        "word":  "He is crying",
+        "audio":  "audio/He is crying.mp3"
+    },
+    {
+        "image":  "He is dead.jpg",
+        "word":  "He is dead",
+        "audio":  "audio/He is dead.mp3"
+    },
+    {
+        "image":  "He is drunk.png",
+        "word":  "He is drunk",
+        "audio":  "audio/He is drunk.mp3"
+    },
+    {
+        "image":  "He is eating spaghetti.webp",
+        "word":  "He is eating spaghetti",
+        "audio":  "audio/He is eating spaghetti.mp3"
+    },
+    {
+        "image":  "He is eating.gif",
+        "word":  "He is eating",
+        "audio":  "audio/He is eating.mp3"
+    },
+    {
+        "image":  "He is eating.png",
+        "word":  "He is eating",
+        "audio":  "audio/He is eating.mp3"
+    },
+    {
+        "image":  "He is fat.webp",
+        "word":  "He is fat",
+        "audio":  "audio/He is fat.mp3"
+    },
+    {
+        "image":  "He is handsome.jpg",
+        "word":  "He is handsome",
+        "audio":  "audio/He is handsome.mp3"
+    },
+    {
+        "image":  "He is hungry.jpg",
+        "word":  "He is hungry",
+        "audio":  "audio/He is hungry.mp3"
+    },
+    {
+        "image":  "He is listening to music.gif",
+        "word":  "He is listening to music",
+        "audio":  "audio/He is listening to music.mp3"
+    },
+    {
+        "image":  "He is looking at the calandar.png",
+        "word":  "He is looking at the calandar",
+        "audio":  "audio/He is looking at the calandar.mp3"
+    },
+    {
+        "image":  "He is nervous.png",
+        "word":  "He is nervous",
+        "audio":  "audio/He is nervous.mp3"
+    },
+    {
+        "image":  "He is painting himself.webp",
+        "word":  "He is painting himself",
+        "audio":  "audio/He is painting himself.mp3"
+    },
+    {
+        "image":  "He is painting.webp",
+        "word":  "He is painting",
+        "audio":  "audio/He is painting.mp3"
+    },
+    {
+        "image":  "He is playing a saxaphone.webp",
+        "word":  "He is playing a saxaphone",
+        "audio":  "audio/He is playing a saxaphone.mp3"
+    },
+    {
+        "image":  "He is playing an ukulele.gif",
+        "word":  "He is playing an ukulele",
+        "audio":  "audio/He is playing an ukulele.mp3"
+    },
+    {
+        "image":  "He is playing drums.gif",
+        "word":  "He is playing drums",
+        "audio":  "audio/He is playing drums.mp3"
+    },
+    {
+        "image":  "He is playing guitar.webp",
+        "word":  "He is playing guitar",
+        "audio":  "audio/He is playing guitar.mp3"
+    },
+    {
+        "image":  "He is playing keyboard.gif",
+        "word":  "He is playing keyboard",
+        "audio":  "audio/He is playing keyboard.mp3"
+    },
+    {
+        "image":  "He is playing piano.gif",
+        "word":  "He is playing piano",
+        "audio":  "audio/He is playing piano.mp3"
+    },
+    {
+        "image":  "He is reading a book.webp",
+        "word":  "He is reading a book",
+        "audio":  "audio/He is reading a book.mp3"
+    },
+    {
+        "image":  "He is reading a newspaper.gif",
+        "word":  "He is reading a newspaper",
+        "audio":  "audio/He is reading a newspaper.mp3"
+    },
+    {
+        "image":  "He is riding a horse.jpg",
+        "word":  "He is riding a horse",
+        "audio":  "audio/He is riding a horse.mp3"
+    },
+    {
+        "image":  "He is riding an elephant.jpg",
+        "word":  "He is riding an elephant",
+        "audio":  "audio/He is riding an elephant.mp3"
+    },
+    {
+        "image":  "He is riding an ostrich.jpg",
+        "word":  "He is riding an ostrich",
+        "audio":  "audio/He is riding an ostrich.mp3"
+    },
+    {
+        "image":  "He is running..PNG",
+        "word":  "He is running.",
+        "audio":  "audio/He is running..mp3"
+    },
+    {
+        "image":  "He is scared.jpg",
+        "word":  "He is scared",
+        "audio":  "audio/He is scared.mp3"
+    },
+    {
+        "image":  "He is sick.jpg",
+        "word":  "He is sick",
+        "audio":  "audio/He is sick.mp3"
+    },
+    {
+        "image":  "He is skateboarding..jpg",
+        "word":  "He is skateboarding.",
+        "audio":  "audio/He is skateboarding..mp3"
+    },
+    {
+        "image":  "He is sleeping.png",
+        "word":  "He is sleeping",
+        "audio":  "audio/He is sleeping.mp3"
+    },
+    {
+        "image":  "He is snowboarding.jpg",
+        "word":  "He is snowboarding",
+        "audio":  "audio/He is snowboarding.mp3"
+    },
+    {
+        "image":  "He is strong.jpg",
+        "word":  "He is strong",
+        "audio":  "audio/He is strong.mp3"
+    },
+    {
+        "image":  "He is strong.png",
+        "word":  "He is strong",
+        "audio":  "audio/He is strong.mp3"
+    },
+    {
+        "image":  "He is studying hard.png",
+        "word":  "He is studying hard",
+        "audio":  "audio/He is studying hard.mp3"
+    },
+    {
+        "image":  "He is studying.png",
+        "word":  "He is studying",
+        "audio":  "audio/He is studying.mp3"
+    },
+    {
+        "image":  "He is surfing.webp",
+        "word":  "He is surfing",
+        "audio":  "audio/He is surfing.mp3"
+    },
+    {
+        "image":  "He is taking a shower.gif",
+        "word":  "He is taking a shower",
+        "audio":  "audio/He is taking a shower.mp3"
+    },
+    {
+        "image":  "He is tired(1).png",
+        "word":  "He is tired",
+        "audio":  "audio/He is tired.mp3"
+    },
+    {
+        "image":  "He is tired.png",
+        "word":  "He is tired",
+        "audio":  "audio/He is tired.mp3"
+    },
+    {
+        "image":  "He is ugly.jpg",
+        "word":  "He is ugly",
+        "audio":  "audio/He is ugly.mp3"
+    },
+    {
+        "image":  "He is waiting for a bus.jpg",
+        "word":  "He is waiting for a bus",
+        "audio":  "audio/He is waiting for a bus.mp3"
+    },
+    {
+        "image":  "He is watching the fire.png",
+        "word":  "He is watching the fire",
+        "audio":  "audio/He is watching the fire.mp3"
+    },
+    {
+        "image":  "He is watching TV.jpg",
+        "word":  "He is watching TV",
+        "audio":  "audio/He is watching TV.mp3"
+    },
+    {
+        "image":  "He is wearing shorts.png",
+        "word":  "He is wearing shorts",
+        "audio":  "audio/He is wearing shorts.mp3"
+    },
+    {
+        "image":  "He is wet..gif",
+        "word":  "He is wet.",
+        "audio":  "audio/He is wet..mp3"
+    },
+    {
+        "image":  "He likes beer.png",
+        "word":  "He likes beer",
+        "audio":  "audio/He likes beer.mp3"
+    },
+    {
+        "image":  "He wants food.gif",
+        "word":  "He wants food",
+        "audio":  "audio/He wants food.mp3"
+    },
+    {
+        "image":  "headache.gif",
+        "word":  "headache",
+        "audio":  "audio/headache.mp3"
+    },
+    {
+        "image":  "heart (2).png",
+        "word":  "heart",
+        "audio":  "audio/heart.mp3"
+    },
+    {
+        "image":  "heart.png",
+        "word":  "heart",
+        "audio":  "audio/heart.mp3"
+    },
+    {
+        "image":  "heart.webp",
+        "word":  "heart",
+        "audio":  "audio/heart.mp3"
+    },
+    {
+        "image":  "heavy and light.webp",
+        "word":  "heavy and light",
+        "audio":  "audio/heavy and light.mp3"
+    },
+    {
+        "image":  "hedgehog.png",
+        "word":  "hedgehog",
+        "audio":  "audio/hedgehog.mp3"
+    },
+    {
+        "image":  "helicopter.png",
+        "word":  "helicopter",
+        "audio":  "audio/helicopter.mp3"
+    },
+    {
+        "image":  "helicopter.webp",
+        "word":  "helicopter",
+        "audio":  "audio/helicopter.mp3"
+    },
+    {
+        "image":  "Help me.png",
+        "word":  "Help me",
+        "audio":  "audio/Help me.mp3"
+    },
+    {
+        "image":  "hen.jpg",
+        "word":  "hen",
+        "audio":  "audio/hen.mp3"
+    },
+    {
+        "image":  "Here you are.gif",
+        "word":  "Here you are",
+        "audio":  "audio/Here you are.mp3"
+    },
+    {
+        "image":  "He\u0027s cool..jpg",
+        "word":  "He\u0027s cool.",
+        "audio":  "audio/He\u0027s cool..mp3"
+    },
+    {
+        "image":  "He\u0027s cutting paper.jpg",
+        "word":  "He\u0027s cutting paper",
+        "audio":  "audio/He\u0027s cutting paper.mp3"
+    },
+    {
+        "image":  "He\u0027s doing laundry.jpg",
+        "word":  "He\u0027s doing laundry",
+        "audio":  "audio/He\u0027s doing laundry.mp3"
+    },
+    {
+        "image":  "He\u0027s listening to music.jpg",
+        "word":  "He\u0027s listening to music",
+        "audio":  "audio/He\u0027s listening to music.mp3"
+    },
+    {
+        "image":  "He\u0027s painting.jpg",
+        "word":  "He\u0027s painting",
+        "audio":  "audio/He\u0027s painting.mp3"
+    },
+    {
+        "image":  "He\u0027s playing piano.jpg",
+        "word":  "He\u0027s playing piano",
+        "audio":  "audio/He\u0027s playing piano.mp3"
+    },
+    {
+        "image":  "He\u0027s reading a book.jpg",
+        "word":  "He\u0027s reading a book",
+        "audio":  "audio/He\u0027s reading a book.mp3"
+    },
+    {
+        "image":  "He\u0027s riding a motorbike.jpg",
+        "word":  "He\u0027s riding a motorbike",
+        "audio":  "audio/He\u0027s riding a motorbike.mp3"
+    },
+    {
+        "image":  "He\u0027s skateboarding.jpg",
+        "word":  "He\u0027s skateboarding",
+        "audio":  "audio/He\u0027s skateboarding.mp3"
+    },
+    {
+        "image":  "He\u0027s taking a bath.jpg",
+        "word":  "He\u0027s taking a bath",
+        "audio":  "audio/He\u0027s taking a bath.mp3"
+    },
+    {
+        "image":  "He\u0027s using the toilet.jpg",
+        "word":  "He\u0027s using the toilet",
+        "audio":  "audio/He\u0027s using the toilet.mp3"
+    },
+    {
+        "image":  "He\u0027s very strong.jpg",
+        "word":  "He\u0027s very strong",
+        "audio":  "audio/He\u0027s very strong.mp3"
+    },
+    {
+        "image":  "He\u0027s washing his hands.jpg",
+        "word":  "He\u0027s washing his hands",
+        "audio":  "audio/He\u0027s washing his hands.mp3"
+    },
+    {
+        "image":  "He\u0027s working.jpg",
+        "word":  "He\u0027s working",
+        "audio":  "audio/He\u0027s working.mp3"
+    },
+    {
+        "image":  "hey (1).gif",
+        "word":  "hey",
+        "audio":  "audio/hey.mp3"
+    },
+    {
+        "image":  "hey (2).gif",
+        "word":  "hey",
+        "audio":  "audio/hey.mp3"
+    },
+    {
+        "image":  "hey.gif",
+        "word":  "hey",
+        "audio":  "audio/hey.mp3"
+    },
+    {
+        "image":  "hide and seek.png",
+        "word":  "hide and seek",
+        "audio":  "audio/hide and seek.mp3"
+    },
+    {
+        "image":  "high five.gif",
+        "word":  "high five",
+        "audio":  "audio/high five.mp3"
+    },
+    {
+        "image":  "hip.jpg",
+        "word":  "hip",
+        "audio":  "audio/hip.mp3"
+    },
+    {
+        "image":  "hippo (2).jpg",
+        "word":  "hippo",
+        "audio":  "audio/hippo.mp3"
+    },
+    {
+        "image":  "Hippo.jpg",
+        "word":  "Hippo",
+        "audio":  "audio/hippo.mp3"
+    },
+    {
+        "image":  "hippo.png",
+        "word":  "hippo",
+        "audio":  "audio/hippo.mp3"
+    },
+    {
+        "image":  "His hair looks like noodles.webp",
+        "word":  "His hair looks like noodles",
+        "audio":  "audio/His hair looks like noodles.mp3"
+    },
+    {
+        "image":  "hit (2).gif",
+        "word":  "hit",
+        "audio":  "audio/hit.mp3"
+    },
+    {
+        "image":  "hit.gif",
+        "word":  "hit",
+        "audio":  "audio/hit.mp3"
+    },
+    {
+        "image":  "hmmm.gif",
+        "word":  "hmmm",
+        "audio":  "audio/hmmm.mp3"
+    },
+    {
+        "image":  "honey comb.webp",
+        "word":  "honey comb",
+        "audio":  "audio/honey comb.mp3"
+    },
+    {
+        "image":  "horse riding.png",
+        "word":  "horse riding",
+        "audio":  "audio/horse riding.mp3"
+    },
+    {
+        "image":  "horse.jpg",
+        "word":  "horse",
+        "audio":  "audio/horse.mp3"
+    },
+    {
+        "image":  "horse.webp",
+        "word":  "horse",
+        "audio":  "audio/horse.mp3"
+    },
+    {
+        "image":  "hospital.jpg",
+        "word":  "hospital",
+        "audio":  "audio/hospital.mp3"
+    },
+    {
+        "image":  "hospital.png",
+        "word":  "hospital",
+        "audio":  "audio/hospital.mp3"
+    },
+    {
+        "image":  "hot air balloon.webp",
+        "word":  "hot air balloon",
+        "audio":  "audio/hot air balloon.mp3"
+    },
+    {
+        "image":  "hot and cold.webp",
+        "word":  "hot and cold",
+        "audio":  "audio/hot and cold.mp3"
+    },
+    {
+        "image":  "hot dog.jpg",
+        "word":  "hot dog",
+        "audio":  "audio/hot dog.mp3"
+    },
+    {
+        "image":  "hot dog.png",
+        "word":  "hot dog",
+        "audio":  "audio/hot dog.mp3"
+    },
+    {
+        "image":  "hot(2).gif",
+        "word":  "hot",
+        "audio":  "audio/hot.mp3"
+    },
+    {
+        "image":  "hot.gif",
+        "word":  "hot",
+        "audio":  "audio/hot.mp3"
+    },
+    {
+        "image":  "hot.jpeg",
+        "word":  "hot",
+        "audio":  "audio/hot.mp3"
+    },
+    {
+        "image":  "hotdog.webp",
+        "word":  "hotdog",
+        "audio":  "audio/hotdog.mp3"
+    },
+    {
+        "image":  "house.png",
+        "word":  "house",
+        "audio":  "audio/house.mp3"
+    },
+    {
+        "image":  "hug (2).gif",
+        "word":  "hug",
+        "audio":  "audio/hug.mp3"
+    },
+    {
+        "image":  "hug.gif",
+        "word":  "hug",
+        "audio":  "audio/hug.mp3"
+    },
+    {
+        "image":  "hug.jpg",
+        "word":  "hug",
+        "audio":  "audio/hug.mp3"
+    },
+    {
+        "image":  "hugging.png",
+        "word":  "hugging",
+        "audio":  "audio/hugging.mp3"
+    },
+    {
+        "image":  "husband.png",
+        "word":  "husband",
+        "audio":  "audio/husband.mp3"
+    },
+    {
+        "image":  "hut.png",
+        "word":  "hut",
+        "audio":  "audio/hut.mp3"
+    },
+    {
+        "image":  "I don\u0027t know.png",
+        "word":  "I don\u0027t know",
+        "audio":  "audio/I don\u0027t know.mp3"
+    },
+    {
+        "image":  "I feel sick.png",
+        "word":  "I feel sick",
+        "audio":  "audio/I feel sick.mp3"
+    },
+    {
+        "image":  "I got a present.gif",
+        "word":  "I got a present",
+        "audio":  "audio/I got a present.mp3"
+    },
+    {
+        "image":  "I hurt my knee.jpg",
+        "word":  "I hurt my knee",
+        "audio":  "audio/I hurt my knee.mp3"
+    },
+    {
+        "image":  "I know.png",
+        "word":  "I know",
+        "audio":  "audio/I know.mp3"
+    },
+    {
+        "image":  "I love you.png",
+        "word":  "I love you",
+        "audio":  "audio/I love you.mp3"
+    },
+    {
+        "image":  "I want food.gif",
+        "word":  "I want food",
+        "audio":  "audio/I want food.mp3"
+    },
+    {
+        "image":  "I.png",
+        "word":  "I",
+        "audio":  "audio/I.mp3"
+    },
+    {
+        "image":  "ice (2).jpg",
+        "word":  "ice",
+        "audio":  "audio/ice.mp3"
+    },
+    {
+        "image":  "ice.jpg",
+        "word":  "ice",
+        "audio":  "audio/ice.mp3"
+    },
+    {
+        "image":  "ice.png",
+        "word":  "ice",
+        "audio":  "audio/ice.mp3"
+    },
+    {
+        "image":  "ice.webp",
+        "word":  "ice",
+        "audio":  "audio/ice.mp3"
+    },
+    {
+        "image":  "icecream.jpg",
+        "word":  "icecream",
+        "audio":  "audio/icecream.mp3"
+    },
+    {
+        "image":  "Ichy.gif",
+        "word":  "Ichy",
+        "audio":  "audio/Ichy.mp3"
+    },
+    {
+        "image":  "iguana.jpg",
+        "word":  "iguana",
+        "audio":  "audio/iguana.mp3"
+    },
+    {
+        "image":  "in the oven.gif",
+        "word":  "in the oven",
+        "audio":  "audio/in the oven.mp3"
+    },
+    {
+        "image":  "ink.jpg",
+        "word":  "ink",
+        "audio":  "audio/ink.mp3"
+    },
+    {
+        "image":  "island.png",
+        "word":  "island",
+        "audio":  "audio/island.mp3"
+    },
+    {
+        "image":  "It looks like a dolphin.jpg",
+        "word":  "It looks like a dolphin",
+        "audio":  "audio/It looks like a dolphin.mp3"
+    },
+    {
+        "image":  "It looks like an ear.jpg",
+        "word":  "It looks like an ear",
+        "audio":  "audio/It looks like an ear.mp3"
+    },
+    {
+        "image":  "It\u0027s a black sheep.png",
+        "word":  "It\u0027s a black sheep",
+        "audio":  "audio/It\u0027s a black sheep.mp3"
+    },
+    {
+        "image":  "It\u0027s hot.gif",
+        "word":  "It\u0027s hot",
+        "audio":  "audio/It\u0027s hot.mp3"
+    },
+    {
+        "image":  "It\u0027s my birthday..jpg",
+        "word":  "It\u0027s my birthday.",
+        "audio":  "audio/It\u0027s my birthday..mp3"
+    },
+    {
+        "image":  "It\u0027s nice.webp",
+        "word":  "It\u0027s nice",
+        "audio":  "audio/It\u0027s nice.mp3"
+    },
+    {
+        "image":  "It\u0027s raining.jpg",
+        "word":  "It\u0027s raining",
+        "audio":  "audio/It\u0027s raining.mp3"
+    },
+    {
+        "image":  "It\u0027s snowing.png",
+        "word":  "It\u0027s snowing",
+        "audio":  "audio/It\u0027s snowing.mp3"
+    },
+    {
+        "image":  "ivy.jpg",
+        "word":  "ivy",
+        "audio":  "audio/ivy.mp3"
+    },
+    {
+        "image":  "J.png",
+        "word":  "J",
+        "audio":  "audio/J.mp3"
+    },
+    {
+        "image":  "jack o lantern.webp",
+        "word":  "jack o lantern",
+        "audio":  "audio/jack o lantern.mp3"
+    },
+    {
+        "image":  "jam.webp",
+        "word":  "jam",
+        "audio":  "audio/jam.mp3"
+    },
+    {
+        "image":  "jar.png",
+        "word":  "jar",
+        "audio":  "audio/jar.mp3"
+    },
+    {
+        "image":  "jeans.jpg",
+        "word":  "jeans",
+        "audio":  "audio/jeans.mp3"
+    },
+    {
+        "image":  "jellyfish (2).webp",
+        "word":  "jellyfish",
+        "audio":  "audio/jellyfish.mp3"
+    },
+    {
+        "image":  "jellyfish(1).gif",
+        "word":  "jellyfish",
+        "audio":  "audio/jellyfish.mp3"
+    },
+    {
+        "image":  "jellyfish(2).gif",
+        "word":  "jellyfish",
+        "audio":  "audio/jellyfish.mp3"
+    },
+    {
+        "image":  "jellyfish.gif",
+        "word":  "jellyfish",
+        "audio":  "audio/jellyfish.mp3"
+    },
+    {
+        "image":  "jellyfish.webp",
+        "word":  "jellyfish",
+        "audio":  "audio/jellyfish.mp3"
+    },
+    {
+        "image":  "jet.webp",
+        "word":  "jet",
+        "audio":  "audio/jet.mp3"
+    },
+    {
+        "image":  "jiggle.gif",
+        "word":  "jiggle",
+        "audio":  "audio/jiggle.mp3"
+    },
+    {
+        "image":  "jog.jpg",
+        "word":  "jog",
+        "audio":  "audio/jog.mp3"
+    },
+    {
+        "image":  "jogging.gif",
+        "word":  "jogging",
+        "audio":  "audio/jogging.mp3"
+    },
+    {
+        "image":  "jumping (2).gif",
+        "word":  "jumping",
+        "audio":  "audio/jumping.mp3"
+    },
+    {
+        "image":  "jumping.gif",
+        "word":  "jumping",
+        "audio":  "audio/jumping.mp3"
+    },
+    {
+        "image":  "K.png",
+        "word":  "K",
+        "audio":  "audio/K.mp3"
+    },
+    {
+        "image":  "kangaroo.jpg",
+        "word":  "kangaroo",
+        "audio":  "audio/kangaroo.mp3"
+    },
+    {
+        "image":  "kettle(1).gif",
+        "word":  "kettle",
+        "audio":  "audio/kettle.mp3"
+    },
+    {
+        "image":  "kettle.gif",
+        "word":  "kettle",
+        "audio":  "audio/kettle.mp3"
+    },
+    {
+        "image":  "kid.jpg",
+        "word":  "kid",
+        "audio":  "audio/kid.mp3"
+    },
+    {
+        "image":  "king and queen.webp",
+        "word":  "king and queen",
+        "audio":  "audio/king and queen.mp3"
+    },
+    {
+        "image":  "king.jpg",
+        "word":  "king",
+        "audio":  "audio/king.mp3"
+    },
+    {
+        "image":  "kiss.png",
+        "word":  "kiss",
+        "audio":  "audio/kiss.mp3"
+    },
+    {
+        "image":  "kitchen table.webp",
+        "word":  "kitchen table",
+        "audio":  "audio/kitchen table.mp3"
+    },
+    {
+        "image":  "kite.gif",
+        "word":  "kite",
+        "audio":  "audio/kite.mp3"
+    },
+    {
+        "image":  "kite.webp",
+        "word":  "kite",
+        "audio":  "audio/kite.mp3"
+    },
+    {
+        "image":  "kittens.webp",
+        "word":  "kittens",
+        "audio":  "audio/kittens.mp3"
+    },
+    {
+        "image":  "kiwi.jpg",
+        "word":  "kiwi",
+        "audio":  "audio/kiwi.mp3"
+    },
+    {
+        "image":  "knife.png",
+        "word":  "knife",
+        "audio":  "audio/knife.mp3"
+    },
+    {
+        "image":  "knot.webp",
+        "word":  "knot",
+        "audio":  "audio/knot.mp3"
+    },
+    {
+        "image":  "Koala.jpg",
+        "word":  "Koala",
+        "audio":  "audio/Koala.mp3"
+    },
+    {
+        "image":  "koala.png",
+        "word":  "koala",
+        "audio":  "audio/Koala.mp3"
+    },
+    {
+        "image":  "Koala.webp",
+        "word":  "Koala",
+        "audio":  "audio/Koala.mp3"
+    },
+    {
+        "image":  "L.png",
+        "word":  "L",
+        "audio":  "audio/L.mp3"
+    },
+    {
+        "image":  "lab.JPG",
+        "word":  "lab",
+        "audio":  "audio/lab.mp3"
+    },
+    {
+        "image":  "ladder.png",
+        "word":  "ladder",
+        "audio":  "audio/ladder.mp3"
+    },
+    {
+        "image":  "lady.png",
+        "word":  "lady",
+        "audio":  "audio/lady.mp3"
+    },
+    {
+        "image":  "ladybug (2).jpg",
+        "word":  "ladybug",
+        "audio":  "audio/ladybug.mp3"
+    },
+    {
+        "image":  "ladybug (3).jpg",
+        "word":  "ladybug",
+        "audio":  "audio/ladybug.mp3"
+    },
+    {
+        "image":  "ladybug.jpg",
+        "word":  "ladybug",
+        "audio":  "audio/ladybug.mp3"
+    },
+    {
+        "image":  "ladybug.PNG",
+        "word":  "ladybug",
+        "audio":  "audio/ladybug.mp3"
+    },
+    {
+        "image":  "ladybug.webp",
+        "word":  "ladybug",
+        "audio":  "audio/ladybug.mp3"
+    },
+    {
+        "image":  "lake.jpg",
+        "word":  "lake",
+        "audio":  "audio/lake.mp3"
+    },
+    {
+        "image":  "laptop.webp",
+        "word":  "laptop",
+        "audio":  "audio/laptop.mp3"
+    },
+    {
+        "image":  "laugh.gif",
+        "word":  "laugh",
+        "audio":  "audio/laugh.mp3"
+    },
+    {
+        "image":  "laughing.gif",
+        "word":  "laughing",
+        "audio":  "audio/laughing.mp3"
+    },
+    {
+        "image":  "leaf.jpg",
+        "word":  "leaf",
+        "audio":  "audio/leaf.mp3"
+    },
+    {
+        "image":  "leaves.jpg",
+        "word":  "leaves",
+        "audio":  "audio/leaves.mp3"
+    },
+    {
+        "image":  "lemon.png",
+        "word":  "lemon",
+        "audio":  "audio/lemon.mp3"
+    },
+    {
+        "image":  "lemur.jpeg",
+        "word":  "lemur",
+        "audio":  "audio/lemur.mp3"
+    },
+    {
+        "image":  "lemur.webp",
+        "word":  "lemur",
+        "audio":  "audio/lemur.mp3"
+    },
+    {
+        "image":  "letter.png",
+        "word":  "letter",
+        "audio":  "audio/letter.mp3"
+    },
+    {
+        "image":  "lettuce.jpg",
+        "word":  "lettuce",
+        "audio":  "audio/lettuce.mp3"
+    },
+    {
+        "image":  "lick (2).gif",
+        "word":  "lick",
+        "audio":  "audio/lick.mp3"
+    },
+    {
+        "image":  "lick(1).gif",
+        "word":  "lick",
+        "audio":  "audio/lick.mp3"
+    },
+    {
+        "image":  "lick.gif",
+        "word":  "lick",
+        "audio":  "audio/lick.mp3"
+    },
+    {
+        "image":  "lid.jpg",
+        "word":  "lid",
+        "audio":  "audio/lid.mp3"
+    },
+    {
+        "image":  "light and heavy.webp",
+        "word":  "light and heavy",
+        "audio":  "audio/light and heavy.mp3"
+    },
+    {
+        "image":  "lighthouse (2).webp",
+        "word":  "lighthouse",
+        "audio":  "audio/lighthouse.mp3"
+    },
+    {
+        "image":  "lighthouse(1).webp",
+        "word":  "lighthouse",
+        "audio":  "audio/lighthouse.mp3"
+    },
+    {
+        "image":  "lighthouse.webp",
+        "word":  "lighthouse",
+        "audio":  "audio/lighthouse.mp3"
+    },
+    {
+        "image":  "lightning (2).gif",
+        "word":  "lightning",
+        "audio":  "audio/lightning.mp3"
+    },
+    {
+        "image":  "lightning (3).gif",
+        "word":  "lightning",
+        "audio":  "audio/lightning.mp3"
+    },
+    {
+        "image":  "lightning(1).png",
+        "word":  "lightning",
+        "audio":  "audio/lightning.mp3"
+    },
+    {
+        "image":  "lightning.gif",
+        "word":  "lightning",
+        "audio":  "audio/lightning.mp3"
+    },
+    {
+        "image":  "lightning.png",
+        "word":  "lightning",
+        "audio":  "audio/lightning.mp3"
+    },
+    {
+        "image":  "lime.jpg",
+        "word":  "lime",
+        "audio":  "audio/lime.mp3"
+    },
+    {
+        "image":  "lion (2).webp",
+        "word":  "lion",
+        "audio":  "audio/lion.mp3"
+    },
+    {
+        "image":  "lion(2).jpg",
+        "word":  "lion",
+        "audio":  "audio/lion.mp3"
+    },
+    {
+        "image":  "lion.jpg",
+        "word":  "lion",
+        "audio":  "audio/lion.mp3"
+    },
+    {
+        "image":  "lipstick.avif",
+        "word":  "lipstick",
+        "audio":  "audio/lipstick.mp3"
+    },
+    {
+        "image":  "lipstick.jpg",
+        "word":  "lipstick",
+        "audio":  "audio/lipstick.mp3"
+    },
+    {
+        "image":  "listen to music.jpg",
+        "word":  "listen to music",
+        "audio":  "audio/listen to music.mp3"
+    },
+    {
+        "image":  "living room.jpg",
+        "word":  "living room",
+        "audio":  "audio/living room.mp3"
+    },
+    {
+        "image":  "lizzard.jpg",
+        "word":  "lizzard",
+        "audio":  "audio/lizzard.mp3"
+    },
+    {
+        "image":  "lobster 1.jpg",
+        "word":  "lobster",
+        "audio":  "audio/lobster.mp3"
+    },
+    {
+        "image":  "lobster(2).jpg",
+        "word":  "lobster",
+        "audio":  "audio/lobster.mp3"
+    },
+    {
+        "image":  "lobster.jpg",
+        "word":  "lobster",
+        "audio":  "audio/lobster.mp3"
+    },
+    {
+        "image":  "lobster.png",
+        "word":  "lobster",
+        "audio":  "audio/lobster.mp3"
+    },
+    {
+        "image":  "lobster.webp",
+        "word":  "lobster",
+        "audio":  "audio/lobster.mp3"
+    },
+    {
+        "image":  "lock and key.webp",
+        "word":  "lock and key",
+        "audio":  "audio/lock and key.mp3"
+    },
+    {
+        "image":  "log.jpg",
+        "word":  "log",
+        "audio":  "audio/log.mp3"
+    },
+    {
+        "image":  "log.png",
+        "word":  "log",
+        "audio":  "audio/log.mp3"
+    },
+    {
+        "image":  "london (2).jpg",
+        "word":  "london",
+        "audio":  "audio/london.mp3"
+    },
+    {
+        "image":  "long legs.jpg",
+        "word":  "long legs",
+        "audio":  "audio/long legs.mp3"
+    },
+    {
+        "image":  "looking at his watch.gif",
+        "word":  "looking at his watch",
+        "audio":  "audio/looking at his watch.mp3"
+    },
+    {
+        "image":  "looking outside.webp",
+        "word":  "looking outside",
+        "audio":  "audio/looking outside.mp3"
+    },
+    {
+        "image":  "looks crazy.gif",
+        "word":  "looks crazy",
+        "audio":  "audio/looks crazy.mp3"
+    },
+    {
+        "image":  "looks like a dinosaur.jpg",
+        "word":  "looks like a dinosaur",
+        "audio":  "audio/looks like a dinosaur.mp3"
+    },
+    {
+        "image":  "looks like a sad face..webp",
+        "word":  "looks like a sad face.",
+        "audio":  "audio/looks like a sad face..mp3"
+    },
+    {
+        "image":  "love(1).gif",
+        "word":  "love",
+        "audio":  "audio/love.mp3"
+    },
+    {
+        "image":  "love.png",
+        "word":  "love",
+        "audio":  "audio/love.mp3"
+    },
+    {
+        "image":  "low battery.jpg",
+        "word":  "low battery",
+        "audio":  "audio/low battery.mp3"
+    },
+    {
+        "image":  "M.png",
+        "word":  "M",
+        "audio":  "audio/M.mp3"
+    },
+    {
+        "image":  "maggots.jpg",
+        "word":  "maggots",
+        "audio":  "audio/maggots.mp3"
+    },
+    {
+        "image":  "magician.jpg",
+        "word":  "magician",
+        "audio":  "audio/magician.mp3"
+    },
+    {
+        "image":  "magician.webp",
+        "word":  "magician",
+        "audio":  "audio/magician.mp3"
+    },
+    {
+        "image":  "make a sandwhich.jpg",
+        "word":  "make a sandwhich",
+        "audio":  "audio/make a sandwhich.mp3"
+    },
+    {
+        "image":  "makeup.gif",
+        "word":  "makeup",
+        "audio":  "audio/makeup.mp3"
+    },
+    {
+        "image":  "making pizza.jpg",
+        "word":  "making pizza",
+        "audio":  "audio/making pizza.mp3"
+    },
+    {
+        "image":  "man.gif",
+        "word":  "man",
+        "audio":  "audio/man.mp3"
+    },
+    {
+        "image":  "man.jpg",
+        "word":  "man",
+        "audio":  "audio/man.mp3"
+    },
+    {
+        "image":  "man.png",
+        "word":  "man",
+        "audio":  "audio/man.mp3"
+    },
+    {
+        "image":  "Mango.jpg",
+        "word":  "Mango",
+        "audio":  "audio/mango.mp3"
+    },
+    {
+        "image":  "mango.png",
+        "word":  "mango",
+        "audio":  "audio/mango.mp3"
+    },
+    {
+        "image":  "map.gif",
+        "word":  "map",
+        "audio":  "audio/map.mp3"
+    },
+    {
+        "image":  "map.png",
+        "word":  "map",
+        "audio":  "audio/map.mp3"
+    },
+    {
+        "image":  "married.png",
+        "word":  "married",
+        "audio":  "audio/married.mp3"
+    },
+    {
+        "image":  "mat.jpg",
+        "word":  "mat",
+        "audio":  "audio/mat.mp3"
+    },
+    {
+        "image":  "may.webp",
+        "word":  "may",
+        "audio":  "audio/may.mp3"
+    },
+    {
+        "image":  "meat.png",
+        "word":  "meat",
+        "audio":  "audio/meat.mp3"
+    },
+    {
+        "image":  "melon soda.jpg",
+        "word":  "melon soda",
+        "audio":  "audio/melon soda.mp3"
+    },
+    {
+        "image":  "melon.jpg",
+        "word":  "melon",
+        "audio":  "audio/melon.mp3"
+    },
+    {
+        "image":  "melting.webp",
+        "word":  "melting",
+        "audio":  "audio/melting.mp3"
+    },
+    {
+        "image":  "men.jpg",
+        "word":  "men",
+        "audio":  "audio/men.mp3"
+    },
+    {
+        "image":  "mermaid(1).webp",
+        "word":  "mermaid",
+        "audio":  "audio/mermaid.mp3"
+    },
+    {
+        "image":  "mermaid.jpg",
+        "word":  "mermaid",
+        "audio":  "audio/mermaid.mp3"
+    },
+    {
+        "image":  "mermaid.webp",
+        "word":  "mermaid",
+        "audio":  "audio/mermaid.mp3"
+    },
+    {
+        "image":  "messy tidy.gif",
+        "word":  "messy tidy",
+        "audio":  "audio/messy tidy.mp3"
+    },
+    {
+        "image":  "microwave.gif",
+        "word":  "microwave",
+        "audio":  "audio/microwave.mp3"
+    },
+    {
+        "image":  "milk.png",
+        "word":  "milk",
+        "audio":  "audio/milk.mp3"
+    },
+    {
+        "image":  "milkshakes.jpg",
+        "word":  "milkshakes",
+        "audio":  "audio/milkshakes.mp3"
+    },
+    {
+        "image":  "mime.gif",
+        "word":  "mime",
+        "audio":  "audio/mime.mp3"
+    },
+    {
+        "image":  "mirror.jpg",
+        "word":  "mirror",
+        "audio":  "audio/mirror.mp3"
+    },
+    {
+        "image":  "mix (2).gif",
+        "word":  "mix",
+        "audio":  "audio/mix.mp3"
+    },
+    {
+        "image":  "mix(1).gif",
+        "word":  "mix",
+        "audio":  "audio/mix.mp3"
+    },
+    {
+        "image":  "mix.gif",
+        "word":  "mix",
+        "audio":  "audio/mix.mp3"
+    },
+    {
+        "image":  "mix.jpg",
+        "word":  "mix",
+        "audio":  "audio/mix.mp3"
+    },
+    {
+        "image":  "mole(1).jpg",
+        "word":  "mole",
+        "audio":  "audio/mole.mp3"
+    },
+    {
+        "image":  "mole.jpg",
+        "word":  "mole",
+        "audio":  "audio/mole.mp3"
+    },
+    {
+        "image":  "mom.webp",
+        "word":  "mom",
+        "audio":  "audio/mom.mp3"
+    },
+    {
+        "image":  "mona lisa.jpg",
+        "word":  "mona lisa",
+        "audio":  "audio/mona lisa.mp3"
+    },
+    {
+        "image":  "money.png",
+        "word":  "money",
+        "audio":  "audio/money.mp3"
+    },
+    {
+        "image":  "monkey japaense.jpg",
+        "word":  "monkey japaense",
+        "audio":  "audio/monkey japaense.mp3"
+    },
+    {
+        "image":  "monkey.jpg",
+        "word":  "monkey",
+        "audio":  "audio/monkey.mp3"
+    },
+    {
+        "image":  "monkey.png",
+        "word":  "monkey",
+        "audio":  "audio/monkey.mp3"
+    },
+    {
+        "image":  "moon.jpg",
+        "word":  "moon",
+        "audio":  "audio/moon.mp3"
+    },
+    {
+        "image":  "Moose.jpg",
+        "word":  "Moose",
+        "audio":  "audio/Moose.mp3"
+    },
+    {
+        "image":  "mop.gif",
+        "word":  "mop",
+        "audio":  "audio/mop.mp3"
+    },
+    {
+        "image":  "mosquito.png",
+        "word":  "mosquito",
+        "audio":  "audio/mosquito.mp3"
+    },
+    {
+        "image":  "motorbike (2).png",
+        "word":  "motorbike",
+        "audio":  "audio/motorbike.mp3"
+    },
+    {
+        "image":  "motorbike.png",
+        "word":  "motorbike",
+        "audio":  "audio/motorbike.mp3"
+    },
+    {
+        "image":  "mountain.jpg",
+        "word":  "mountain",
+        "audio":  "audio/mountain.mp3"
+    },
+    {
+        "image":  "mountain.png",
+        "word":  "mountain",
+        "audio":  "audio/mountain.mp3"
+    },
+    {
+        "image":  "mountain.webp",
+        "word":  "mountain",
+        "audio":  "audio/mountain.mp3"
+    },
+    {
+        "image":  "mouse.jpeg",
+        "word":  "mouse",
+        "audio":  "audio/mouse.mp3"
+    },
+    {
+        "image":  "mouse.png",
+        "word":  "mouse",
+        "audio":  "audio/mouse.mp3"
+    },
+    {
+        "image":  "mouth.png",
+        "word":  "mouth",
+        "audio":  "audio/mouth.mp3"
+    },
+    {
+        "image":  "mug.jpg",
+        "word":  "mug",
+        "audio":  "audio/mug.mp3"
+    },
+    {
+        "image":  "muscles.gif",
+        "word":  "muscles",
+        "audio":  "audio/muscles.mp3"
+    },
+    {
+        "image":  "mushroom(2).jpeg",
+        "word":  "mushroom",
+        "audio":  "audio/mushroom.mp3"
+    },
+    {
+        "image":  "mushroom.jpg",
+        "word":  "mushroom",
+        "audio":  "audio/mushroom.mp3"
+    },
+    {
+        "image":  "mustache.jpg",
+        "word":  "mustache",
+        "audio":  "audio/mustache.mp3"
+    },
+    {
+        "image":  "N.png",
+        "word":  "N",
+        "audio":  "audio/N.mp3"
+    },
+    {
+        "image":  "nail clipper.jpg",
+        "word":  "nail clipper",
+        "audio":  "audio/nail clipper.mp3"
+    },
+    {
+        "image":  "nail clippers.jpg",
+        "word":  "nail clippers",
+        "audio":  "audio/nail clippers.mp3"
+    },
+    {
+        "image":  "nails.webp",
+        "word":  "nails",
+        "audio":  "audio/nails.mp3"
+    },
+    {
+        "image":  "nap.gif",
+        "word":  "nap",
+        "audio":  "audio/nap.mp3"
+    },
+    {
+        "image":  "napkin.jpg",
+        "word":  "napkin",
+        "audio":  "audio/napkin.mp3"
+    },
+    {
+        "image":  "nest.png",
+        "word":  "nest",
+        "audio":  "audio/nest.mp3"
+    },
+    {
+        "image":  "net 3.jpg",
+        "word":  "net",
+        "audio":  "audio/net.mp3"
+    },
+    {
+        "image":  "net.jpg",
+        "word":  "net",
+        "audio":  "audio/net.mp3"
+    },
+    {
+        "image":  "net.png",
+        "word":  "net",
+        "audio":  "audio/net.mp3"
+    },
+    {
+        "image":  "newspaper(1).jpg",
+        "word":  "newspaper",
+        "audio":  "audio/newspaper.mp3"
+    },
+    {
+        "image":  "newspaper.jpg",
+        "word":  "newspaper",
+        "audio":  "audio/newspaper.mp3"
+    },
+    {
+        "image":  "nice house.png",
+        "word":  "nice house",
+        "audio":  "audio/nice house.mp3"
+    },
+    {
+        "image":  "nightime(2).jpg",
+        "word":  "nightime",
+        "audio":  "audio/nightime.mp3"
+    },
+    {
+        "image":  "nightime.webp",
+        "word":  "nightime",
+        "audio":  "audio/nightime.mp3"
+    },
+    {
+        "image":  "nighttime.gif",
+        "word":  "nighttime",
+        "audio":  "audio/nighttime.mp3"
+    },
+    {
+        "image":  "nine.png",
+        "word":  "nine",
+        "audio":  "audio/nine.mp3"
+    },
+    {
+        "image":  "No fishing.png",
+        "word":  "No fishing",
+        "audio":  "audio/No fishing.mp3"
+    },
+    {
+        "image":  "no thank you!.gif",
+        "word":  "no thank you!",
+        "audio":  "audio/no thank you!.mp3"
+    },
+    {
+        "image":  "nod.gif",
+        "word":  "nod",
+        "audio":  "audio/nod.mp3"
+    },
+    {
+        "image":  "not good.gif",
+        "word":  "not good",
+        "audio":  "audio/not good.mp3"
+    },
+    {
+        "image":  "nun.webp",
+        "word":  "nun",
+        "audio":  "audio/nun.mp3"
+    },
+    {
+        "image":  "nut (2).jpg",
+        "word":  "nut",
+        "audio":  "audio/nut.mp3"
+    },
+    {
+        "image":  "nut(1).jpg",
+        "word":  "nut",
+        "audio":  "audio/nut.mp3"
+    },
+    {
+        "image":  "nut(2).jpg",
+        "word":  "nut",
+        "audio":  "audio/nut.mp3"
+    },
+    {
+        "image":  "nut.jpg",
+        "word":  "nut",
+        "audio":  "audio/nut.mp3"
+    },
+    {
+        "image":  "nuts.jpg",
+        "word":  "nuts",
+        "audio":  "audio/nuts.mp3"
+    },
+    {
+        "image":  "o.png",
+        "word":  "o",
+        "audio":  "audio/o.mp3"
+    },
+    {
+        "image":  "octopus(2).webp",
+        "word":  "octopus",
+        "audio":  "audio/octopus.mp3"
+    },
+    {
+        "image":  "octopus.jpg",
+        "word":  "octopus",
+        "audio":  "audio/octopus.mp3"
+    },
+    {
+        "image":  "office.jpg",
+        "word":  "office",
+        "audio":  "audio/office.mp3"
+    },
+    {
+        "image":  "Oh My God!.png",
+        "word":  "Oh My God!",
+        "audio":  "audio/Oh My God!.mp3"
+    },
+    {
+        "image":  "OH MY GOD.jpg",
+        "word":  "OH MY GOD",
+        "audio":  "audio/OH MY GOD.mp3"
+    },
+    {
+        "image":  "OH NO!.gif",
+        "word":  "OH NO!",
+        "audio":  "audio/OH NO!.mp3"
+    },
+    {
+        "image":  "OK.png",
+        "word":  "OK",
+        "audio":  "audio/OK.mp3"
+    },
+    {
+        "image":  "old man.png",
+        "word":  "old man",
+        "audio":  "audio/old man.mp3"
+    },
+    {
+        "image":  "old woman.png",
+        "word":  "old woman",
+        "audio":  "audio/old woman.mp3"
+    },
+    {
+        "image":  "old(2).jpg",
+        "word":  "old",
+        "audio":  "audio/old.mp3"
+    },
+    {
+        "image":  "old.jpg",
+        "word":  "old",
+        "audio":  "audio/old.mp3"
+    },
+    {
+        "image":  "on and off.gif",
+        "word":  "on and off",
+        "audio":  "audio/on and off.mp3"
+    },
+    {
+        "image":  "one thousand yen.jpg",
+        "word":  "one thousand yen",
+        "audio":  "audio/one thousand yen.mp3"
+    },
+    {
+        "image":  "one.gif",
+        "word":  "one",
+        "audio":  "audio/one.mp3"
+    },
+    {
+        "image":  "one.png",
+        "word":  "one",
+        "audio":  "audio/one.mp3"
+    },
+    {
+        "image":  "onion.png",
+        "word":  "onion",
+        "audio":  "audio/onion.mp3"
+    },
+    {
+        "image":  "open close.gif",
+        "word":  "open close",
+        "audio":  "audio/open close.mp3"
+    },
+    {
+        "image":  "open the window.png",
+        "word":  "open the window",
+        "audio":  "audio/open the window.mp3"
+    },
+    {
+        "image":  "orange 2.jpeg",
+        "word":  "orange",
+        "audio":  "audio/orange.mp3"
+    },
+    {
+        "image":  "orangutan (2).webp",
+        "word":  "orangutan",
+        "audio":  "audio/orangutan.mp3"
+    },
+    {
+        "image":  "orangutan.webp",
+        "word":  "orangutan",
+        "audio":  "audio/orangutan.mp3"
+    },
+    {
+        "image":  "otter (1).webp",
+        "word":  "otter",
+        "audio":  "audio/otter.mp3"
+    },
+    {
+        "image":  "otter.webp",
+        "word":  "otter",
+        "audio":  "audio/otter.mp3"
+    },
+    {
+        "image":  "owch.png",
+        "word":  "owch",
+        "audio":  "audio/owch.mp3"
+    },
+    {
+        "image":  "owl(1).jpg",
+        "word":  "owl",
+        "audio":  "audio/owl.mp3"
+    },
+    {
+        "image":  "owl(1).webp",
+        "word":  "owl",
+        "audio":  "audio/owl.mp3"
+    },
+    {
+        "image":  "owl.jpg",
+        "word":  "owl",
+        "audio":  "audio/owl.mp3"
+    },
+    {
+        "image":  "owl.webp",
+        "word":  "owl",
+        "audio":  "audio/owl.mp3"
+    },
+    {
+        "image":  "P.png",
+        "word":  "P",
+        "audio":  "audio/P.mp3"
+    },
+    {
+        "image":  "package.png",
+        "word":  "package",
+        "audio":  "audio/package.mp3"
+    },
+    {
+        "image":  "painting.gif",
+        "word":  "painting",
+        "audio":  "audio/painting.mp3"
+    },
+    {
+        "image":  "painting.webp",
+        "word":  "painting",
+        "audio":  "audio/painting.mp3"
+    },
+    {
+        "image":  "pan.jpg",
+        "word":  "pan",
+        "audio":  "audio/pan.mp3"
+    },
+    {
+        "image":  "pancakes(2).webp",
+        "word":  "pancakes",
+        "audio":  "audio/pancakes.mp3"
+    },
+    {
+        "image":  "pancakes.png",
+        "word":  "pancakes",
+        "audio":  "audio/pancakes.mp3"
+    },
+    {
+        "image":  "panda.png",
+        "word":  "panda",
+        "audio":  "audio/panda.mp3"
+    },
+    {
+        "image":  "pants.jpg",
+        "word":  "pants",
+        "audio":  "audio/pants.mp3"
+    },
+    {
+        "image":  "parrot (2).png",
+        "word":  "parrot",
+        "audio":  "audio/parrot.mp3"
+    },
+    {
+        "image":  "parrot(2).webp",
+        "word":  "parrot",
+        "audio":  "audio/parrot.mp3"
+    },
+    {
+        "image":  "parrot.png",
+        "word":  "parrot",
+        "audio":  "audio/parrot.mp3"
+    },
+    {
+        "image":  "parrot.webp",
+        "word":  "parrot",
+        "audio":  "audio/parrot.mp3"
+    },
+    {
+        "image":  "pat (1).gif",
+        "word":  "pat",
+        "audio":  "audio/pat.mp3"
+    },
+    {
+        "image":  "pat (2).gif",
+        "word":  "pat",
+        "audio":  "audio/pat.mp3"
+    },
+    {
+        "image":  "pat pat.gif",
+        "word":  "pat pat",
+        "audio":  "audio/pat pat.mp3"
+    },
+    {
+        "image":  "pat.gif",
+        "word":  "pat",
+        "audio":  "audio/pat.mp3"
+    },
+    {
+        "image":  "path.jpg",
+        "word":  "path",
+        "audio":  "audio/path.mp3"
+    },
+    {
+        "image":  "paying.jpg",
+        "word":  "paying",
+        "audio":  "audio/paying.mp3"
+    },
+    {
+        "image":  "peach.webp",
+        "word":  "peach",
+        "audio":  "audio/peach.mp3"
+    },
+    {
+        "image":  "peacock feather.jpg",
+        "word":  "peacock feather",
+        "audio":  "audio/peacock feather.mp3"
+    },
+    {
+        "image":  "peacock.webp",
+        "word":  "peacock",
+        "audio":  "audio/peacock.mp3"
+    },
+    {
+        "image":  "peanut butter.webp",
+        "word":  "peanut butter",
+        "audio":  "audio/peanut butter.mp3"
+    },
+    {
+        "image":  "peas(1).jpg",
+        "word":  "peas",
+        "audio":  "audio/peas.mp3"
+    },
+    {
+        "image":  "peas.jpg",
+        "word":  "peas",
+        "audio":  "audio/peas.mp3"
+    },
+    {
+        "image":  "pee.gif",
+        "word":  "pee",
+        "audio":  "audio/pee.mp3"
+    },
+    {
+        "image":  "pee.jpg",
+        "word":  "pee",
+        "audio":  "audio/pee.mp3"
+    },
+    {
+        "image":  "peel(1).gif",
+        "word":  "peel",
+        "audio":  "audio/peel.mp3"
+    },
+    {
+        "image":  "peel.gif",
+        "word":  "peel",
+        "audio":  "audio/peel.mp3"
+    },
+    {
+        "image":  "peeling.gif",
+        "word":  "peeling",
+        "audio":  "audio/peeling.mp3"
+    },
+    {
+        "image":  "peg.jpg",
+        "word":  "peg",
+        "audio":  "audio/peg.mp3"
+    },
+    {
+        "image":  "pen.jpg",
+        "word":  "pen",
+        "audio":  "audio/pen.mp3"
+    },
+    {
+        "image":  "pencil.png",
+        "word":  "pencil",
+        "audio":  "audio/pencil.mp3"
+    },
+    {
+        "image":  "penguin (1).webp",
+        "word":  "penguin",
+        "audio":  "audio/penguin.mp3"
+    },
+    {
+        "image":  "penguin(1).webp",
+        "word":  "penguin",
+        "audio":  "audio/penguin.mp3"
+    },
+    {
+        "image":  "penguin(45).png",
+        "word":  "penguin",
+        "audio":  "audio/penguin.mp3"
+    },
+    {
+        "image":  "penguin.webp",
+        "word":  "penguin",
+        "audio":  "audio/penguin.mp3"
+    },
+    {
+        "image":  "pens (2).jpg",
+        "word":  "pens",
+        "audio":  "audio/pens.mp3"
+    },
+    {
+        "image":  "perfume.gif",
+        "word":  "perfume",
+        "audio":  "audio/perfume.mp3"
+    },
+    {
+        "image":  "photos.png",
+        "word":  "photos",
+        "audio":  "audio/photos.mp3"
+    },
+    {
+        "image":  "piano.webp",
+        "word":  "piano",
+        "audio":  "audio/piano.mp3"
+    },
+    {
+        "image":  "pick your nose.gif",
+        "word":  "pick your nose",
+        "audio":  "audio/pick your nose.mp3"
+    },
+    {
+        "image":  "pie.jpg",
+        "word":  "pie",
+        "audio":  "audio/pie.mp3"
+    },
+    {
+        "image":  "pier.webp",
+        "word":  "pier",
+        "audio":  "audio/pier.mp3"
+    },
+    {
+        "image":  "pig (2).jpg",
+        "word":  "pig",
+        "audio":  "audio/pig.mp3"
+    },
+    {
+        "image":  "pig.gif",
+        "word":  "pig",
+        "audio":  "audio/pig.mp3"
+    },
+    {
+        "image":  "pig.jpg",
+        "word":  "pig",
+        "audio":  "audio/pig.mp3"
+    },
+    {
+        "image":  "pig.png",
+        "word":  "pig",
+        "audio":  "audio/pig.mp3"
+    },
+    {
+        "image":  "pigeon.jpg",
+        "word":  "pigeon",
+        "audio":  "audio/pigeon.mp3"
+    },
+    {
+        "image":  "pigs.webp",
+        "word":  "pigs",
+        "audio":  "audio/pigs.mp3"
+    },
+    {
+        "image":  "pillow.avif",
+        "word":  "pillow",
+        "audio":  "audio/pillow.mp3"
+    },
+    {
+        "image":  "pillow.png",
+        "word":  "pillow",
+        "audio":  "audio/pillow.mp3"
+    },
+    {
+        "image":  "pin.PNG",
+        "word":  "pin",
+        "audio":  "audio/pin.mp3"
+    },
+    {
+        "image":  "pineapple.jpg",
+        "word":  "pineapple",
+        "audio":  "audio/pineapple.mp3"
+    },
+    {
+        "image":  "pineapple.png",
+        "word":  "pineapple",
+        "audio":  "audio/pineapple.mp3"
+    },
+    {
+        "image":  "pirate.webp",
+        "word":  "pirate",
+        "audio":  "audio/pirate.mp3"
+    },
+    {
+        "image":  "planet.png",
+        "word":  "planet",
+        "audio":  "audio/planet.mp3"
+    },
+    {
+        "image":  "plant(1).webp",
+        "word":  "plant",
+        "audio":  "audio/plant.mp3"
+    },
+    {
+        "image":  "plant.png",
+        "word":  "plant",
+        "audio":  "audio/plant.mp3"
+    },
+    {
+        "image":  "planting.webp",
+        "word":  "planting",
+        "audio":  "audio/planting.mp3"
+    },
+    {
+        "image":  "play the drums.jpg",
+        "word":  "play the drums",
+        "audio":  "audio/play the drums.mp3"
+    },
+    {
+        "image":  "play the guitar.jpg",
+        "word":  "play the guitar",
+        "audio":  "audio/play the guitar.mp3"
+    },
+    {
+        "image":  "play the piano.jpg",
+        "word":  "play the piano",
+        "audio":  "audio/play the piano.mp3"
+    },
+    {
+        "image":  "polar bear.webp",
+        "word":  "polar bear",
+        "audio":  "audio/polar bear.mp3"
+    },
+    {
+        "image":  "police.jpg",
+        "word":  "police",
+        "audio":  "audio/police.mp3"
+    },
+    {
+        "image":  "poo.gif",
+        "word":  "poo",
+        "audio":  "audio/poo.mp3"
+    },
+    {
+        "image":  "poo.jpg",
+        "word":  "poo",
+        "audio":  "audio/poo.mp3"
+    },
+    {
+        "image":  "poo.png",
+        "word":  "poo",
+        "audio":  "audio/poo.mp3"
+    },
+    {
+        "image":  "pooing.gif",
+        "word":  "pooing",
+        "audio":  "audio/pooing.mp3"
+    },
+    {
+        "image":  "pop.gif",
+        "word":  "pop",
+        "audio":  "audio/pop.mp3"
+    },
+    {
+        "image":  "pork.jpg",
+        "word":  "pork",
+        "audio":  "audio/pork.mp3"
+    },
+    {
+        "image":  "pot.jpg",
+        "word":  "pot",
+        "audio":  "audio/pot.mp3"
+    },
+    {
+        "image":  "potato chips.jpg",
+        "word":  "potato chips",
+        "audio":  "audio/potato chips.mp3"
+    },
+    {
+        "image":  "potatoes.webp",
+        "word":  "potatoes",
+        "audio":  "audio/potatoes.mp3"
+    },
+    {
+        "image":  "pregnant.webp",
+        "word":  "pregnant",
+        "audio":  "audio/pregnant.mp3"
+    },
+    {
+        "image":  "present.png",
+        "word":  "present",
+        "audio":  "audio/present.mp3"
+    },
+    {
+        "image":  "presentation.png",
+        "word":  "presentation",
+        "audio":  "audio/presentation.mp3"
+    },
+    {
+        "image":  "pretty pig.webp",
+        "word":  "pretty pig",
+        "audio":  "audio/pretty pig.mp3"
+    },
+    {
+        "image":  "pretty.jpg",
+        "word":  "pretty",
+        "audio":  "audio/pretty.mp3"
+    },
+    {
+        "image":  "prince charming.png",
+        "word":  "prince charming",
+        "audio":  "audio/prince charming.mp3"
+    },
+    {
+        "image":  "puddle.webp",
+        "word":  "puddle",
+        "audio":  "audio/puddle.mp3"
+    },
+    {
+        "image":  "pull.webp",
+        "word":  "pull",
+        "audio":  "audio/pull.mp3"
+    },
+    {
+        "image":  "pumpkin.webp",
+        "word":  "pumpkin",
+        "audio":  "audio/pumpkin.mp3"
+    },
+    {
+        "image":  "punch.gif",
+        "word":  "punch",
+        "audio":  "audio/punch.mp3"
+    },
+    {
+        "image":  "puppet.gif",
+        "word":  "puppet",
+        "audio":  "audio/puppet.mp3"
+    },
+    {
+        "image":  "push the button(2).gif",
+        "word":  "push the button",
+        "audio":  "audio/push the button.mp3"
+    },
+    {
+        "image":  "push the button.gif",
+        "word":  "push the button",
+        "audio":  "audio/push the button.mp3"
+    },
+    {
+        "image":  "pyramids.png",
+        "word":  "pyramids",
+        "audio":  "audio/pyramids.mp3"
+    },
+    {
+        "image":  "Q.png",
+        "word":  "Q",
+        "audio":  "audio/Q.mp3"
+    },
+    {
+        "image":  "R.png",
+        "word":  "R",
+        "audio":  "audio/R.mp3"
+    },
+    {
+        "image":  "rabbit.jpg",
+        "word":  "rabbit",
+        "audio":  "audio/rabbit.mp3"
+    },
+    {
+        "image":  "rabbit.png",
+        "word":  "rabbit",
+        "audio":  "audio/rabbit.mp3"
+    },
+    {
+        "image":  "rabbit.webp",
+        "word":  "rabbit",
+        "audio":  "audio/rabbit.mp3"
+    },
+    {
+        "image":  "raccoon.png",
+        "word":  "raccoon",
+        "audio":  "audio/raccoon.mp3"
+    },
+    {
+        "image":  "racing car.png",
+        "word":  "racing car",
+        "audio":  "audio/racing car.mp3"
+    },
+    {
+        "image":  "rainbow.jpg",
+        "word":  "rainbow",
+        "audio":  "audio/rainbow.mp3"
+    },
+    {
+        "image":  "rainbow.png",
+        "word":  "rainbow",
+        "audio":  "audio/rainbow.mp3"
+    },
+    {
+        "image":  "raining.png",
+        "word":  "raining",
+        "audio":  "audio/raining.mp3"
+    },
+    {
+        "image":  "raise your hand.gif",
+        "word":  "raise your hand",
+        "audio":  "audio/raise your hand.mp3"
+    },
+    {
+        "image":  "ramen.webp",
+        "word":  "ramen",
+        "audio":  "audio/ramen.mp3"
+    },
+    {
+        "image":  "ran.gif",
+        "word":  "ran",
+        "audio":  "audio/ran.mp3"
+    },
+    {
+        "image":  "rat.jpg",
+        "word":  "rat",
+        "audio":  "audio/rat.mp3"
+    },
+    {
+        "image":  "red moon.gif",
+        "word":  "red moon",
+        "audio":  "audio/red moon.mp3"
+    },
+    {
+        "image":  "red moon.jpg",
+        "word":  "red moon",
+        "audio":  "audio/red moon.mp3"
+    },
+    {
+        "image":  "red.jpg",
+        "word":  "red",
+        "audio":  "audio/red.mp3"
+    },
+    {
+        "image":  "reindeer.png",
+        "word":  "reindeer",
+        "audio":  "audio/reindeer.mp3"
+    },
+    {
+        "image":  "remote control.jpg",
+        "word":  "remote control",
+        "audio":  "audio/remote control.mp3"
+    },
+    {
+        "image":  "remote.jpg",
+        "word":  "remote",
+        "audio":  "audio/remote.mp3"
+    },
+    {
+        "image":  "Rhino.jpg",
+        "word":  "Rhino",
+        "audio":  "audio/Rhino.mp3"
+    },
+    {
+        "image":  "rhinoceros.png",
+        "word":  "rhinoceros",
+        "audio":  "audio/rhinoceros.mp3"
+    },
+    {
+        "image":  "ribbon.png",
+        "word":  "ribbon",
+        "audio":  "audio/ribbon.mp3"
+    },
+    {
+        "image":  "rice ball.gif",
+        "word":  "rice ball",
+        "audio":  "audio/rice ball.mp3"
+    },
+    {
+        "image":  "ride a bike.png",
+        "word":  "ride a bike",
+        "audio":  "audio/ride a bike.mp3"
+    },
+    {
+        "image":  "ring.png",
+        "word":  "ring",
+        "audio":  "audio/ring.mp3"
+    },
+    {
+        "image":  "rip.gif",
+        "word":  "rip",
+        "audio":  "audio/rip.mp3"
+    },
+    {
+        "image":  "river.jpg",
+        "word":  "river",
+        "audio":  "audio/river.mp3"
+    },
+    {
+        "image":  "river.png",
+        "word":  "river",
+        "audio":  "audio/river.mp3"
+    },
+    {
+        "image":  "road.jpg",
+        "word":  "road",
+        "audio":  "audio/road.mp3"
+    },
+    {
+        "image":  "roast chicken.webp",
+        "word":  "roast chicken",
+        "audio":  "audio/roast chicken.mp3"
+    },
+    {
+        "image":  "roast potatoes.webp",
+        "word":  "roast potatoes",
+        "audio":  "audio/roast potatoes.mp3"
+    },
+    {
+        "image":  "robot.jpg",
+        "word":  "robot",
+        "audio":  "audio/robot.mp3"
+    },
+    {
+        "image":  "rocket.gif",
+        "word":  "rocket",
+        "audio":  "audio/rocket.mp3"
+    },
+    {
+        "image":  "rocket.webp",
+        "word":  "rocket",
+        "audio":  "audio/rocket.mp3"
+    },
+    {
+        "image":  "rooster.jpg",
+        "word":  "rooster",
+        "audio":  "audio/rooster.mp3"
+    },
+    {
+        "image":  "rooster.png",
+        "word":  "rooster",
+        "audio":  "audio/rooster.mp3"
+    },
+    {
+        "image":  "rose.PNG",
+        "word":  "rose",
+        "audio":  "audio/rose.mp3"
+    },
+    {
+        "image":  "rub.gif",
+        "word":  "rub",
+        "audio":  "audio/rub.mp3"
+    },
+    {
+        "image":  "rug.JPG",
+        "word":  "rug",
+        "audio":  "audio/rug.mp3"
+    },
+    {
+        "image":  "run (2).gif",
+        "word":  "run",
+        "audio":  "audio/run.mp3"
+    },
+    {
+        "image":  "run away.gif",
+        "word":  "run away",
+        "audio":  "audio/run away.mp3"
+    },
+    {
+        "image":  "run.gif",
+        "word":  "run",
+        "audio":  "audio/run.mp3"
+    },
+    {
+        "image":  "run.jpg",
+        "word":  "run",
+        "audio":  "audio/run.mp3"
+    },
+    {
+        "image":  "runny nose(1).gif",
+        "word":  "runny nose",
+        "audio":  "audio/runny nose.mp3"
+    },
+    {
+        "image":  "runny nose.gif",
+        "word":  "runny nose",
+        "audio":  "audio/runny nose.mp3"
+    },
+    {
+        "image":  "S.png",
+        "word":  "S",
+        "audio":  "audio/S.mp3"
+    },
+    {
+        "image":  "sad (2).gif",
+        "word":  "sad",
+        "audio":  "audio/sad.mp3"
+    },
+    {
+        "image":  "sad(1).gif",
+        "word":  "sad",
+        "audio":  "audio/sad.mp3"
+    },
+    {
+        "image":  "sad(2).gif",
+        "word":  "sad",
+        "audio":  "audio/sad.mp3"
+    },
+    {
+        "image":  "sad.gif",
+        "word":  "sad",
+        "audio":  "audio/sad.mp3"
+    },
+    {
+        "image":  "sad.jpg",
+        "word":  "sad",
+        "audio":  "audio/sad.mp3"
+    },
+    {
+        "image":  "sad.png",
+        "word":  "sad",
+        "audio":  "audio/sad.mp3"
+    },
+    {
+        "image":  "sand.jpg",
+        "word":  "sand",
+        "audio":  "audio/sand.mp3"
+    },
+    {
+        "image":  "sand.webp",
+        "word":  "sand",
+        "audio":  "audio/sand.mp3"
+    },
+    {
+        "image":  "sandcastle(1).webp",
+        "word":  "sandcastle",
+        "audio":  "audio/sandcastle.mp3"
+    },
+    {
+        "image":  "sandcastle.webp",
+        "word":  "sandcastle",
+        "audio":  "audio/sandcastle.mp3"
+    },
+    {
+        "image":  "sandles.gif",
+        "word":  "sandles",
+        "audio":  "audio/sandles.mp3"
+    },
+    {
+        "image":  "sandwhich.jpg",
+        "word":  "sandwhich",
+        "audio":  "audio/sandwhich.mp3"
+    },
+    {
+        "image":  "sandwich.png",
+        "word":  "sandwich",
+        "audio":  "audio/sandwich.mp3"
+    },
+    {
+        "image":  "santa clause.png",
+        "word":  "santa clause",
+        "audio":  "audio/santa clause.mp3"
+    },
+    {
+        "image":  "santa.jpg",
+        "word":  "santa",
+        "audio":  "audio/santa.mp3"
+    },
+    {
+        "image":  "saw.gif",
+        "word":  "saw",
+        "audio":  "audio/saw.mp3"
+    },
+    {
+        "image":  "saxaphone.gif",
+        "word":  "saxaphone",
+        "audio":  "audio/saxaphone.mp3"
+    },
+    {
+        "image":  "saxaphone.webp",
+        "word":  "saxaphone",
+        "audio":  "audio/saxaphone.mp3"
+    },
+    {
+        "image":  "scared.jpg",
+        "word":  "scared",
+        "audio":  "audio/scared.mp3"
+    },
+    {
+        "image":  "scary(1).jpg",
+        "word":  "scary",
+        "audio":  "audio/scary.mp3"
+    },
+    {
+        "image":  "scary(2).jpg",
+        "word":  "scary",
+        "audio":  "audio/scary.mp3"
+    },
+    {
+        "image":  "scary(3).jpg",
+        "word":  "scary",
+        "audio":  "audio/scary.mp3"
+    },
+    {
+        "image":  "scary.jpg",
+        "word":  "scary",
+        "audio":  "audio/scary.mp3"
+    },
+    {
+        "image":  "school.jpg",
+        "word":  "school",
+        "audio":  "audio/school.mp3"
+    },
+    {
+        "image":  "science (2).jpg",
+        "word":  "science",
+        "audio":  "audio/science.mp3"
+    },
+    {
+        "image":  "science.jpg",
+        "word":  "science",
+        "audio":  "audio/science.mp3"
+    },
+    {
+        "image":  "scientist.png",
+        "word":  "scientist",
+        "audio":  "audio/scientist.mp3"
+    },
+    {
+        "image":  "scooter.png",
+        "word":  "scooter",
+        "audio":  "audio/scooter.mp3"
+    },
+    {
+        "image":  "scorpion.png",
+        "word":  "scorpion",
+        "audio":  "audio/scorpion.mp3"
+    },
+    {
+        "image":  "scratching.gif",
+        "word":  "scratching",
+        "audio":  "audio/scratching.mp3"
+    },
+    {
+        "image":  "scream shout.jpg",
+        "word":  "scream shout",
+        "audio":  "audio/scream shout.mp3"
+    },
+    {
+        "image":  "screwdriver.png",
+        "word":  "screwdriver",
+        "audio":  "audio/screwdriver.mp3"
+    },
+    {
+        "image":  "scrolling (1).gif",
+        "word":  "scrolling",
+        "audio":  "audio/scrolling.mp3"
+    },
+    {
+        "image":  "scrolling.gif",
+        "word":  "scrolling",
+        "audio":  "audio/scrolling.mp3"
+    },
+    {
+        "image":  "scuba diving.gif",
+        "word":  "scuba diving",
+        "audio":  "audio/scuba diving.mp3"
+    },
+    {
+        "image":  "sea.png",
+        "word":  "sea",
+        "audio":  "audio/sea.mp3"
+    },
+    {
+        "image":  "seahorse.webp",
+        "word":  "seahorse",
+        "audio":  "audio/seahorse.mp3"
+    },
+    {
+        "image":  "seal(1).webp",
+        "word":  "seal",
+        "audio":  "audio/seal.mp3"
+    },
+    {
+        "image":  "seal(2).webp",
+        "word":  "seal",
+        "audio":  "audio/seal.mp3"
+    },
+    {
+        "image":  "seal.webp",
+        "word":  "seal",
+        "audio":  "audio/seal.mp3"
+    },
+    {
+        "image":  "seals.webp",
+        "word":  "seals",
+        "audio":  "audio/seals.mp3"
+    },
+    {
+        "image":  "seaweed(1).webp",
+        "word":  "seaweed",
+        "audio":  "audio/seaweed.mp3"
+    },
+    {
+        "image":  "seaweed.webp",
+        "word":  "seaweed",
+        "audio":  "audio/seaweed.mp3"
+    },
+    {
+        "image":  "seven.png",
+        "word":  "seven",
+        "audio":  "audio/seven.mp3"
+    },
+    {
+        "image":  "shade.png",
+        "word":  "shade",
+        "audio":  "audio/shade.mp3"
+    },
+    {
+        "image":  "shadow.gif",
+        "word":  "shadow",
+        "audio":  "audio/shadow.mp3"
+    },
+    {
+        "image":  "shark.jpg",
+        "word":  "shark",
+        "audio":  "audio/shark.mp3"
+    },
+    {
+        "image":  "shave.gif",
+        "word":  "shave",
+        "audio":  "audio/shave.mp3"
+    },
+    {
+        "image":  "She can skateboad.png",
+        "word":  "She can skateboad",
+        "audio":  "audio/She can skateboad.mp3"
+    },
+    {
+        "image":  "She feels hot..jpeg",
+        "word":  "She feels hot.",
+        "audio":  "audio/She feels hot..mp3"
+    },
+    {
+        "image":  "She has a big cup of coffee..webp",
+        "word":  "She has a big cup of coffee.",
+        "audio":  "audio/She has a big cup of coffee..mp3"
+    },
+    {
+        "image":  "She has a big head..jpg",
+        "word":  "She has a big head.",
+        "audio":  "audio/She has a big head..mp3"
+    },
+    {
+        "image":  "She has blue hair.webp",
+        "word":  "She has blue hair",
+        "audio":  "audio/She has blue hair.mp3"
+    },
+    {
+        "image":  "She has green eyes.webp",
+        "word":  "She has green eyes",
+        "audio":  "audio/She has green eyes.mp3"
+    },
+    {
+        "image":  "She has purple hair..webp",
+        "word":  "She has purple hair.",
+        "audio":  "audio/She has purple hair..mp3"
+    },
+    {
+        "image":  "She has yellow hair.webp",
+        "word":  "She has yellow hair",
+        "audio":  "audio/She has yellow hair.mp3"
+    },
+    {
+        "image":  "she is angry(1).gif",
+        "word":  "she is angry",
+        "audio":  "audio/she is angry.mp3"
+    },
+    {
+        "image":  "She is angry(2).jpg",
+        "word":  "She is angry",
+        "audio":  "audio/she is angry.mp3"
+    },
+    {
+        "image":  "she is angry.png",
+        "word":  "she is angry",
+        "audio":  "audio/she is angry.mp3"
+    },
+    {
+        "image":  "She is at the beach.webp",
+        "word":  "She is at the beach",
+        "audio":  "audio/She is at the beach.mp3"
+    },
+    {
+        "image":  "She is bald.png",
+        "word":  "She is bald",
+        "audio":  "audio/She is bald.mp3"
+    },
+    {
+        "image":  "She is cleaning.png",
+        "word":  "She is cleaning",
+        "audio":  "audio/She is cleaning.mp3"
+    },
+    {
+        "image":  "She is cooking.jpg",
+        "word":  "She is cooking",
+        "audio":  "audio/She is cooking.mp3"
+    },
+    {
+        "image":  "She is crying(1).png",
+        "word":  "She is crying",
+        "audio":  "audio/She is crying.mp3"
+    },
+    {
+        "image":  "she is crying.webp",
+        "word":  "she is crying",
+        "audio":  "audio/She is crying.mp3"
+    },
+    {
+        "image":  "She is drinking milk.gif",
+        "word":  "She is drinking milk",
+        "audio":  "audio/She is drinking milk.mp3"
+    },
+    {
+        "image":  "She is flying a plane.gif",
+        "word":  "She is flying a plane",
+        "audio":  "audio/She is flying a plane.mp3"
+    },
+    {
+        "image":  "She is hot..jpg",
+        "word":  "She is hot.",
+        "audio":  "audio/She is hot..mp3"
+    },
+    {
+        "image":  "she is hot.png",
+        "word":  "she is hot",
+        "audio":  "audio/she is hot.mp3"
+    },
+    {
+        "image":  "She is in the ball pit.webp",
+        "word":  "She is in the ball pit",
+        "audio":  "audio/She is in the ball pit.mp3"
+    },
+    {
+        "image":  "She is listening to music(1).png",
+        "word":  "She is listening to music",
+        "audio":  "audio/She is listening to music.mp3"
+    },
+    {
+        "image":  "She is listening to music.png",
+        "word":  "She is listening to music",
+        "audio":  "audio/She is listening to music.mp3"
+    },
+    {
+        "image":  "She is looking at the calandar.png",
+        "word":  "She is looking at the calandar",
+        "audio":  "audio/She is looking at the calandar.mp3"
+    },
+    {
+        "image":  "She is looking at the moon.webp",
+        "word":  "She is looking at the moon",
+        "audio":  "audio/She is looking at the moon.mp3"
+    },
+    {
+        "image":  "She is looking out the window.webp",
+        "word":  "She is looking out the window",
+        "audio":  "audio/She is looking out the window.mp3"
+    },
+    {
+        "image":  "She is nervous.png",
+        "word":  "She is nervous",
+        "audio":  "audio/She is nervous.mp3"
+    },
+    {
+        "image":  "She is not happy..png",
+        "word":  "She is not happy.",
+        "audio":  "audio/She is not happy..mp3"
+    },
+    {
+        "image":  "She is not wearing a hat.png",
+        "word":  "She is not wearing a hat",
+        "audio":  "audio/She is not wearing a hat.mp3"
+    },
+    {
+        "image":  "she is playing drums.webp",
+        "word":  "she is playing drums",
+        "audio":  "audio/she is playing drums.mp3"
+    },
+    {
+        "image":  "She is playing the saxaphone.webp",
+        "word":  "She is playing the saxaphone",
+        "audio":  "audio/She is playing the saxaphone.mp3"
+    },
+    {
+        "image":  "She is playing with the sand.webp",
+        "word":  "She is playing with the sand",
+        "audio":  "audio/She is playing with the sand.mp3"
+    },
+    {
+        "image":  "She is reading a book.gif",
+        "word":  "She is reading a book",
+        "audio":  "audio/She is reading a book.mp3"
+    },
+    {
+        "image":  "She is riding a bike.webp",
+        "word":  "She is riding a bike",
+        "audio":  "audio/She is riding a bike.mp3"
+    },
+    {
+        "image":  "she is sad.png",
+        "word":  "she is sad",
+        "audio":  "audio/she is sad.mp3"
+    },
+    {
+        "image":  "She is scared.png",
+        "word":  "She is scared",
+        "audio":  "audio/She is scared.mp3"
+    },
+    {
+        "image":  "She is scary(2).jpg",
+        "word":  "She is scary",
+        "audio":  "audio/She is scary.mp3"
+    },
+    {
+        "image":  "She is shopping.jpg",
+        "word":  "She is shopping",
+        "audio":  "audio/She is shopping.mp3"
+    },
+    {
+        "image":  "She is sick..png",
+        "word":  "She is sick.",
+        "audio":  "audio/She is sick..mp3"
+    },
+    {
+        "image":  "She is strong.jpg",
+        "word":  "She is strong",
+        "audio":  "audio/She is strong.mp3"
+    },
+    {
+        "image":  "She is strong.png",
+        "word":  "She is strong",
+        "audio":  "audio/She is strong.mp3"
+    },
+    {
+        "image":  "She is strong.webp",
+        "word":  "She is strong",
+        "audio":  "audio/She is strong.mp3"
+    },
+    {
+        "image":  "She is studying hard.png",
+        "word":  "She is studying hard",
+        "audio":  "audio/She is studying hard.mp3"
+    },
+    {
+        "image":  "She is studying.png",
+        "word":  "She is studying",
+        "audio":  "audio/She is studying.mp3"
+    },
+    {
+        "image":  "She is surfing.webp",
+        "word":  "She is surfing",
+        "audio":  "audio/She is surfing.mp3"
+    },
+    {
+        "image":  "she is tired (1).png",
+        "word":  "she is tired",
+        "audio":  "audio/she is tired.mp3"
+    },
+    {
+        "image":  "She is tired(2).png",
+        "word":  "She is tired",
+        "audio":  "audio/she is tired.mp3"
+    },
+    {
+        "image":  "She is ugly.jpg",
+        "word":  "She is ugly",
+        "audio":  "audio/She is ugly.mp3"
+    },
+    {
+        "image":  "She is using binoculars.jpg",
+        "word":  "She is using binoculars",
+        "audio":  "audio/She is using binoculars.mp3"
+    },
+    {
+        "image":  "She is wearing a hat..png",
+        "word":  "She is wearing a hat.",
+        "audio":  "audio/She is wearing a hat..mp3"
+    },
+    {
+        "image":  "She is wearing a mask(2).gif",
+        "word":  "She is wearing a mask",
+        "audio":  "audio/She is wearing a mask.mp3"
+    },
+    {
+        "image":  "She is wearing a mask.gif",
+        "word":  "She is wearing a mask",
+        "audio":  "audio/She is wearing a mask.mp3"
+    },
+    {
+        "image":  "She is wearing a red dress.webp",
+        "word":  "She is wearing a red dress",
+        "audio":  "audio/She is wearing a red dress.mp3"
+    },
+    {
+        "image":  "She is working..webp",
+        "word":  "She is working.",
+        "audio":  "audio/She is working..mp3"
+    },
+    {
+        "image":  "She likes beer.png",
+        "word":  "She likes beer",
+        "audio":  "audio/She likes beer.mp3"
+    },
+    {
+        "image":  "She likes piano.webp",
+        "word":  "She likes piano",
+        "audio":  "audio/She likes piano.mp3"
+    },
+    {
+        "image":  "She made a snowman.webp",
+        "word":  "She made a snowman",
+        "audio":  "audio/She made a snowman.mp3"
+    },
+    {
+        "image":  "sheep (2).webp",
+        "word":  "sheep",
+        "audio":  "audio/sheep.mp3"
+    },
+    {
+        "image":  "sheep.png",
+        "word":  "sheep",
+        "audio":  "audio/sheep.mp3"
+    },
+    {
+        "image":  "sheep.webp",
+        "word":  "sheep",
+        "audio":  "audio/sheep.mp3"
+    },
+    {
+        "image":  "shell.jpg",
+        "word":  "shell",
+        "audio":  "audio/shell.mp3"
+    },
+    {
+        "image":  "She\u0027s in the kitchen.webp",
+        "word":  "She\u0027s in the kitchen",
+        "audio":  "audio/She\u0027s in the kitchen.mp3"
+    },
+    {
+        "image":  "She\u0027s watering the plants.webp",
+        "word":  "She\u0027s watering the plants",
+        "audio":  "audio/She\u0027s watering the plants.mp3"
+    },
+    {
+        "image":  "ship.webp",
+        "word":  "ship",
+        "audio":  "audio/ship.mp3"
+    },
+    {
+        "image":  "shoes.gif",
+        "word":  "shoes",
+        "audio":  "audio/shoes.mp3"
+    },
+    {
+        "image":  "shooting star(1).webp",
+        "word":  "shooting star",
+        "audio":  "audio/shooting star.mp3"
+    },
+    {
+        "image":  "shooting star.png",
+        "word":  "shooting star",
+        "audio":  "audio/shooting star.mp3"
+    },
+    {
+        "image":  "shorts.avif",
+        "word":  "shorts",
+        "audio":  "audio/shorts.mp3"
+    },
+    {
+        "image":  "shovel.png",
+        "word":  "shovel",
+        "audio":  "audio/shovel.mp3"
+    },
+    {
+        "image":  "show jumping.gif",
+        "word":  "show jumping",
+        "audio":  "audio/show jumping.mp3"
+    },
+    {
+        "image":  "shower.jpg",
+        "word":  "shower",
+        "audio":  "audio/shower.mp3"
+    },
+    {
+        "image":  "shy.gif",
+        "word":  "shy",
+        "audio":  "audio/shy.mp3"
+    },
+    {
+        "image":  "shy.jpeg",
+        "word":  "shy",
+        "audio":  "audio/shy.mp3"
+    },
+    {
+        "image":  "sick.jpg",
+        "word":  "sick",
+        "audio":  "audio/sick.mp3"
+    },
+    {
+        "image":  "singing in the shower.gif",
+        "word":  "singing in the shower",
+        "audio":  "audio/singing in the shower.mp3"
+    },
+    {
+        "image":  "six.gif",
+        "word":  "six",
+        "audio":  "audio/six.mp3"
+    },
+    {
+        "image":  "six.png",
+        "word":  "six",
+        "audio":  "audio/six.mp3"
+    },
+    {
+        "image":  "skateboading.gif",
+        "word":  "skateboading",
+        "audio":  "audio/skateboading.mp3"
+    },
+    {
+        "image":  "ski.gif",
+        "word":  "ski",
+        "audio":  "audio/ski.mp3"
+    },
+    {
+        "image":  "ski.jpg",
+        "word":  "ski",
+        "audio":  "audio/ski.mp3"
+    },
+    {
+        "image":  "skinny.jpg",
+        "word":  "skinny",
+        "audio":  "audio/skinny.mp3"
+    },
+    {
+        "image":  "skunk.png",
+        "word":  "skunk",
+        "audio":  "audio/skunk.mp3"
+    },
+    {
+        "image":  "sky (2).jpg",
+        "word":  "sky",
+        "audio":  "audio/sky.mp3"
+    },
+    {
+        "image":  "sky.jpg",
+        "word":  "sky",
+        "audio":  "audio/sky.mp3"
+    },
+    {
+        "image":  "slap.gif",
+        "word":  "slap",
+        "audio":  "audio/slap.mp3"
+    },
+    {
+        "image":  "sleeping bag.jpg",
+        "word":  "sleeping bag",
+        "audio":  "audio/sleeping bag.mp3"
+    },
+    {
+        "image":  "sleeping outside.webp",
+        "word":  "sleeping outside",
+        "audio":  "audio/sleeping outside.mp3"
+    },
+    {
+        "image":  "sleepy.gif",
+        "word":  "sleepy",
+        "audio":  "audio/sleepy.mp3"
+    },
+    {
+        "image":  "slide.png",
+        "word":  "slide",
+        "audio":  "audio/slide.mp3"
+    },
+    {
+        "image":  "slime.jpg",
+        "word":  "slime",
+        "audio":  "audio/slime.mp3"
+    },
+    {
+        "image":  "slip.gif",
+        "word":  "slip",
+        "audio":  "audio/slip.mp3"
+    },
+    {
+        "image":  "sloth.png",
+        "word":  "sloth",
+        "audio":  "audio/sloth.mp3"
+    },
+    {
+        "image":  "smart.png",
+        "word":  "smart",
+        "audio":  "audio/smart.mp3"
+    },
+    {
+        "image":  "smell.gif",
+        "word":  "smell",
+        "audio":  "audio/smell.mp3"
+    },
+    {
+        "image":  "smelling.gif",
+        "word":  "smelling",
+        "audio":  "audio/smelling.mp3"
+    },
+    {
+        "image":  "smells good smells bad.jpg",
+        "word":  "smells good smells bad",
+        "audio":  "audio/smells good smells bad.mp3"
+    },
+    {
+        "image":  "smelly socks.jpg",
+        "word":  "smelly socks",
+        "audio":  "audio/smelly socks.mp3"
+    },
+    {
+        "image":  "smile.gif",
+        "word":  "smile",
+        "audio":  "audio/smile.mp3"
+    },
+    {
+        "image":  "smile.png",
+        "word":  "smile",
+        "audio":  "audio/smile.mp3"
+    },
+    {
+        "image":  "smiling_face_with_sunglasses.png",
+        "word":  "smiling_face_with_sunglasses",
+        "audio":  "audio/smiling_face_with_sunglasses.mp3"
+    },
+    {
+        "image":  "snacks.jpg",
+        "word":  "snacks",
+        "audio":  "audio/snacks.mp3"
+    },
+    {
+        "image":  "snail(1).gif",
+        "word":  "snail",
+        "audio":  "audio/snail.mp3"
+    },
+    {
+        "image":  "snail.gif",
+        "word":  "snail",
+        "audio":  "audio/snail.mp3"
+    },
+    {
+        "image":  "snail.jpg",
+        "word":  "snail",
+        "audio":  "audio/snail.mp3"
+    },
+    {
+        "image":  "snail.png",
+        "word":  "snail",
+        "audio":  "audio/snail.mp3"
+    },
+    {
+        "image":  "snail.webp",
+        "word":  "snail",
+        "audio":  "audio/snail.mp3"
+    },
+    {
+        "image":  "snake.webp",
+        "word":  "snake",
+        "audio":  "audio/snake.mp3"
+    },
+    {
+        "image":  "sneeze.gif",
+        "word":  "sneeze",
+        "audio":  "audio/sneeze.mp3"
+    },
+    {
+        "image":  "snot.jpg",
+        "word":  "snot",
+        "audio":  "audio/snot.mp3"
+    },
+    {
+        "image":  "snow on the roof.png",
+        "word":  "snow on the roof",
+        "audio":  "audio/snow on the roof.mp3"
+    },
+    {
+        "image":  "snow.png",
+        "word":  "snow",
+        "audio":  "audio/snow.mp3"
+    },
+    {
+        "image":  "snowboarding.jpg",
+        "word":  "snowboarding",
+        "audio":  "audio/snowboarding.mp3"
+    },
+    {
+        "image":  "snowflake.png",
+        "word":  "snowflake",
+        "audio":  "audio/snowflake.mp3"
+    },
+    {
+        "image":  "snowman snowmen.jpg",
+        "word":  "snowman snowmen",
+        "audio":  "audio/snowman snowmen.mp3"
+    },
+    {
+        "image":  "snowman.gif",
+        "word":  "snowman",
+        "audio":  "audio/snowman.mp3"
+    },
+    {
+        "image":  "soar throat.gif",
+        "word":  "soar throat",
+        "audio":  "audio/soar throat.mp3"
+    },
+    {
+        "image":  "sock puppet.gif",
+        "word":  "sock puppet",
+        "audio":  "audio/sock puppet.mp3"
+    },
+    {
+        "image":  "sock.jpg",
+        "word":  "sock",
+        "audio":  "audio/sock.mp3"
+    },
+    {
+        "image":  "socks.jpg",
+        "word":  "socks",
+        "audio":  "audio/socks.mp3"
+    },
+    {
+        "image":  "sofa.jpg",
+        "word":  "sofa",
+        "audio":  "audio/sofa.mp3"
+    },
+    {
+        "image":  "softcream.png",
+        "word":  "softcream",
+        "audio":  "audio/softcream.mp3"
+    },
+    {
+        "image":  "solar system.gif",
+        "word":  "solar system",
+        "audio":  "audio/solar system.mp3"
+    },
+    {
+        "image":  "soldier.jpg",
+        "word":  "soldier",
+        "audio":  "audio/soldier.mp3"
+    },
+    {
+        "image":  "sound.jpg",
+        "word":  "sound",
+        "audio":  "audio/sound.mp3"
+    },
+    {
+        "image":  "spade.png",
+        "word":  "spade",
+        "audio":  "audio/spade.mp3"
+    },
+    {
+        "image":  "spaghetti.jpg",
+        "word":  "spaghetti",
+        "audio":  "audio/spaghetti.mp3"
+    },
+    {
+        "image":  "sparkler.png",
+        "word":  "sparkler",
+        "audio":  "audio/sparkler.mp3"
+    },
+    {
+        "image":  "sparkler.webp",
+        "word":  "sparkler",
+        "audio":  "audio/sparkler.mp3"
+    },
+    {
+        "image":  "sparkles.png",
+        "word":  "sparkles",
+        "audio":  "audio/sparkles.mp3"
+    },
+    {
+        "image":  "spider web.png",
+        "word":  "spider web",
+        "audio":  "audio/spider web.mp3"
+    },
+    {
+        "image":  "spider.jpg",
+        "word":  "spider",
+        "audio":  "audio/spider.mp3"
+    },
+    {
+        "image":  "spider.png",
+        "word":  "spider",
+        "audio":  "audio/spider.mp3"
+    },
+    {
+        "image":  "spill.gif",
+        "word":  "spill",
+        "audio":  "audio/spill.mp3"
+    },
+    {
+        "image":  "spin.gif",
+        "word":  "spin",
+        "audio":  "audio/spin.mp3"
+    },
+    {
+        "image":  "spin.jpg",
+        "word":  "spin",
+        "audio":  "audio/spin.mp3"
+    },
+    {
+        "image":  "spiral.png",
+        "word":  "spiral",
+        "audio":  "audio/spiral.mp3"
+    },
+    {
+        "image":  "spit.gif",
+        "word":  "spit",
+        "audio":  "audio/spit.mp3"
+    },
+    {
+        "image":  "spitting.png",
+        "word":  "spitting",
+        "audio":  "audio/spitting.mp3"
+    },
+    {
+        "image":  "sponge (1).jpg",
+        "word":  "sponge",
+        "audio":  "audio/sponge.mp3"
+    },
+    {
+        "image":  "sponge.jpg",
+        "word":  "sponge",
+        "audio":  "audio/sponge.mp3"
+    },
+    {
+        "image":  "sponges.jpg",
+        "word":  "sponges",
+        "audio":  "audio/sponges.mp3"
+    },
+    {
+        "image":  "spoon.jpg",
+        "word":  "spoon",
+        "audio":  "audio/spoon.mp3"
+    },
+    {
+        "image":  "spoons.jpg",
+        "word":  "spoons",
+        "audio":  "audio/spoons.mp3"
+    },
+    {
+        "image":  "spring.webp",
+        "word":  "spring",
+        "audio":  "audio/spring.mp3"
+    },
+    {
+        "image":  "square.png",
+        "word":  "square",
+        "audio":  "audio/square.mp3"
+    },
+    {
+        "image":  "squeeze.gif",
+        "word":  "squeeze",
+        "audio":  "audio/squeeze.mp3"
+    },
+    {
+        "image":  "squid.jpg",
+        "word":  "squid",
+        "audio":  "audio/squid.mp3"
+    },
+    {
+        "image":  "squid.png",
+        "word":  "squid",
+        "audio":  "audio/squid.mp3"
+    },
+    {
+        "image":  "squish.gif",
+        "word":  "squish",
+        "audio":  "audio/squish.mp3"
+    },
+    {
+        "image":  "squishy.gif",
+        "word":  "squishy",
+        "audio":  "audio/squishy.mp3"
+    },
+    {
+        "image":  "stadium.jpg",
+        "word":  "stadium",
+        "audio":  "audio/stadium.mp3"
+    },
+    {
+        "image":  "stairs.jpg",
+        "word":  "stairs",
+        "audio":  "audio/stairs.mp3"
+    },
+    {
+        "image":  "stapler.jpg",
+        "word":  "stapler",
+        "audio":  "audio/stapler.mp3"
+    },
+    {
+        "image":  "star (2).png",
+        "word":  "star",
+        "audio":  "audio/star.mp3"
+    },
+    {
+        "image":  "star.png",
+        "word":  "star",
+        "audio":  "audio/star.mp3"
+    },
+    {
+        "image":  "starfish.webp",
+        "word":  "starfish",
+        "audio":  "audio/starfish.mp3"
+    },
+    {
+        "image":  "stars.jpg",
+        "word":  "stars",
+        "audio":  "audio/stars.mp3"
+    },
+    {
+        "image":  "steak.jpg",
+        "word":  "steak",
+        "audio":  "audio/steak.mp3"
+    },
+    {
+        "image":  "stir the pot.gif",
+        "word":  "stir the pot",
+        "audio":  "audio/stir the pot.mp3"
+    },
+    {
+        "image":  "stomach ache.gif",
+        "word":  "stomach ache",
+        "audio":  "audio/stomach ache.mp3"
+    },
+    {
+        "image":  "stones.jpg",
+        "word":  "stones",
+        "audio":  "audio/stones.mp3"
+    },
+    {
+        "image":  "stop.png",
+        "word":  "stop",
+        "audio":  "audio/stop.mp3"
+    },
+    {
+        "image":  "strawberry.webp",
+        "word":  "strawberry",
+        "audio":  "audio/strawberry.mp3"
+    },
+    {
+        "image":  "strong.webp",
+        "word":  "strong",
+        "audio":  "audio/strong.mp3"
+    },
+    {
+        "image":  "studying.gif",
+        "word":  "studying",
+        "audio":  "audio/studying.mp3"
+    },
+    {
+        "image":  "stupid.jpg",
+        "word":  "stupid",
+        "audio":  "audio/stupid.mp3"
+    },
+    {
+        "image":  "sumo.webp",
+        "word":  "sumo",
+        "audio":  "audio/sumo.mp3"
+    },
+    {
+        "image":  "sun.gif",
+        "word":  "sun",
+        "audio":  "audio/sun.mp3"
+    },
+    {
+        "image":  "sun.jpg",
+        "word":  "sun",
+        "audio":  "audio/sun.mp3"
+    },
+    {
+        "image":  "sun.png",
+        "word":  "sun",
+        "audio":  "audio/sun.mp3"
+    },
+    {
+        "image":  "suncream.gif",
+        "word":  "suncream",
+        "audio":  "audio/suncream.mp3"
+    },
+    {
+        "image":  "sunflower.jpg",
+        "word":  "sunflower",
+        "audio":  "audio/sunflower.mp3"
+    },
+    {
+        "image":  "sunflower.webp",
+        "word":  "sunflower",
+        "audio":  "audio/sunflower.mp3"
+    },
+    {
+        "image":  "sunflowers(1).png",
+        "word":  "sunflowers",
+        "audio":  "audio/sunflowers.mp3"
+    },
+    {
+        "image":  "sunflowers.jpg",
+        "word":  "sunflowers",
+        "audio":  "audio/sunflowers.mp3"
+    },
+    {
+        "image":  "sunglasses.gif",
+        "word":  "sunglasses",
+        "audio":  "audio/sunglasses.mp3"
+    },
+    {
+        "image":  "sunglasses.png",
+        "word":  "sunglasses",
+        "audio":  "audio/sunglasses.mp3"
+    },
+    {
+        "image":  "sunny.jpg",
+        "word":  "sunny",
+        "audio":  "audio/sunny.mp3"
+    },
+    {
+        "image":  "sunrise.png",
+        "word":  "sunrise",
+        "audio":  "audio/sunrise.mp3"
+    },
+    {
+        "image":  "sunset.jpg",
+        "word":  "sunset",
+        "audio":  "audio/sunset.mp3"
+    },
+    {
+        "image":  "surfing (2).png",
+        "word":  "surfing",
+        "audio":  "audio/surfing.mp3"
+    },
+    {
+        "image":  "surfing.gif",
+        "word":  "surfing",
+        "audio":  "audio/surfing.mp3"
+    },
+    {
+        "image":  "swan.webp",
+        "word":  "swan",
+        "audio":  "audio/swan.mp3"
+    },
+    {
+        "image":  "swap.gif",
+        "word":  "swap",
+        "audio":  "audio/swap.mp3"
+    },
+    {
+        "image":  "sweater.jpg",
+        "word":  "sweater",
+        "audio":  "audio/sweater.mp3"
+    },
+    {
+        "image":  "sweating.gif",
+        "word":  "sweating",
+        "audio":  "audio/sweating.mp3"
+    },
+    {
+        "image":  "sweet potato.jpg",
+        "word":  "sweet potato",
+        "audio":  "audio/sweet potato.mp3"
+    },
+    {
+        "image":  "swimming.gif",
+        "word":  "swimming",
+        "audio":  "audio/swimming.mp3"
+    },
+    {
+        "image":  "swing.jpg",
+        "word":  "swing",
+        "audio":  "audio/swing.mp3"
+    },
+    {
+        "image":  "sword.png",
+        "word":  "sword",
+        "audio":  "audio/sword.mp3"
+    },
+    {
+        "image":  "T.png",
+        "word":  "T",
+        "audio":  "audio/T.mp3"
+    },
+    {
+        "image":  "tacos.webp",
+        "word":  "tacos",
+        "audio":  "audio/tacos.mp3"
+    },
+    {
+        "image":  "tail.webp",
+        "word":  "tail",
+        "audio":  "audio/tail.mp3"
+    },
+    {
+        "image":  "taking a shower.gif",
+        "word":  "taking a shower",
+        "audio":  "audio/taking a shower.mp3"
+    },
+    {
+        "image":  "talking(1).gif",
+        "word":  "talking",
+        "audio":  "audio/talking.mp3"
+    },
+    {
+        "image":  "talking.gif",
+        "word":  "talking",
+        "audio":  "audio/talking.mp3"
+    },
+    {
+        "image":  "talking.jpg",
+        "word":  "talking",
+        "audio":  "audio/talking.mp3"
+    },
+    {
+        "image":  "tall.jpg",
+        "word":  "tall",
+        "audio":  "audio/tall.mp3"
+    },
+    {
+        "image":  "tan.gif",
+        "word":  "tan",
+        "audio":  "audio/tan.mp3"
+    },
+    {
+        "image":  "tanning.png",
+        "word":  "tanning",
+        "audio":  "audio/tanning.mp3"
+    },
+    {
+        "image":  "tap tap tap.gif",
+        "word":  "tap tap tap",
+        "audio":  "audio/tap tap tap.mp3"
+    },
+    {
+        "image":  "tap(1).gif",
+        "word":  "tap",
+        "audio":  "audio/tap.mp3"
+    },
+    {
+        "image":  "tap.gif",
+        "word":  "tap",
+        "audio":  "audio/tap.mp3"
+    },
+    {
+        "image":  "tapping.gif",
+        "word":  "tapping",
+        "audio":  "audio/tapping.mp3"
+    },
+    {
+        "image":  "tattoo.webp",
+        "word":  "tattoo",
+        "audio":  "audio/tattoo.mp3"
+    },
+    {
+        "image":  "tea.webp",
+        "word":  "tea",
+        "audio":  "audio/tea.mp3"
+    },
+    {
+        "image":  "teabag.jpg",
+        "word":  "teabag",
+        "audio":  "audio/teabag.mp3"
+    },
+    {
+        "image":  "teacher.jpg",
+        "word":  "teacher",
+        "audio":  "audio/teacher.mp3"
+    },
+    {
+        "image":  "teacher.webp",
+        "word":  "teacher",
+        "audio":  "audio/teacher.mp3"
+    },
+    {
+        "image":  "teapot.jpg",
+        "word":  "teapot",
+        "audio":  "audio/teapot.mp3"
+    },
+    {
+        "image":  "teapot.png",
+        "word":  "teapot",
+        "audio":  "audio/teapot.mp3"
+    },
+    {
+        "image":  "tear.jpg",
+        "word":  "tear",
+        "audio":  "audio/tear.mp3"
+    },
+    {
+        "image":  "tears.gif",
+        "word":  "tears",
+        "audio":  "audio/tears.mp3"
+    },
+    {
+        "image":  "tears.jpg",
+        "word":  "tears",
+        "audio":  "audio/tears.mp3"
+    },
+    {
+        "image":  "teddy bear.png",
+        "word":  "teddy bear",
+        "audio":  "audio/teddy bear.mp3"
+    },
+    {
+        "image":  "teeth.jpg",
+        "word":  "teeth",
+        "audio":  "audio/teeth.mp3"
+    },
+    {
+        "image":  "telescope(1).png",
+        "word":  "telescope",
+        "audio":  "audio/telescope.mp3"
+    },
+    {
+        "image":  "telescope.png",
+        "word":  "telescope",
+        "audio":  "audio/telescope.mp3"
+    },
+    {
+        "image":  "teletubbies.webp",
+        "word":  "teletubbies",
+        "audio":  "audio/teletubbies.mp3"
+    },
+    {
+        "image":  "ten (2).png",
+        "word":  "ten",
+        "audio":  "audio/ten.mp3"
+    },
+    {
+        "image":  "ten thousand yen.jpg",
+        "word":  "ten thousand yen",
+        "audio":  "audio/ten thousand yen.mp3"
+    },
+    {
+        "image":  "ten(1).png",
+        "word":  "ten",
+        "audio":  "audio/ten.mp3"
+    },
+    {
+        "image":  "ten.jpg",
+        "word":  "ten",
+        "audio":  "audio/ten.mp3"
+    },
+    {
+        "image":  "ten.png",
+        "word":  "ten",
+        "audio":  "audio/ten.mp3"
+    },
+    {
+        "image":  "tent(2).png",
+        "word":  "tent",
+        "audio":  "audio/tent.mp3"
+    },
+    {
+        "image":  "tent.png",
+        "word":  "tent",
+        "audio":  "audio/tent.mp3"
+    },
+    {
+        "image":  "The bag is empty.png",
+        "word":  "The bag is empty",
+        "audio":  "audio/The bag is empty.mp3"
+    },
+    {
+        "image":  "The bag is full.png",
+        "word":  "The bag is full",
+        "audio":  "audio/The bag is full.mp3"
+    },
+    {
+        "image":  "the boat is upside down.webp",
+        "word":  "the boat is upside down",
+        "audio":  "audio/the boat is upside down.mp3"
+    },
+    {
+        "image":  "The box is heavy.png",
+        "word":  "The box is heavy",
+        "audio":  "audio/The box is heavy.mp3"
+    },
+    {
+        "image":  "The cat is angry.webp",
+        "word":  "The cat is angry",
+        "audio":  "audio/The cat is angry.mp3"
+    },
+    {
+        "image":  "The cat is fat..webp",
+        "word":  "The cat is fat.",
+        "audio":  "audio/The cat is fat..mp3"
+    },
+    {
+        "image":  "The dog has a ball.webp",
+        "word":  "The dog has a ball",
+        "audio":  "audio/The dog has a ball.mp3"
+    },
+    {
+        "image":  "The dog has long legs.gif",
+        "word":  "The dog has long legs",
+        "audio":  "audio/The dog has long legs.mp3"
+    },
+    {
+        "image":  "The dog is eating.jpeg",
+        "word":  "The dog is eating",
+        "audio":  "audio/The dog is eating.mp3"
+    },
+    {
+        "image":  "The dog is on the sofa..webp",
+        "word":  "The dog is on the sofa.",
+        "audio":  "audio/The dog is on the sofa..mp3"
+    },
+    {
+        "image":  "The horse is at the beach.webp",
+        "word":  "The horse is at the beach",
+        "audio":  "audio/The horse is at the beach.mp3"
+    },
+    {
+        "image":  "The panda is eating bamboo.gif",
+        "word":  "The panda is eating bamboo",
+        "audio":  "audio/The panda is eating bamboo.mp3"
+    },
+    {
+        "image":  "The pig is flying.webp",
+        "word":  "The pig is flying",
+        "audio":  "audio/The pig is flying.mp3"
+    },
+    {
+        "image":  "The pig is playing guitar.webp",
+        "word":  "The pig is playing guitar",
+        "audio":  "audio/The pig is playing guitar.mp3"
+    },
+    {
+        "image":  "The snowman is melting.webp",
+        "word":  "The snowman is melting",
+        "audio":  "audio/The snowman is melting.mp3"
+    },
+    {
+        "image":  "The tiger is swimming.webp",
+        "word":  "The tiger is swimming",
+        "audio":  "audio/The tiger is swimming.mp3"
+    },
+    {
+        "image":  "the world.webp",
+        "word":  "the world",
+        "audio":  "audio/the world.mp3"
+    },
+    {
+        "image":  "They ar having a picnic.webp",
+        "word":  "They ar having a picnic",
+        "audio":  "audio/They ar having a picnic.mp3"
+    },
+    {
+        "image":  "They are bald.webp",
+        "word":  "They are bald",
+        "audio":  "audio/They are bald.mp3"
+    },
+    {
+        "image":  "They are catching fish.png",
+        "word":  "They are catching fish",
+        "audio":  "audio/They are catching fish.mp3"
+    },
+    {
+        "image":  "They are cold.gif",
+        "word":  "They are cold",
+        "audio":  "audio/They are cold.mp3"
+    },
+    {
+        "image":  "They are dancing.gif",
+        "word":  "They are dancing",
+        "audio":  "audio/They are dancing.mp3"
+    },
+    {
+        "image":  "They are fighting.gif",
+        "word":  "They are fighting",
+        "audio":  "audio/They are fighting.mp3"
+    },
+    {
+        "image":  "They are having a BBQ.png",
+        "word":  "They are having a BBQ",
+        "audio":  "audio/They are having a BBQ.mp3"
+    },
+    {
+        "image":  "They are holding hands..png",
+        "word":  "They are holding hands.",
+        "audio":  "audio/They are holding hands..mp3"
+    },
+    {
+        "image":  "They are laughing (1).gif",
+        "word":  "They are laughing",
+        "audio":  "audio/They are laughing.mp3"
+    },
+    {
+        "image":  "They are laughing.png",
+        "word":  "They are laughing",
+        "audio":  "audio/They are laughing.mp3"
+    },
+    {
+        "image":  "They are looking at photos.png",
+        "word":  "They are looking at photos",
+        "audio":  "audio/They are looking at photos.mp3"
+    },
+    {
+        "image":  "They are looking outside.gif",
+        "word":  "They are looking outside",
+        "audio":  "audio/They are looking outside.mp3"
+    },
+    {
+        "image":  "they are making onigiri.webp",
+        "word":  "they are making onigiri",
+        "audio":  "audio/they are making onigiri.mp3"
+    },
+    {
+        "image":  "they are old.png",
+        "word":  "they are old",
+        "audio":  "audio/they are old.mp3"
+    },
+    {
+        "image":  "They are playing in the water.png",
+        "word":  "They are playing in the water",
+        "audio":  "audio/They are playing in the water.mp3"
+    },
+    {
+        "image":  "They are sleeping.jpg",
+        "word":  "They are sleeping",
+        "audio":  "audio/They are sleeping.mp3"
+    },
+    {
+        "image":  "They are washing dishes.jpg",
+        "word":  "They are washing dishes",
+        "audio":  "audio/They are washing dishes.mp3"
+    },
+    {
+        "image":  "They like butterflies.png",
+        "word":  "They like butterflies",
+        "audio":  "audio/They like butterflies.mp3"
+    },
+    {
+        "image":  "thinking.gif",
+        "word":  "thinking",
+        "audio":  "audio/thinking.mp3"
+    },
+    {
+        "image":  "three.png",
+        "word":  "three",
+        "audio":  "audio/three.mp3"
+    },
+    {
+        "image":  "throw.gif",
+        "word":  "throw",
+        "audio":  "audio/throw.mp3"
+    },
+    {
+        "image":  "tie your shoes.gif",
+        "word":  "tie your shoes",
+        "audio":  "audio/tie your shoes.mp3"
+    },
+    {
+        "image":  "tie.gif",
+        "word":  "tie",
+        "audio":  "audio/tie.mp3"
+    },
+    {
+        "image":  "tie.webp",
+        "word":  "tie",
+        "audio":  "audio/tie.mp3"
+    },
+    {
+        "image":  "tiger.jpg",
+        "word":  "tiger",
+        "audio":  "audio/tiger.mp3"
+    },
+    {
+        "image":  "tiger.webp",
+        "word":  "tiger",
+        "audio":  "audio/tiger.mp3"
+    },
+    {
+        "image":  "time.gif",
+        "word":  "time",
+        "audio":  "audio/time.mp3"
+    },
+    {
+        "image":  "tip.jpg",
+        "word":  "tip",
+        "audio":  "audio/tip.mp3"
+    },
+    {
+        "image":  "tired.jpeg",
+        "word":  "tired",
+        "audio":  "audio/tired.mp3"
+    },
+    {
+        "image":  "tissue.jpg",
+        "word":  "tissue",
+        "audio":  "audio/tissue.mp3"
+    },
+    {
+        "image":  "toast.jpg",
+        "word":  "toast",
+        "audio":  "audio/toast.mp3"
+    },
+    {
+        "image":  "toes(1).jpg",
+        "word":  "toes",
+        "audio":  "audio/toes.mp3"
+    },
+    {
+        "image":  "toes.jpg",
+        "word":  "toes",
+        "audio":  "audio/toes.mp3"
+    },
+    {
+        "image":  "toilet paper.png",
+        "word":  "toilet paper",
+        "audio":  "audio/toilet paper.mp3"
+    },
+    {
+        "image":  "toilet.png",
+        "word":  "toilet",
+        "audio":  "audio/toilet.mp3"
+    },
+    {
+        "image":  "tongue.gif",
+        "word":  "tongue",
+        "audio":  "audio/tongue.mp3"
+    },
+    {
+        "image":  "tooth.png",
+        "word":  "tooth",
+        "audio":  "audio/tooth.mp3"
+    },
+    {
+        "image":  "toothbrush.png",
+        "word":  "toothbrush",
+        "audio":  "audio/toothbrush.mp3"
+    },
+    {
+        "image":  "top hat.png",
+        "word":  "top hat",
+        "audio":  "audio/top hat.mp3"
+    },
+    {
+        "image":  "top(1).jpg",
+        "word":  "top",
+        "audio":  "audio/top.mp3"
+    },
+    {
+        "image":  "tornado.webp",
+        "word":  "tornado",
+        "audio":  "audio/tornado.mp3"
+    },
+    {
+        "image":  "touch your toes.gif",
+        "word":  "touch your toes",
+        "audio":  "audio/touch your toes.mp3"
+    },
+    {
+        "image":  "tower.webp",
+        "word":  "tower",
+        "audio":  "audio/tower.mp3"
+    },
+    {
+        "image":  "toy shop.png",
+        "word":  "toy shop",
+        "audio":  "audio/toy shop.mp3"
+    },
+    {
+        "image":  "toy.jpg",
+        "word":  "toy",
+        "audio":  "audio/toy.mp3"
+    },
+    {
+        "image":  "toys.jpg",
+        "word":  "toys",
+        "audio":  "audio/toys.mp3"
+    },
+    {
+        "image":  "train (2).png",
+        "word":  "train",
+        "audio":  "audio/train.mp3"
+    },
+    {
+        "image":  "treasure.webp",
+        "word":  "treasure",
+        "audio":  "audio/treasure.mp3"
+    },
+    {
+        "image":  "tree (2).png",
+        "word":  "tree",
+        "audio":  "audio/tree.mp3"
+    },
+    {
+        "image":  "tree.jpg",
+        "word":  "tree",
+        "audio":  "audio/tree.mp3"
+    },
+    {
+        "image":  "tree.png",
+        "word":  "tree",
+        "audio":  "audio/tree.mp3"
+    },
+    {
+        "image":  "treehouse.webp",
+        "word":  "treehouse",
+        "audio":  "audio/treehouse.mp3"
+    },
+    {
+        "image":  "T-rex.jpg",
+        "word":  "T-rex",
+        "audio":  "audio/T-rex.mp3"
+    },
+    {
+        "image":  "trip.gif",
+        "word":  "trip",
+        "audio":  "audio/trip.mp3"
+    },
+    {
+        "image":  "trumpet.webp",
+        "word":  "trumpet",
+        "audio":  "audio/trumpet.mp3"
+    },
+    {
+        "image":  "turkey.webp",
+        "word":  "turkey",
+        "audio":  "audio/turkey.mp3"
+    },
+    {
+        "image":  "turn the page.gif",
+        "word":  "turn the page",
+        "audio":  "audio/turn the page.mp3"
+    },
+    {
+        "image":  "turtle(3).webp",
+        "word":  "turtle",
+        "audio":  "audio/turtle.mp3"
+    },
+    {
+        "image":  "turtle.jpg",
+        "word":  "turtle",
+        "audio":  "audio/turtle.mp3"
+    },
+    {
+        "image":  "turtle.png",
+        "word":  "turtle",
+        "audio":  "audio/turtle.mp3"
+    },
+    {
+        "image":  "turtle.webp",
+        "word":  "turtle",
+        "audio":  "audio/turtle.mp3"
+    },
+    {
+        "image":  "TV.png",
+        "word":  "TV",
+        "audio":  "audio/TV.mp3"
+    },
+    {
+        "image":  "twinkle.gif",
+        "word":  "twinkle",
+        "audio":  "audio/twinkle.mp3"
+    },
+    {
+        "image":  "two.png",
+        "word":  "two",
+        "audio":  "audio/two.mp3"
+    },
+    {
+        "image":  "typhoon.png",
+        "word":  "typhoon",
+        "audio":  "audio/typhoon.mp3"
+    },
+    {
+        "image":  "U.png",
+        "word":  "U",
+        "audio":  "audio/U.mp3"
+    },
+    {
+        "image":  "UFO.gif",
+        "word":  "UFO",
+        "audio":  "audio/UFO.mp3"
+    },
+    {
+        "image":  "UFO.png",
+        "word":  "UFO",
+        "audio":  "audio/UFO.mp3"
+    },
+    {
+        "image":  "UFO.webp",
+        "word":  "UFO",
+        "audio":  "audio/UFO.mp3"
+    },
+    {
+        "image":  "ugly(1).jpg",
+        "word":  "ugly",
+        "audio":  "audio/ugly.mp3"
+    },
+    {
+        "image":  "ugly.jpg",
+        "word":  "ugly",
+        "audio":  "audio/ugly.mp3"
+    },
+    {
+        "image":  "ugly.PNG",
+        "word":  "ugly",
+        "audio":  "audio/ugly.mp3"
+    },
+    {
+        "image":  "ugly.webp",
+        "word":  "ugly",
+        "audio":  "audio/ugly.mp3"
+    },
+    {
+        "image":  "unicorn.png",
+        "word":  "unicorn",
+        "audio":  "audio/unicorn.mp3"
+    },
+    {
+        "image":  "up and down.png",
+        "word":  "up and down",
+        "audio":  "audio/up and down.mp3"
+    },
+    {
+        "image":  "up.png",
+        "word":  "up",
+        "audio":  "audio/up.mp3"
+    },
+    {
+        "image":  "upside down.gif",
+        "word":  "upside down",
+        "audio":  "audio/upside down.mp3"
+    },
+    {
+        "image":  "upside down.png",
+        "word":  "upside down",
+        "audio":  "audio/upside down.mp3"
+    },
+    {
+        "image":  "upstairs.png",
+        "word":  "upstairs",
+        "audio":  "audio/upstairs.mp3"
+    },
+    {
+        "image":  "using his phone.gif",
+        "word":  "using his phone",
+        "audio":  "audio/using his phone.mp3"
+    },
+    {
+        "image":  "V.png",
+        "word":  "V",
+        "audio":  "audio/V.mp3"
+    },
+    {
+        "image":  "vampire.png",
+        "word":  "vampire",
+        "audio":  "audio/vampire.mp3"
+    },
+    {
+        "image":  "vase.png",
+        "word":  "vase",
+        "audio":  "audio/vase.mp3"
+    },
+    {
+        "image":  "vegetables.webp",
+        "word":  "vegetables",
+        "audio":  "audio/vegetables.mp3"
+    },
+    {
+        "image":  "vet.jpg",
+        "word":  "vet",
+        "audio":  "audio/vet.mp3"
+    },
+    {
+        "image":  "violin.webp",
+        "word":  "violin",
+        "audio":  "audio/violin.mp3"
+    },
+    {
+        "image":  "volcano (2).webp",
+        "word":  "volcano",
+        "audio":  "audio/volcano.mp3"
+    },
+    {
+        "image":  "volcano(1).webp",
+        "word":  "volcano",
+        "audio":  "audio/volcano.mp3"
+    },
+    {
+        "image":  "volcano.webp",
+        "word":  "volcano",
+        "audio":  "audio/volcano.mp3"
+    },
+    {
+        "image":  "vomit.png",
+        "word":  "vomit",
+        "audio":  "audio/vomit.mp3"
+    },
+    {
+        "image":  "W.png",
+        "word":  "W",
+        "audio":  "audio/W.mp3"
+    },
+    {
+        "image":  "wag.gif",
+        "word":  "wag",
+        "audio":  "audio/wag.mp3"
+    },
+    {
+        "image":  "wake up.gif",
+        "word":  "wake up",
+        "audio":  "audio/wake up.mp3"
+    },
+    {
+        "image":  "walking.gif",
+        "word":  "walking",
+        "audio":  "audio/walking.mp3"
+    },
+    {
+        "image":  "wash your hair.gif",
+        "word":  "wash your hair",
+        "audio":  "audio/wash your hair.mp3"
+    },
+    {
+        "image":  "wash your hair.jpg",
+        "word":  "wash your hair",
+        "audio":  "audio/wash your hair.mp3"
+    },
+    {
+        "image":  "washing hands.gif",
+        "word":  "washing hands",
+        "audio":  "audio/washing hands.mp3"
+    },
+    {
+        "image":  "washing machine.gif",
+        "word":  "washing machine",
+        "audio":  "audio/washing machine.mp3"
+    },
+    {
+        "image":  "wasp.jpg",
+        "word":  "wasp",
+        "audio":  "audio/wasp.mp3"
+    },
+    {
+        "image":  "watch(1).jpg",
+        "word":  "watch",
+        "audio":  "audio/watch.mp3"
+    },
+    {
+        "image":  "watch.png",
+        "word":  "watch",
+        "audio":  "audio/watch.mp3"
+    },
+    {
+        "image":  "water.gif",
+        "word":  "water",
+        "audio":  "audio/water.mp3"
+    },
+    {
+        "image":  "waterfall.gif",
+        "word":  "waterfall",
+        "audio":  "audio/waterfall.mp3"
+    },
+    {
+        "image":  "watermelon(1).webp",
+        "word":  "watermelon",
+        "audio":  "audio/Watermelon.mp3"
+    },
+    {
+        "image":  "Watermelon.jpg",
+        "word":  "Watermelon",
+        "audio":  "audio/Watermelon.mp3"
+    },
+    {
+        "image":  "watermelon.webp",
+        "word":  "watermelon",
+        "audio":  "audio/Watermelon.mp3"
+    },
+    {
+        "image":  "wave.gif",
+        "word":  "wave",
+        "audio":  "audio/wave.mp3"
+    },
+    {
+        "image":  "weather(2).png",
+        "word":  "weather",
+        "audio":  "audio/weather.mp3"
+    },
+    {
+        "image":  "weather.png",
+        "word":  "weather",
+        "audio":  "audio/weather.mp3"
+    },
+    {
+        "image":  "web.gif",
+        "word":  "web",
+        "audio":  "audio/web.mp3"
+    },
+    {
+        "image":  "wedding dress.png",
+        "word":  "wedding dress",
+        "audio":  "audio/wedding dress.mp3"
+    },
+    {
+        "image":  "wedding.png",
+        "word":  "wedding",
+        "audio":  "audio/wedding.mp3"
+    },
+    {
+        "image":  "weird (2).gif",
+        "word":  "weird",
+        "audio":  "audio/weird.mp3"
+    },
+    {
+        "image":  "weird.gif",
+        "word":  "weird",
+        "audio":  "audio/weird.mp3"
+    },
+    {
+        "image":  "well.webp",
+        "word":  "well",
+        "audio":  "audio/well.mp3"
+    },
+    {
+        "image":  "wet.gif",
+        "word":  "wet",
+        "audio":  "audio/wet.mp3"
+    },
+    {
+        "image":  "whale shark.webp",
+        "word":  "whale shark",
+        "audio":  "audio/whale shark.mp3"
+    },
+    {
+        "image":  "whale(1).gif",
+        "word":  "whale",
+        "audio":  "audio/whale.mp3"
+    },
+    {
+        "image":  "whale.gif",
+        "word":  "whale",
+        "audio":  "audio/whale.mp3"
+    },
+    {
+        "image":  "whale.png",
+        "word":  "whale",
+        "audio":  "audio/whale.mp3"
+    },
+    {
+        "image":  "whale.webp",
+        "word":  "whale",
+        "audio":  "audio/whale.mp3"
+    },
+    {
+        "image":  "wheelbarrow.webp",
+        "word":  "wheelbarrow",
+        "audio":  "audio/wheelbarrow.mp3"
+    },
+    {
+        "image":  "which.webp",
+        "word":  "which",
+        "audio":  "audio/which.mp3"
+    },
+    {
+        "image":  "whistle.gif",
+        "word":  "whistle",
+        "audio":  "audio/whistle.mp3"
+    },
+    {
+        "image":  "white lion.webp",
+        "word":  "white lion",
+        "audio":  "audio/white lion.mp3"
+    },
+    {
+        "image":  "white teeth.jpg",
+        "word":  "white teeth",
+        "audio":  "audio/white teeth.mp3"
+    },
+    {
+        "image":  "who (1).jpg",
+        "word":  "who",
+        "audio":  "audio/who.mp3"
+    },
+    {
+        "image":  "wife.png",
+        "word":  "wife",
+        "audio":  "audio/wife.mp3"
+    },
+    {
+        "image":  "wifi.png",
+        "word":  "wifi",
+        "audio":  "audio/wifi.mp3"
+    },
+    {
+        "image":  "wig.png",
+        "word":  "wig",
+        "audio":  "audio/wig.mp3"
+    },
+    {
+        "image":  "Will you marry me.png",
+        "word":  "Will you marry me",
+        "audio":  "audio/Will you marry me.mp3"
+    },
+    {
+        "image":  "win (2).gif",
+        "word":  "win",
+        "audio":  "audio/win.mp3"
+    },
+    {
+        "image":  "win.gif",
+        "word":  "win",
+        "audio":  "audio/win.mp3"
+    },
+    {
+        "image":  "windmill.webp",
+        "word":  "windmill",
+        "audio":  "audio/windmill.mp3"
+    },
+    {
+        "image":  "window.jpg",
+        "word":  "window",
+        "audio":  "audio/window.mp3"
+    },
+    {
+        "image":  "window.png",
+        "word":  "window",
+        "audio":  "audio/window.mp3"
+    },
+    {
+        "image":  "windy.png",
+        "word":  "windy",
+        "audio":  "audio/windy.mp3"
+    },
+    {
+        "image":  "wink.gif",
+        "word":  "wink",
+        "audio":  "audio/wink.mp3"
+    },
+    {
+        "image":  "wolf.webp",
+        "word":  "wolf",
+        "audio":  "audio/wolf.mp3"
+    },
+    {
+        "image":  "worm (2).png",
+        "word":  "worm",
+        "audio":  "audio/worm.mp3"
+    },
+    {
+        "image":  "worm on my hand.gif",
+        "word":  "worm on my hand",
+        "audio":  "audio/worm on my hand.mp3"
+    },
+    {
+        "image":  "worm.gif",
+        "word":  "worm",
+        "audio":  "audio/worm.mp3"
+    },
+    {
+        "image":  "worm.jpg",
+        "word":  "worm",
+        "audio":  "audio/worm.mp3"
+    },
+    {
+        "image":  "worm.png",
+        "word":  "worm",
+        "audio":  "audio/worm.mp3"
+    },
+    {
+        "image":  "wow.gif",
+        "word":  "wow",
+        "audio":  "audio/wow.mp3"
+    },
+    {
+        "image":  "wow.PNG",
+        "word":  "wow",
+        "audio":  "audio/wow.mp3"
+    },
+    {
+        "image":  "wrapping.gif",
+        "word":  "wrapping",
+        "audio":  "audio/wrapping.mp3"
+    },
+    {
+        "image":  "write.png",
+        "word":  "write",
+        "audio":  "audio/write.mp3"
+    },
+    {
+        "image":  "x ray.png",
+        "word":  "x ray",
+        "audio":  "audio/x ray.mp3"
+    },
+    {
+        "image":  "X.png",
+        "word":  "X",
+        "audio":  "audio/X.mp3"
+    },
+    {
+        "image":  "xylephone.webp",
+        "word":  "xylephone",
+        "audio":  "audio/xylephone.mp3"
+    },
+    {
+        "image":  "Y.png",
+        "word":  "Y",
+        "audio":  "audio/Y.mp3"
+    },
+    {
+        "image":  "yak.png",
+        "word":  "yak",
+        "audio":  "audio/yak.mp3"
+    },
+    {
+        "image":  "yawn.png",
+        "word":  "yawn",
+        "audio":  "audio/yawn.mp3"
+    },
+    {
+        "image":  "yen.jpg",
+        "word":  "yen",
+        "audio":  "audio/yen.mp3"
+    },
+    {
+        "image":  "yummy.png",
+        "word":  "yummy",
+        "audio":  "audio/yummy.mp3"
+    },
+    {
+        "image":  "z.png",
+        "word":  "z",
+        "audio":  "audio/z.mp3"
+    },
+    {
+        "image":  "zap(1).gif",
+        "word":  "zap",
+        "audio":  "audio/zap.mp3"
+    },
+    {
+        "image":  "zap.gif",
+        "word":  "zap",
+        "audio":  "audio/zap.mp3"
+    },
+    {
+        "image":  "zero.png",
+        "word":  "zero",
+        "audio":  "audio/zero.mp3"
+    },
+    {
+        "image":  "zip.gif",
+        "word":  "zip",
+        "audio":  "audio/zip.mp3"
+    },
+    {
+        "image":  "zombie (2).png",
+        "word":  "zombie",
+        "audio":  "audio/zombie.mp3"
+    },
+    {
+        "image":  "zombie(1).png",
+        "word":  "zombie",
+        "audio":  "audio/zombie.mp3"
+    },
+    {
+        "image":  "zombie.jpg",
+        "word":  "zombie",
+        "audio":  "audio/zombie.mp3"
+    },
+    {
+        "image":  "zombie.png",
+        "word":  "zombie",
+        "audio":  "audio/zombie.mp3"
+    },
+    {
+        "image":  "zoo (2).jpg",
+        "word":  "zoo",
+        "audio":  "audio/zoo.mp3"
+    },
+    {
+        "image":  "zoo.jpg",
+        "word":  "zoo",
+        "audio":  "audio/zoo.mp3"
+    }
+]
