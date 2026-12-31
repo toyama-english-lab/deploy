@@ -14,12 +14,10 @@
     font-family: "Comic Sans MS", "Comic Sans", "Chalkboard SE", "Chalkboard", "Comic Neue", "Comic Relief", "Baloo 2", "Fredoka", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   }
 
-  /* HUD */
   #hud { position: fixed; top: 20px; left: 24px; right: 24px; display: flex; justify-content: space-between; align-items: flex-start; z-index: 30; pointer-events: none; }
   #score { font-size: clamp(18px, 2.4vw, 26px); font-weight: 800; color: #2b2b3d; letter-spacing: 0.5px; text-shadow: 0 2px 0 rgba(255,255,255,0.4); }
   #timer-display { font-size: clamp(18px, 2.4vw, 26px); font-weight: 800; color: #d46b93; text-shadow: 0 2px 0 rgba(255,255,255,0.4); display: none; }
 
-  /* Board */
   #board { position: fixed; inset: 0; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; width: 100vw; height: 100vh; transition: opacity 300ms ease; }
   #board.mode-6 { grid-template-columns: 1fr 1fr 1fr; grid-template-rows: 1fr 1fr; }
   #board.mode-8 { grid-template-columns: 1fr 1fr 1fr 1fr; grid-template-rows: 1fr 1fr; }
@@ -43,7 +41,6 @@
   .bubble { position: absolute; border-radius: 50%; background: rgba(255,255,255,0.75); pointer-events: none; animation: bubble-pop 420ms ease-out forwards; }
   @keyframes bubble-pop { 0%{transform:translate(0,0) scale(0.3);opacity:0.9} 100%{transform:translate(var(--bx),var(--by)) scale(1.1);opacity:0} }
 
-  /* Word */
   #word {
     position: fixed; top: 50%; left: 50%; transform: translate(-50%,-50%); z-index: 20;
     font-size: clamp(38px, 6.8vw, 68px); font-weight: 800; color: #fff;
@@ -55,7 +52,6 @@
   #word.hidden-word { display: none; }
   #word.reading-word { font-size: clamp(44px, 8vw, 88px); -webkit-text-stroke: 8px #2b2b3d; text-shadow: 0 8px 0 rgba(0,0,0,0.25); white-space: nowrap; max-width: 96vw; letter-spacing: 0.04em; line-height: 1.1; }
 
-  /* Overlays */
   .overlay { position: fixed; inset: 0; background: rgba(246,246,232,0.95); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 100; transition: opacity 300ms ease; padding: 20px; text-align: center; }
   .overlay.hidden { opacity: 0; pointer-events: none; }
   .menu-title { font-size: clamp(32px, 6vw, 64px); font-weight: 800; color: #2b2b3d; margin-bottom: 40px; -webkit-text-stroke: 2px #fff; text-shadow: 0 4px 0 rgba(0,0,0,0.1); }
@@ -80,7 +76,6 @@
   .num-circle.selected { background: #60d182; box-shadow: 0 0 0 3px #fff, 0 4px 0 rgba(0,0,0,0.2); transform: scale(1.05); }
   .btn-small { padding: 16px 32px; font-size: 20px; width: auto; min-width: 160px; }
 
-  /* Training */
   #training-ui { display: none; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 100%; position: fixed; inset: 0; z-index: 50; background: #9ad4c9; transition: background-color 300ms ease; }
   #training-img-container { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; padding: 20px; }
   #training-img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.15)); transition: transform 300ms ease, opacity 300ms ease; }
@@ -100,7 +95,6 @@
   #review-img-container { width: 60vmin; height: 60vmin; display: flex; align-items: center; justify-content: center; }
   #review-img { max-width: 100%; max-height: 100%; object-fit: contain; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.15)); }
 
-  /* Keyboard */
   #type-ui { display: none; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 100%; position: fixed; inset: 0; z-index: 50; background: #8fa8d9; }
   #type-img-container { position: absolute; top: 0; left: 0; right: 0; height: 80%; display: flex; align-items: center; justify-content: center; padding: 20px 20px 0 20px; box-sizing: border-box; }
   #type-img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; filter: drop-shadow(0 10px 20px rgba(0,0,0,0.15)); }
@@ -120,7 +114,6 @@
   .level-btn { width: 70px; height: 70px; border-radius: 50%; background: #2b2b3d; color: #fff; font-size: 28px; font-weight: 800; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 6px 0 rgba(0,0,0,0.3); transition: transform 100ms ease, background 100ms ease; padding: 0; }
   .level-btn:hover { background: #4a4a5e; }
 
-  /* Speak (kept in DOM, hidden from menu) */
   #speak-ui { display: none; flex-direction: column; align-items: center; justify-content: center; width: 100%; height: 100%; position: fixed; inset: 0; z-index: 50; background: linear-gradient(160deg, #f2c6b8, #e0a8c8); }
   #speak-bg-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.25; filter: blur(6px); z-index: 0; pointer-events: none; }
   #speak-track { position: relative; z-index: 2; width: min(70vmin, 560px); height: min(60vmin, 460px); background: rgba(255,255,255,0.35); border-radius: 28px; border: 4px solid rgba(255,255,255,0.6); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.15); }
@@ -135,7 +128,6 @@
   #speak-pitch-meter { position: relative; z-index: 3; margin-top: 10px; width: min(70vmin, 560px); height: 14px; background: rgba(255,255,255,0.5); border-radius: 10px; overflow: hidden; }
   #speak-pitch-fill { height: 100%; width: 0%; background: linear-gradient(90deg,#8fa8d9,#60d182,#ffd23f); transition: width 80ms linear; }
 
-  /* Writing — word tracing, image on top */
   #write-ui {
     display: none;
     position: fixed; inset: 0; z-index: 50;
@@ -168,7 +160,6 @@
   #write-feedback.feedback-wrong { color: #a33a2a; }
   body.writing #hud { justify-content: flex-start; gap: 10px; right: auto; }
 
-  /* Explore — large random image with overlaid controls */
   #explore-ui {
     display: none; position: fixed; inset: 0; z-index: 50;
     flex-direction: column; align-items: center; justify-content: center;
@@ -211,12 +202,10 @@
     font-size: clamp(18px, 5vmin, 28px);
   }
 
-  /* Keyboard notice */
   #keyboard-notice { background: #8fa8d9; text-align: center; gap: 14px; padding: 16px; }
   .kb-jp { font-size: clamp(22px, 6vh, 40px); font-weight: 800; color: #2b2b3d; }
   .kb-hint { font-size: clamp(15px, 3.5vh, 22px); color: #2b2b3d; }
 
-  /* Mobile title screen */
   @media (max-width: 600px) {
     #menu-overlay { justify-content: flex-start; overflow-y: auto; padding: 12px; }
     #menu-overlay .btn-group { gap: 14px; margin: auto 0; }
@@ -229,7 +218,6 @@
     #menu-overlay .option-group { gap: 10px; padding-left: 4px; }
   }
 
-  /* Fullscreen prompt & landscape */
   #fs-prompt { position: fixed; top: 6px; left: 50%; transform: translateX(-50%); z-index: 200; padding: 8px 16px; font-size: 14px; border-radius: 20px; border: 2px solid #fff; }
   #fs-prompt:disabled { pointer-events: none; }
   #fs-prompt[hidden] { display: none; }
@@ -296,7 +284,6 @@
     html.mobile-device #menu-overlay .option-group { gap: 10px; }
   }
 
-  /* IMPROVED PORTRAIT ROTATE SCREEN */
   @media (orientation: portrait) {
     html.mobile-device #rotate-screen {
       display: flex; position: fixed; inset: 0; z-index: 999; padding: 32px 24px;
@@ -305,23 +292,9 @@
       color: #2b2b3d; text-align: center;
       font-weight: 800;
     }
-    #rotate-screen .rotate-icon {
-      font-size: 96px;
-      animation: turn-phone 2.2s ease-in-out infinite;
-    }
-    #rotate-screen .rotate-title {
-      font-size: 32px;
-      line-height: 1.2;
-    }
-    #rotate-screen .rotate-detail {
-      font-size: 20px;
-      font-weight: 700;
-      line-height: 1.5;
-      max-width: 360px;
-      background: rgba(255,255,255,0.5);
-      padding: 16px 20px;
-      border-radius: 20px;
-    }
+    #rotate-screen .rotate-icon { font-size: 96px; animation: turn-phone 2.2s ease-in-out infinite; }
+    #rotate-screen .rotate-title { font-size: 32px; line-height: 1.2; }
+    #rotate-screen .rotate-detail { font-size: 20px; font-weight: 700; line-height: 1.5; max-width: 360px; background: rgba(255,255,255,0.5); padding: 16px 20px; border-radius: 20px; }
     @keyframes turn-phone { 0%, 20% { transform: rotate(0); } 70%, 100% { transform: rotate(-90deg); } }
   }
 
@@ -526,7 +499,6 @@
   const IMAGE_FOLDER = IS_LOCAL ? "images/" : "images-lowres/";
   const AUDIO_FOLDER = "audio/";
 
-  // Google Apps Script Web App URL (receives scores)
   const SCORE_ENDPOINT = "https://script.google.com/macros/s/AKfycbzWtDozegebGW3oBXb6THubJNLBd9gzciEvyPIupNL0gljC66ywLfRhc6dSz1g1UVvI/exec";
 
   const PALETTE = ["#9ad4c9","#a6416b","#8fa8d9","#d9a441","#e08a7a","#7ec8e3","#c98bd9","#e3b23c","#5fb0a3","#d46b93","#7a9e7e","#e0955c"];
@@ -582,6 +554,12 @@
   let speakCurrentPitchMidi = null, speakLastPitchTime = 0;
   let speakTimeout = null;
 
+  /* Score logging state */
+  let sessionStartTime = 0;
+  let correctWordsList = [];   // words the student got right
+  let wrongWordsList = [];     // "correct→chosen" pairs
+  let modeScoreSent = false;
+
   /* DOM refs */
   const $ = id => document.getElementById(id);
   const scoreEl = $("score"), timerEl = $("timer-display"), wordEl = $("word"), boardEl = $("board");
@@ -612,22 +590,56 @@
     return name;
   }
 
-  function sendScoreToSheet(mode, scoreVal, correctVal, incorrectVal, accuracyVal) {
-    if (!SCORE_ENDPOINT) return;
-    const payload = {
+  function buildScorePayload(mode, partial) {
+    const elapsedSec = sessionStartTime ? (Date.now() - sessionStartTime) / 1000 : 0;
+    const elapsedMin = elapsedSec > 0 ? elapsedSec / 60 : 0;
+    const wpm = elapsedMin > 0 && totalAttempts > 0 ? +(totalAttempts / elapsedMin).toFixed(1) : 0;
+    const avgSec = totalAttempts > 0 ? +(totalResponseTime / totalAttempts).toFixed(2) : 0;
+    const acc = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
+
+    return {
       name: getStudentName(),
-      mode: mode,
-      score: scoreVal,
-      correct: correctVal,
-      incorrect: incorrectVal,
-      accuracy: accuracyVal
+      mode: partial ? (mode + " (partial)") : mode,
+      score: score,
+      correct: correctCount,
+      incorrect: incorrectCount,
+      accuracy: acc,
+      wpm: wpm,
+      avgSec: avgSec,
+      correctWords: correctWordsList.join(","),
+      wrongWords: wrongWordsList.join(",")
     };
+  }
+
+  function sendScoreToSheet(mode, partial) {
+    if (!SCORE_ENDPOINT) return;
+    const payload = buildScorePayload(mode, partial);
     fetch(SCORE_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
       body: JSON.stringify(payload)
     }).catch(err => console.warn("Score send failed:", err));
   }
+
+  function sendPartialScoreIfNeeded() {
+    if (gameMode === "menu" || modeScoreSent) return;
+    const hasData = correctCount > 0 || incorrectCount > 0;
+    if (!hasData) return;
+    sendScoreToSheet(gameMode, true);
+    modeScoreSent = true;
+  }
+
+  // Sends a row if the student closes the tab mid-game
+  window.addEventListener("beforeunload", () => {
+    if (gameMode === "menu" || modeScoreSent) return;
+    const hasData = correctCount > 0 || incorrectCount > 0;
+    if (!hasData) return;
+    const payload = buildScorePayload(gameMode, true);
+    payload.mode = gameMode + " (closed)";
+    if (navigator.sendBeacon) {
+      navigator.sendBeacon(SCORE_ENDPOINT, JSON.stringify(payload));
+    }
+  });
 
   /* =========================================================
      AUDIO / SOUND EFFECTS
@@ -853,7 +865,7 @@
   updateFsPrompt();
 
   /* =========================================================
-     MICROPHONE PERMISSION PANEL (kept for future speaking mode)
+     MICROPHONE PERMISSION PANEL
   ========================================================= */
   function showMicPanel(state) {
     const messages = {
@@ -909,6 +921,8 @@
   document.querySelectorAll("[data-reading-minutes]").forEach(el => el.addEventListener("click", e => { e.stopPropagation(); selectedReadingMinutes = parseInt(el.dataset.readingMinutes, 10); initOptionSelections(); }));
 
   function showMenu() {
+    sendPartialScoreIfNeeded();
+    modeScoreSent = false;
     gameMode = "menu";
     resetSession();
     stopAudio();
@@ -926,8 +940,13 @@
   }
 
   function startGameMode(mode, size = null) {
+    sendPartialScoreIfNeeded();
+    modeScoreSent = false;
     resetSession();
     lastMode = mode; gameMode = mode;
+    sessionStartTime = Date.now();
+    correctWordsList = [];
+    wrongWordsList = [];
     menuOverlay.classList.add("hidden");
     score = 0; correctCount = 0; incorrectCount = 0; totalAttempts = 0; totalResponseTime = 0;
     scoreEl.textContent = "⭐ 0";
@@ -1182,12 +1201,14 @@
     if (tqLocked) return;
     if (word === tqTarget.word) {
       tqLocked = true; correctCount++; totalAttempts++; playCorrectSound();
+      correctWordsList.push(word);
       if (tqProgress[word] < 2) { tqProgress[word]++; updateQuizPercentage(); }
       div.classList.add("correct");
       sessionTimeout(() => div.classList.remove("correct"), 400);
       sessionTimeout(() => pickNextTrainingQuizTarget(), 800);
     } else {
       incorrectCount++; totalAttempts++; playWrongSound();
+      wrongWordsList.push(tqTarget.word + "→" + word);
       if (tqProgress[word] < 2) { tqProgress[word] = Math.max(0, tqProgress[word] - 1); updateQuizPercentage(); }
       div.classList.add("wrong"); playWordAudio(word);
       sessionTimeout(() => { div.classList.remove("wrong"); playWordAudio(tqTarget.word); }, 1000);
@@ -1370,6 +1391,7 @@
       writeCompleted = true;
       writeLocked = true;
       correctCount++; totalAttempts++; score++;
+      correctWordsList.push(writeTargetWord);
       scoreEl.textContent = "⭐ " + score;
       playCorrectSound();
       writeFeedbackEl.textContent = "Great tracing! ✨";
@@ -1565,12 +1587,14 @@
     const ok = normalizeAnswer(typeInput.value) === normalizeAnswer(currentItem.word);
     if (ok) {
       typeLocked = true; typeInput.disabled = true; correctCount++; totalAttempts++; playCorrectSound();
+      correctWordsList.push(currentItem.word);
       const pts = calculateTypePoints((Date.now() - typeWordStartTime) / 1000, typeHintsUsed);
       typePoints += pts; score = typePoints; scoreEl.textContent = "⭐ " + score;
       typeFeedback.textContent = `Correct! +${pts} pts`; typeFeedback.className = "feedback-correct";
       setTimeout(() => { typeIndex++; loadTypeCard(); }, 1500);
     } else {
       incorrectCount++; totalAttempts++; playWrongSound();
+      wrongWordsList.push(currentItem.word + "→" + typeInput.value);
       typeFeedback.textContent = `Correct answer: ${currentItem.display}`; typeFeedback.className = "feedback-wrong";
       score = Math.max(0, score - 1); scoreEl.textContent = "⭐ " + score;
       playWordAudio(currentItem.word);
@@ -1636,11 +1660,13 @@
     totalAttempts++; totalResponseTime += (Date.now() - roundStartTime) / 1000;
     if (isCorrect) {
       roundLocked = true; correctCount++; playCorrectSound();
+      correctWordsList.push(currentAnswer.word);
       if (!readingAudioUsed) { score++; scoreEl.textContent = "⭐ " + score; }
       quadEl.classList.add("correct"); quadEl.querySelector(".flash").className = "flash correct"; spawnBubbles(quadEl);
       setTimeout(() => newReadingRound(), 600);
     } else {
       incorrectCount++; score = Math.max(0, score - 1); scoreEl.textContent = "⭐ " + score; playWrongSound();
+      wrongWordsList.push(currentAnswer.word + "→" + selectedWord);
       quadEl.classList.add("wrong"); quadEl.querySelector(".flash").className = "flash wrong";
       if (!quizMistakes.some(m => m.word === currentAnswer.word)) quizMistakes.push(currentAnswer);
       const sel = availableVocab.find(v => v.word === selectedWord);
@@ -1690,6 +1716,7 @@
     totalAttempts++; totalResponseTime += (Date.now() - roundStartTime) / 1000;
     if (isCorrect) {
       roundLocked = true; correctCount++; score++; playCorrectSound();
+      correctWordsList.push(currentAnswer.word);
       scoreEl.textContent = "⭐ " + score;
       quadEl.classList.add("correct"); quadEl.querySelector(".flash").className = "flash correct"; spawnBubbles(quadEl);
       if (isReviewing) quizReviewQueue = quizReviewQueue.filter(it => it.word !== selectedWord);
@@ -1697,6 +1724,7 @@
       setTimeout(() => { if (isReviewing && quizReviewQueue.length === 0) startFollowUp(); else newRound(); }, 600);
     } else {
       incorrectCount++; score = Math.max(0, score - 1); scoreEl.textContent = "⭐ " + score; playWrongSound();
+      wrongWordsList.push(currentAnswer.word + "→" + selectedWord);
       quadEl.classList.add("wrong"); quadEl.querySelector(".flash").className = "flash wrong";
       if (!quizMistakes.some(m => m.word === currentAnswer.word)) quizMistakes.push(currentAnswer);
       const sel = availableVocab.find(v => v.word === selectedWord);
@@ -1760,13 +1788,17 @@
      RESULTS
   ========================================================= */
   function showResults(title) {
-    const acc = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
-    sendScoreToSheet(gameMode || "menu", score, correctCount, incorrectCount, acc);
+    modeScoreSent = true;
+    sendScoreToSheet(gameMode || "menu", false);
 
     resultsOverlay.classList.remove("hidden");
     const avg = totalAttempts > 0 ? (totalResponseTime / totalAttempts).toFixed(2) : 0;
+    const acc = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
+    const elapsedSec = sessionStartTime ? (Date.now() - sessionStartTime) / 1000 : 0;
+    const elapsedMin = elapsedSec > 0 ? elapsedSec / 60 : 0;
+    const wpm = elapsedMin > 0 && totalAttempts > 0 ? +(totalAttempts / elapsedMin).toFixed(1) : 0;
     $("results-hero").innerHTML = `<div class="results-title">${title}</div><div class="results-score">${score}</div>`;
-    resultsStats.innerHTML = `<div>Correct: <b>${correctCount}</b></div><div>Incorrect: <b>${incorrectCount}</b></div><div>Attempted: <b>${totalAttempts}</b></div><div>Accuracy: <b>${acc}%</b></div>${gameMode === "quiz" || gameMode === "reading" ? `<div>Avg: <b>${avg}s</b></div>` : ""}`;
+    resultsStats.innerHTML = `<div>Correct: <b>${correctCount}</b></div><div>Incorrect: <b>${incorrectCount}</b></div><div>Attempted: <b>${totalAttempts}</b></div><div>Accuracy: <b>${acc}%</b></div><div>WPM: <b>${wpm}</b></div>${gameMode === "quiz" || gameMode === "reading" ? `<div>Avg: <b>${avg}s</b></div>` : ""}`;
   }
 
   /* =========================================================
