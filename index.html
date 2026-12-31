@@ -317,6 +317,14 @@
   #menu-overlay { justify-content: flex-start; overflow-y: auto; }
   #menu-overlay > :first-child { margin-top: auto; }
   #menu-overlay > :last-child { margin-bottom: auto; }
+
+  #profile-btn {
+    pointer-events: auto; background: rgba(255,255,255,0.85); border: 3px solid #2b2b3d;
+    border-radius: 50%; width: 48px; height: 48px; font-size: 24px; padding: 0;
+    box-shadow: 0 4px 0 rgba(0,0,0,0.2); cursor: pointer; flex-shrink: 0; color: #2b2b3d;
+  }
+  #profile-btn:active { transform: translateY(4px); box-shadow: 0 0 0 rgba(0,0,0,0.2); }
+  #name-input { padding: 18px 20px; font-size: 24px; font-weight: 800; border-radius: 16px; border: 4px solid #2b2b3d; font-family: inherit; text-align: center; background: #fff; color: #2b2b3d; outline: none; width: 100%; }
 </style>
 </head>
 <body>
@@ -324,6 +332,7 @@
   <div id="hud">
     <div id="score">⭐ 0</div>
     <div id="timer-display">⏱️ 3:00</div>
+    <button id="profile-btn" aria-label="Change name" title="Change name">👤</button>
   </div>
 
   <div id="menu-overlay" class="overlay">
@@ -361,6 +370,16 @@
           <div class="num-circle" data-reading-minutes="5">5</div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <div id="name-overlay" class="overlay hidden">
+    <div class="menu-title" style="font-size: clamp(26px, 5vw, 44px); margin-bottom: 24px;">What's your name?</div>
+    <div class="btn-group" style="max-width: 420px;">
+      <input id="name-input" type="text" placeholder="Type your name…" autocomplete="off"
+             autocapitalize="words" spellcheck="false">
+      <button class="btn-small" id="btn-name-save" style="width: 100%;">Start ▶</button>
+      <button class="btn-small" id="btn-name-cancel" style="width: 100%; background: #7a9e7e;">Cancel</button>
     </div>
   </div>
 
@@ -580,14 +599,49 @@
   /* =========================================================
      SCORE LOGGING TO GOOGLE SHEETS
   ========================================================= */
-  function getStudentName() {
-    let name = localStorage.getItem("student_name");
-    if (!name) {
-      name = (prompt("What's your name?") || "").trim();
-      if (!name) name = "Student";
+  function getSavedName() {
+    return (localStorage.getItem("student_name") || "").trim();
+  }
+
+  function showNameOverlay(onDone, allowCancel) {
+    const overlay = $("name-overlay");
+    const input = $("name-input");
+    const saveBtn = $("btn-name-save");
+    const cancelBtn = $("btn-name-cancel");
+    input.value = getSavedName();
+    cancelBtn.style.display = allowCancel ? "" : "none";
+    overlay.classList.remove("hidden");
+    setTimeout(() => input.focus(), 50);
+
+    const cleanup = () => {
+      overlay.classList.add("hidden");
+      saveBtn.removeEventListener("click", onSave);
+      cancelBtn.removeEventListener("click", onCancel);
+      input.removeEventListener("keydown", onKey);
+    };
+    const onSave = () => {
+      const name = input.value.trim();
+      if (!name) { input.focus(); input.style.borderColor = "#e05a5a"; setTimeout(() => input.style.borderColor = "#2b2b3d", 600); return; }
       localStorage.setItem("student_name", name);
-    }
-    return name;
+      cleanup();
+      updateProfileBtn();
+      onDone(name);
+    };
+    const onCancel = () => { cleanup(); if (allowCancel) onDone(null); };
+    const onKey = e => { if (e.key === "Enter") { e.preventDefault(); onSave(); } };
+    saveBtn.addEventListener("click", onSave);
+    cancelBtn.addEventListener("click", onCancel);
+    input.addEventListener("keydown", onKey);
+  }
+
+  function ensureStudentName(callback) {
+    const saved = getSavedName();
+    if (saved) { callback(saved); return; }
+    showNameOverlay(name => callback(name), false);
+  }
+
+  function updateProfileBtn() {
+    $("profile-btn").style.display = getSavedName() ? "" : "none";
   }
 
   function buildScorePayload(mode, partial) {
@@ -598,7 +652,7 @@
     const acc = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
 
     return {
-      name: getStudentName(),
+      name: getSavedName(),
       mode: partial ? (mode + " (partial)") : mode,
       score: score,
       correct: correctCount,
@@ -937,9 +991,14 @@
     timerEl.style.display = "none";
     scoreEl.style.display = "block";
     initOptionSelections();
+    updateProfileBtn();
   }
 
   function startGameMode(mode, size = null) {
+    ensureStudentName(() => _startGameModeNow(mode, size));
+  }
+
+  function _startGameModeNow(mode, size = null) {
     sendPartialScoreIfNeeded();
     modeScoreSent = false;
     resetSession();
@@ -1812,6 +1871,7 @@
   $("btn-reading").addEventListener("click", () => startGameMode("reading"));
   $("btn-results-again").addEventListener("click", () => { if (gameMode === "menu") startGameMode(lastMode || "quiz"); else startGameMode(gameMode, trainingSize); });
   $("btn-results-menu").addEventListener("click", showMenu);
+  $("profile-btn").addEventListener("click", () => { showNameOverlay(() => {}, true); });
 
   quadEls.forEach(q => q.addEventListener("click", () => {
     const w = q.dataset.word;
