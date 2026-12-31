@@ -296,10 +296,33 @@
     html.mobile-device #menu-overlay .option-group { gap: 10px; }
   }
 
+  /* IMPROVED PORTRAIT ROTATE SCREEN */
   @media (orientation: portrait) {
-    html.mobile-device #rotate-screen { display: flex; position: fixed; inset: 0; z-index: 300; padding: 24px; flex-direction: column; align-items: center; justify-content: center; gap: 20px; background: #8fa8d9; color: #2b2b3d; text-align: center; font-size: 26px; font-weight: 800; }
-    #rotate-screen span { font-size: 90px; animation: turn-phone 2s ease-in-out infinite; }
-    @keyframes turn-phone { 0%,20%{transform:rotate(0)} 70%,100%{transform:rotate(-90deg)} }
+    html.mobile-device #rotate-screen {
+      display: flex; position: fixed; inset: 0; z-index: 999; padding: 32px 24px;
+      flex-direction: column; align-items: center; justify-content: center; gap: 24px;
+      background: linear-gradient(160deg, #8fa8d9, #9ad4c9);
+      color: #2b2b3d; text-align: center;
+      font-weight: 800;
+    }
+    #rotate-screen .rotate-icon {
+      font-size: 96px;
+      animation: turn-phone 2.2s ease-in-out infinite;
+    }
+    #rotate-screen .rotate-title {
+      font-size: 32px;
+      line-height: 1.2;
+    }
+    #rotate-screen .rotate-detail {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.5;
+      max-width: 360px;
+      background: rgba(255,255,255,0.5);
+      padding: 16px 20px;
+      border-radius: 20px;
+    }
+    @keyframes turn-phone { 0%, 20% { transform: rotate(0); } 70%, 100% { transform: rotate(-90deg); } }
   }
 
   #training-quiz-percentage { top: 8px; right: 10px; font-size: 22px; padding: 1px 10px; border-radius: 14px; background: rgba(255,255,255,0.72); -webkit-text-stroke: 0; text-shadow: none; pointer-events: none; }
@@ -484,7 +507,12 @@
     </div>
   </div>
 
-  <div id="rotate-screen"><span>📱</span>Turn your device sideways to play!</div>
+  <div id="rotate-screen">
+    <div class="rotate-icon">📱</div>
+    <div class="rotate-title">Please turn your phone sideways to play</div>
+    <div class="rotate-detail">If this screen doesn’t go away, check that <b>auto-rotate</b> is turned on in your device settings.</div>
+  </div>
+
   <button type="button" id="fs-prompt" hidden>Tap to enter fullscreen</button>
 
 <script>
@@ -494,12 +522,12 @@
   /* =========================================================
      CONSTANTS & STATE
   ========================================================= */
-  // Choose the image folder based on where the game is running:
-  // - Localhost: high-res images/ (with animated GIFs for desktop testing)
-  // - Online (Cloudflare etc.): low-res images-lowres/ (no GIFs, static PNGs)
   const IS_LOCAL = location.hostname === "localhost" || location.hostname === "127.0.0.1";
   const IMAGE_FOLDER = IS_LOCAL ? "images/" : "images-lowres/";
   const AUDIO_FOLDER = "audio/";
+
+  // Google Apps Script Web App URL (receives scores)
+  const SCORE_ENDPOINT = "https://script.google.com/macros/s/AKfycbzWtDozegebGW3oBXb6THubJNLBd9gzciEvyPIupNL0gljC66ywLfRhc6dSz1g1UVvI/exec";
 
   const PALETTE = ["#9ad4c9","#a6416b","#8fa8d9","#d9a441","#e08a7a","#7ec8e3","#c98bd9","#e3b23c","#5fb0a3","#d46b93","#7a9e7e","#e0955c"];
 
@@ -570,6 +598,36 @@
   const speakMicDot = $("speak-mic-dot"), speakMicText = $("speak-mic-text");
   const micPanel = $("mic-panel"), micAllowBtn = $("btn-mic-allow");
   const quadEls = Array.from(document.querySelectorAll(".quad"));
+
+  /* =========================================================
+     SCORE LOGGING TO GOOGLE SHEETS
+  ========================================================= */
+  function getStudentName() {
+    let name = localStorage.getItem("student_name");
+    if (!name) {
+      name = (prompt("What's your name?") || "").trim();
+      if (!name) name = "Student";
+      localStorage.setItem("student_name", name);
+    }
+    return name;
+  }
+
+  function sendScoreToSheet(mode, scoreVal, correctVal, incorrectVal, accuracyVal) {
+    if (!SCORE_ENDPOINT) return;
+    const payload = {
+      name: getStudentName(),
+      mode: mode,
+      score: scoreVal,
+      correct: correctVal,
+      incorrect: incorrectVal,
+      accuracy: accuracyVal
+    };
+    fetch(SCORE_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    }).catch(err => console.warn("Score send failed:", err));
+  }
 
   /* =========================================================
      AUDIO / SOUND EFFECTS
@@ -1702,9 +1760,11 @@
      RESULTS
   ========================================================= */
   function showResults(title) {
+    const acc = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
+    sendScoreToSheet(gameMode || "menu", score, correctCount, incorrectCount, acc);
+
     resultsOverlay.classList.remove("hidden");
     const avg = totalAttempts > 0 ? (totalResponseTime / totalAttempts).toFixed(2) : 0;
-    const acc = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
     $("results-hero").innerHTML = `<div class="results-title">${title}</div><div class="results-score">${score}</div>`;
     resultsStats.innerHTML = `<div>Correct: <b>${correctCount}</b></div><div>Incorrect: <b>${incorrectCount}</b></div><div>Attempted: <b>${totalAttempts}</b></div><div>Accuracy: <b>${acc}%</b></div>${gameMode === "quiz" || gameMode === "reading" ? `<div>Avg: <b>${avg}s</b></div>` : ""}`;
   }
