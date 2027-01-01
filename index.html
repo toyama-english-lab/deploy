@@ -579,6 +579,10 @@
   let wrongWordsList = [];     // "correct→chosen" pairs
   let modeScoreSent = false;
 
+  /* Attempt logging state */
+  let sessionId = "";
+  let answerLog = [];
+
   /* DOM refs */
   const $ = id => document.getElementById(id);
   const scoreEl = $("score"), timerEl = $("timer-display"), wordEl = $("word"), boardEl = $("board");
@@ -644,13 +648,32 @@
     $("profile-btn").style.display = getSavedName() ? "" : "none";
   }
 
-  function buildScorePayload(mode, partial) {
+  function newSessionId() {
+    return "S-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8);
+  }
+
+  function logAttempt(targetWord, correctAnswer, selectedAnswer) {
+    if (!currentAnswer) return;
+    answerLog.push({
+      name: getSavedName(),
+      sessionId: sessionId,
+      timestamp: Date.now(),
+      targetWord: targetWord,
+      correctAnswer: correctAnswer,
+      selectedAnswer: selectedAnswer,
+      correct: selectedAnswer === correctAnswer,
+      responseMs: Math.max(0, Date.now() - roundStartTime),
+      optionCount: activeSlotCount,
+      mode: gameMode
+    });
+  }
+
+  function buildSummary(mode, partial) {
     const elapsedSec = sessionStartTime ? (Date.now() - sessionStartTime) / 1000 : 0;
     const elapsedMin = elapsedSec > 0 ? elapsedSec / 60 : 0;
     const wpm = elapsedMin > 0 && totalAttempts > 0 ? +(totalAttempts / elapsedMin).toFixed(1) : 0;
     const avgSec = totalAttempts > 0 ? +(totalResponseTime / totalAttempts).toFixed(2) : 0;
     const acc = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
-
     return {
       name: getSavedName(),
       mode: partial ? (mode + " (partial)") : mode,
@@ -665,9 +688,17 @@
     };
   }
 
-  function sendScoreToSheet(mode, partial) {
+  function buildSessionPayload(mode, partial) {
+    return {
+      type: "session",
+      summary: buildSummary(mode, partial),
+      attempts: answerLog
+    };
+  }
+
+  function sendSessionToSheet(mode, partial) {
     if (!SCORE_ENDPOINT) return;
-    const payload = buildScorePayload(mode, partial);
+    const payload = buildSessionPayload(mode, partial);
     fetch(SCORE_ENDPOINT, {
       method: "POST",
       headers: { "Content-Type": "text/plain;charset=utf-8" },
@@ -677,19 +708,19 @@
 
   function sendPartialScoreIfNeeded() {
     if (gameMode === "menu" || modeScoreSent) return;
-    const hasData = correctCount > 0 || incorrectCount > 0;
+    const hasData = correctCount > 0 || incorrectCount > 0 || answerLog.length > 0;
     if (!hasData) return;
-    sendScoreToSheet(gameMode, true);
+    sendSessionToSheet(gameMode, true);
     modeScoreSent = true;
   }
 
   // Sends a row if the student closes the tab mid-game
   window.addEventListener("beforeunload", () => {
     if (gameMode === "menu" || modeScoreSent) return;
-    const hasData = correctCount > 0 || incorrectCount > 0;
+    const hasData = correctCount > 0 || incorrectCount > 0 || answerLog.length > 0;
     if (!hasData) return;
-    const payload = buildScorePayload(gameMode, true);
-    payload.mode = gameMode + " (closed)";
+    const payload = buildSessionPayload(gameMode, true);
+    payload.summary.mode = gameMode + " (closed)";
     if (navigator.sendBeacon) {
       navigator.sendBeacon(SCORE_ENDPOINT, JSON.stringify(payload));
     }
@@ -814,14 +845,14 @@
   /* =========================================================
      SESSION CLEAN-UP
   ========================================================= */
-  let lastMode = null, sessionId = 0;
+  let lastMode = null, sessionCounter = 0;
   const sessionTimers = new Set();
   function sessionTimeout(fn, ms) {
     const id = setTimeout(() => { sessionTimers.delete(id); fn(); }, ms);
     sessionTimers.add(id); return id;
   }
   function stopSession() {
-    sessionId++;
+    sessionCounter++;
     sessionTimers.forEach(clearTimeout); sessionTimers.clear();
     clearInterval(timerInterval); clearInterval(typeTimerInterval); clearInterval(speakTimerInterval);
     stopPitchDetection();
@@ -940,23 +971,23 @@
   async function openSpeakMode() {
     scoreEl.style.display = "none";
     if (!canUseMic()) return showMicPanel("unsupported");
-    const session = sessionId;
+    const session = sessionCounter;
     let state = "prompt";
     try { state = (await navigator.permissions.query({ name: "microphone" })).state; } catch (e) {}
-    if (session !== sessionId) return;
+    if (session !== sessionCounter) return;
     if (state === "granted") startSpeakMode();
     else showMicPanel(state === "denied" ? "denied" : "ask");
   }
   micAllowBtn.addEventListener("click", async () => {
-    const session = sessionId; micAllowBtn.disabled = true;
+    const session = sessionCounter; micAllowBtn.disabled = true;
     try {
       const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
       stream.getTracks().forEach(t => t.stop());
-      if (session !== sessionId) return;
+      if (session !== sessionCounter) return;
       micPanel.classList.add("hidden");
       startSpeakMode();
     } catch (e) {
-      if (session !== sessionId) return;
+      if (session !== sessionCounter) return;
       showMicPanel(e.name === "NotAllowedError" || e.name === "SecurityError" ? "denied" : "missing");
     }
   });
@@ -1004,6 +1035,8 @@
     resetSession();
     lastMode = mode; gameMode = mode;
     sessionStartTime = Date.now();
+    sessionId = newSessionId();
+    answerLog = [];
     correctWordsList = [];
     wrongWordsList = [];
     menuOverlay.classList.add("hidden");
@@ -1190,10 +1223,10 @@
     clearInterval(speakTimerInterval);
     stopPitchDetection();
     stopAudio();
-    gameMode = "menu";
     speakUi.style.display = "none";
     timerEl.style.display = "none";
     showResults("Singing Complete!");
+    gameMode = "menu";
   }
 
   /* =========================================================
@@ -1681,9 +1714,10 @@
     timerEl.style.color = timeLeft <= 10 ? "#e08a7a" : "#d46b93";
   }
   function endReadingMode() {
-    clearInterval(timerInterval); stopAudio(); gameMode = "menu";
+    clearInterval(timerInterval); stopAudio();
     boardEl.classList.add("hidden-board"); wordEl.classList.add("hidden-word"); wordEl.classList.remove("reading-word");
     timerEl.style.display = "none"; showResults("Reading Time's Up!");
+    gameMode = "menu";
   }
   function newReadingRound() {
     roundLocked = false;
@@ -1772,6 +1806,7 @@
   function handleQuadClick(quadEl) {
     if (roundLocked || quadEl.classList.contains("hidden-slot")) return;
     const selectedWord = quadEl.dataset.word, isCorrect = selectedWord === currentAnswer.word;
+    logAttempt(currentAnswer.word, currentAnswer.word, selectedWord);
     totalAttempts++; totalResponseTime += (Date.now() - roundStartTime) / 1000;
     if (isCorrect) {
       roundLocked = true; correctCount++; score++; playCorrectSound();
@@ -1838,9 +1873,10 @@
     timerEl.style.color = timeLeft <= 10 ? "#e08a7a" : "#d46b93";
   }
   function endQuizMode() {
-    clearInterval(timerInterval); stopAudio(); gameMode = "menu";
+    clearInterval(timerInterval); stopAudio();
     boardEl.classList.add("hidden-board"); wordEl.classList.add("hidden-word"); wordEl.classList.remove("reading-word");
     timerEl.style.display = "none"; showResults("Time's Up!");
+    gameMode = "menu";
   }
 
   /* =========================================================
@@ -1848,7 +1884,8 @@
   ========================================================= */
   function showResults(title) {
     modeScoreSent = true;
-    sendScoreToSheet(gameMode || "menu", false);
+    const modeForLog = gameMode === "menu" ? (lastMode || "menu") : gameMode;
+    sendSessionToSheet(modeForLog, false);
 
     resultsOverlay.classList.remove("hidden");
     const avg = totalAttempts > 0 ? (totalResponseTime / totalAttempts).toFixed(2) : 0;
@@ -1857,7 +1894,7 @@
     const elapsedMin = elapsedSec > 0 ? elapsedSec / 60 : 0;
     const wpm = elapsedMin > 0 && totalAttempts > 0 ? +(totalAttempts / elapsedMin).toFixed(1) : 0;
     $("results-hero").innerHTML = `<div class="results-title">${title}</div><div class="results-score">${score}</div>`;
-    resultsStats.innerHTML = `<div>Correct: <b>${correctCount}</b></div><div>Incorrect: <b>${incorrectCount}</b></div><div>Attempted: <b>${totalAttempts}</b></div><div>Accuracy: <b>${acc}%</b></div><div>WPM: <b>${wpm}</b></div>${gameMode === "quiz" || gameMode === "reading" ? `<div>Avg: <b>${avg}s</b></div>` : ""}`;
+    resultsStats.innerHTML = `<div>Correct: <b>${correctCount}</b></div><div>Incorrect: <b>${incorrectCount}</b></div><div>Attempted: <b>${totalAttempts}</b></div><div>Accuracy: <b>${acc}%</b></div><div>WPM: <b>${wpm}</b></div>${modeForLog === "quiz" || modeForLog === "reading" ? `<div>Avg: <b>${avg}s</b></div>` : ""}`;
   }
 
   /* =========================================================
