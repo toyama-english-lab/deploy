@@ -377,7 +377,8 @@
     <div class="menu-title" style="font-size: clamp(26px, 5vw, 44px); margin-bottom: 24px;">What's your name?</div>
     <div class="btn-group" style="max-width: 420px;">
       <input id="name-input" type="text" placeholder="Type your name…" autocomplete="off"
-             autocapitalize="words" spellcheck="false">
+             autocapitalize="words" spellcheck="false" list="name-roster-dl">
+      <datalist id="name-roster-dl"></datalist>
       <button class="btn-small" id="btn-name-save" style="width: 100%;">Start ▶</button>
       <button class="btn-small" id="btn-name-cancel" style="width: 100%; background: #7a9e7e;">Cancel</button>
     </div>
@@ -606,47 +607,72 @@
   function getSavedName() {
     return (localStorage.getItem("student_name") || "").trim();
   }
+  function getSavedId() {
+    return (localStorage.getItem("student_id") || "").trim();
+  }
+
+  let rosterCache = null;
+  function fetchRoster() {
+    if (rosterCache) return Promise.resolve(rosterCache);
+    return fetch(SCORE_ENDPOINT + "?action=roster")
+      .then(r => r.json())
+      .then(list => { rosterCache = Array.isArray(list) ? list : []; return rosterCache; })
+      .catch(() => { rosterCache = []; return rosterCache; });
+  }
 
   function showNameOverlay(onDone, allowCancel) {
-    const overlay = $("name-overlay");
-    const input = $("name-input");
-    const saveBtn = $("btn-name-save");
-    const cancelBtn = $("btn-name-cancel");
-    input.value = getSavedName();
-    cancelBtn.style.display = allowCancel ? "" : "none";
-    overlay.classList.remove("hidden");
-    setTimeout(() => input.focus(), 50);
+    fetchRoster().then(list => {
+      const overlay = $("name-overlay");
+      const input = $("name-input");
+      const saveBtn = $("btn-name-save");
+      const cancelBtn = $("btn-name-cancel");
+      const dl = $("name-roster-dl");
+      dl.innerHTML = list.map(s => `<option value="${escapeAttr(s.name)}"></option>`).join("");
+      input.value = getSavedName();
+      cancelBtn.style.display = allowCancel ? "" : "none";
+      overlay.classList.remove("hidden");
+      setTimeout(() => input.focus(), 50);
 
-    const cleanup = () => {
-      overlay.classList.add("hidden");
-      saveBtn.removeEventListener("click", onSave);
-      cancelBtn.removeEventListener("click", onCancel);
-      input.removeEventListener("keydown", onKey);
-    };
-    const onSave = () => {
-      const name = input.value.trim();
-      if (!name) { input.focus(); input.style.borderColor = "#e05a5a"; setTimeout(() => input.style.borderColor = "#2b2b3d", 600); return; }
-      localStorage.setItem("student_name", name);
-      cleanup();
-      updateProfileBtn();
-      onDone(name);
-    };
-    const onCancel = () => { cleanup(); if (allowCancel) onDone(null); };
-    const onKey = e => { if (e.key === "Enter") { e.preventDefault(); onSave(); } };
-    saveBtn.addEventListener("click", onSave);
-    cancelBtn.addEventListener("click", onCancel);
-    input.addEventListener("keydown", onKey);
+      const cleanup = () => {
+        overlay.classList.add("hidden");
+        saveBtn.removeEventListener("click", onSave);
+        cancelBtn.removeEventListener("click", onCancel);
+        input.removeEventListener("keydown", onKey);
+      };
+      const onSave = () => {
+        const typed = input.value.trim();
+        if (!typed) { input.focus(); input.style.borderColor = "#e05a5a"; setTimeout(() => input.style.borderColor = "#2b2b3d", 600); return; }
+        const match = list.find(s => s.name.toLowerCase() === typed.toLowerCase());
+        if (!match) {
+          input.focus(); input.style.borderColor = "#e05a5a"; setTimeout(() => input.style.borderColor = "#2b2b3d", 600);
+          return;
+        }
+        localStorage.setItem("student_name", match.name);
+        localStorage.setItem("student_id", match.id);
+        cleanup();
+        updateProfileBtn();
+        onDone(match.name);
+      };
+      const onCancel = () => { cleanup(); if (allowCancel) onDone(null); };
+      const onKey = e => { if (e.key === "Enter") { e.preventDefault(); onSave(); } };
+      saveBtn.addEventListener("click", onSave);
+      cancelBtn.addEventListener("click", onCancel);
+      input.addEventListener("keydown", onKey);
+    });
   }
 
   function ensureStudentName(callback) {
-    const saved = getSavedName();
-    if (saved) { callback(saved); return; }
+    const savedName = getSavedName();
+    const savedId = getSavedId();
+    if (savedName && savedId) { callback(savedName); return; }
     showNameOverlay(name => callback(name), false);
   }
 
   function updateProfileBtn() {
-    $("profile-btn").style.display = getSavedName() ? "" : "none";
+    $("profile-btn").style.display = (getSavedName() && getSavedId()) ? "" : "none";
   }
+
+  function escapeAttr(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
 
   function newSessionId() {
     return "S-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8);
@@ -664,7 +690,9 @@
       correct: selectedAnswer === correctAnswer,
       responseMs: Math.max(0, Date.now() - roundStartTime),
       optionCount: activeSlotCount,
-      mode: gameMode
+      mode: gameMode,
+      roundId: sessionId + "-r" + (answerLog.length + 1),
+      attemptNumber: 1
     });
   }
 
@@ -676,6 +704,8 @@
     const acc = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
     return {
       name: getSavedName(),
+      studentId: getSavedId(),
+      sessionId: sessionId,
       mode: partial ? (mode + " (partial)") : mode,
       score: score,
       correct: correctCount,
@@ -684,7 +714,9 @@
       wpm: wpm,
       avgSec: avgSec,
       correctWords: correctWordsList.join(","),
-      wrongWords: wrongWordsList.join(",")
+      wrongWords: wrongWordsList.join(","),
+      durationSec: Math.round(elapsedSec),
+      attempts: totalAttempts
     };
   }
 
@@ -714,7 +746,6 @@
     modeScoreSent = true;
   }
 
-  // Sends a row if the student closes the tab mid-game
   window.addEventListener("beforeunload", () => {
     if (gameMode === "menu" || modeScoreSent) return;
     const hasData = correctCount > 0 || incorrectCount > 0 || answerLog.length > 0;
