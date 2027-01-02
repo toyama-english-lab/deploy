@@ -216,6 +216,8 @@
     #menu-overlay .btn-group button { text-align: left; font-size: 22px; padding: 16px; }
     #menu-overlay .mode-row > .main-mode-btn { flex: none; width: 100%; min-width: 0; padding: 14px 4px 10px; background: transparent; box-shadow: none; }
     #menu-overlay .option-group { gap: 10px; padding-left: 4px; }
+    #name-overlay { justify-content: flex-start !important; overflow-y: auto; padding-top: 12px !important; }
+    #name-overlay .btn-group { margin: 0; gap: 10px; }
   }
 
   #fs-prompt { position: fixed; top: 6px; left: 50%; transform: translateX(-50%); z-index: 200; padding: 8px 16px; font-size: 14px; border-radius: 20px; border: 2px solid #fff; }
@@ -324,7 +326,7 @@
     box-shadow: 0 4px 0 rgba(0,0,0,0.2); cursor: pointer; flex-shrink: 0; color: #2b2b3d;
   }
   #profile-btn:active { transform: translateY(4px); box-shadow: 0 0 0 rgba(0,0,0,0.2); }
-  #name-input { padding: 18px 20px; font-size: 24px; font-weight: 800; border-radius: 16px; border: 4px solid #2b2b3d; font-family: inherit; text-align: center; background: #fff; color: #2b2b3d; outline: none; width: 100%; }
+  #name-input { padding: 12px 18px; font-size: 24px; font-weight: 800; border-radius: 14px; border: 4px solid #2b2b3d; font-family: inherit; text-align: center; background: #fff; color: #2b2b3d; outline: none; width: 100%; }
 </style>
 </head>
 <body>
@@ -373,10 +375,9 @@
     </div>
   </div>
 
-  <div id="name-overlay" class="overlay hidden">
-    <div class="menu-title" style="font-size: clamp(26px, 5vw, 44px); margin-bottom: 24px;">What's your name?</div>
-    <div class="btn-group" style="max-width: 420px;">
-      <input id="name-input" type="text" placeholder="Type your name…" autocomplete="off"
+  <div id="name-overlay" class="overlay hidden" style="justify-content: flex-start; padding-top: 16px;">
+    <div class="btn-group" style="max-width: 460px; gap: 12px;">
+      <input id="name-input" type="text" placeholder="Name" autocomplete="off"
              autocapitalize="words" spellcheck="false" list="name-roster-dl">
       <datalist id="name-roster-dl"></datalist>
       <button class="btn-small" id="btn-name-save" style="width: 100%;">Start ▶</button>
@@ -503,8 +504,8 @@
 
   <div id="rotate-screen">
     <div class="rotate-icon">📱</div>
-    <div class="rotate-title">Please turn your phone sideways to play</div>
-    <div class="rotate-detail">If this screen doesn’t go away, check that <b>auto-rotate</b> is turned on in your device settings.</div>
+    <div class="rotate-title">スマホを横向きにしてください</div>
+    <div class="rotate-detail">Если экран не исчезает, проверьте, что в настройках устройства включена <b>автоповорот</b>.</div>
   </div>
 
   <button type="button" id="fs-prompt" hidden>Tap to enter fullscreen</button>
