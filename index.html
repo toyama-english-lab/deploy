@@ -380,6 +380,7 @@
              autocapitalize="words" spellcheck="false" list="name-roster-dl">
       <datalist id="name-roster-dl"></datalist>
       <button class="btn-small" id="btn-name-save" style="width: 100%;">Start ▶</button>
+      <button class="btn-small" id="btn-name-guest" style="width: 100%; background: #8fa8d9;">Play as Guest</button>
       <button class="btn-small" id="btn-name-cancel" style="width: 100%; background: #7a9e7e;">Cancel</button>
     </div>
   </div>
@@ -576,8 +577,8 @@
 
   /* Score logging state */
   let sessionStartTime = 0;
-  let correctWordsList = [];   // words the student got right
-  let wrongWordsList = [];     // "correct→chosen" pairs
+  let correctWordsList = [];
+  let wrongWordsList = [];
   let modeScoreSent = false;
 
   /* Attempt logging state */
@@ -610,6 +611,9 @@
   function getSavedId() {
     return (localStorage.getItem("student_id") || "").trim();
   }
+  function isGuest() {
+    return localStorage.getItem("is_guest") === "1";
+  }
 
   let rosterCache = null;
   function fetchRoster() {
@@ -626,10 +630,12 @@
       const input = $("name-input");
       const saveBtn = $("btn-name-save");
       const cancelBtn = $("btn-name-cancel");
+      const guestBtn = $("btn-name-guest");
       const dl = $("name-roster-dl");
       dl.innerHTML = list.map(s => `<option value="${escapeAttr(s.name)}"></option>`).join("");
-      input.value = getSavedName();
+      input.value = isGuest() ? "" : getSavedName();
       cancelBtn.style.display = allowCancel ? "" : "none";
+      guestBtn.style.display = allowCancel ? "none" : "";
       overlay.classList.remove("hidden");
       setTimeout(() => input.focus(), 50);
 
@@ -637,6 +643,7 @@
         overlay.classList.add("hidden");
         saveBtn.removeEventListener("click", onSave);
         cancelBtn.removeEventListener("click", onCancel);
+        guestBtn.removeEventListener("click", onGuest);
         input.removeEventListener("keydown", onKey);
       };
       const onSave = () => {
@@ -649,14 +656,24 @@
         }
         localStorage.setItem("student_name", match.name);
         localStorage.setItem("student_id", match.id);
+        localStorage.removeItem("is_guest");
         cleanup();
         updateProfileBtn();
         onDone(match.name);
+      };
+      const onGuest = () => {
+        localStorage.setItem("student_name", "Guest");
+        localStorage.setItem("student_id", "GUEST");
+        localStorage.setItem("is_guest", "1");
+        cleanup();
+        updateProfileBtn();
+        onDone("Guest");
       };
       const onCancel = () => { cleanup(); if (allowCancel) onDone(null); };
       const onKey = e => { if (e.key === "Enter") { e.preventDefault(); onSave(); } };
       saveBtn.addEventListener("click", onSave);
       cancelBtn.addEventListener("click", onCancel);
+      guestBtn.addEventListener("click", onGuest);
       input.addEventListener("keydown", onKey);
     });
   }
@@ -664,12 +681,14 @@
   function ensureStudentName(callback) {
     const savedName = getSavedName();
     const savedId = getSavedId();
-    if (savedName && savedId) { callback(savedName); return; }
+    if (savedName && savedId && !isGuest()) { callback(savedName); return; }
     showNameOverlay(name => callback(name), false);
   }
 
   function updateProfileBtn() {
-    $("profile-btn").style.display = (getSavedName() && getSavedId()) ? "" : "none";
+    const hasRealId = getSavedName() && getSavedId() && !isGuest();
+    const onMenu = gameMode === "menu";
+    $("profile-btn").style.display = (hasRealId && onMenu) ? "" : "none";
   }
 
   function escapeAttr(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
@@ -1040,6 +1059,7 @@
     sendPartialScoreIfNeeded();
     modeScoreSent = false;
     gameMode = "menu";
+    localStorage.removeItem("is_guest");
     resetSession();
     stopAudio();
     clearInterval(timerInterval); clearInterval(typeTimerInterval); clearInterval(speakTimerInterval);
@@ -1065,6 +1085,7 @@
     modeScoreSent = false;
     resetSession();
     lastMode = mode; gameMode = mode;
+    updateProfileBtn();
     sessionStartTime = Date.now();
     sessionId = newSessionId();
     answerLog = [];
