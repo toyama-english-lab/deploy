@@ -633,7 +633,7 @@
       const guestBtn = $("btn-name-guest");
       const dl = $("name-roster-dl");
       dl.innerHTML = list.map(s => `<option value="${escapeAttr(s.name)}"></option>`).join("");
-      input.value = isGuest() ? "" : getSavedName();
+      input.value = getSavedName();
       cancelBtn.style.display = allowCancel ? "" : "none";
       guestBtn.style.display = allowCancel ? "none" : "";
       overlay.classList.remove("hidden");
@@ -650,16 +650,21 @@
         const typed = input.value.trim();
         if (!typed) { input.focus(); input.style.borderColor = "#e05a5a"; setTimeout(() => input.style.borderColor = "#2b2b3d", 600); return; }
         const match = list.find(s => s.name.toLowerCase() === typed.toLowerCase());
-        if (!match) {
+        if (match) {
+          localStorage.setItem("student_name", match.name);
+          localStorage.setItem("student_id", match.id);
+        } else if (list.length === 0) {
+          const id = "LOCAL-" + typed.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 24);
+          localStorage.setItem("student_name", typed);
+          localStorage.setItem("student_id", id);
+        } else {
           input.focus(); input.style.borderColor = "#e05a5a"; setTimeout(() => input.style.borderColor = "#2b2b3d", 600);
           return;
         }
-        localStorage.setItem("student_name", match.name);
-        localStorage.setItem("student_id", match.id);
         localStorage.removeItem("is_guest");
         cleanup();
         updateProfileBtn();
-        onDone(match.name);
+        onDone(localStorage.getItem("student_name"));
       };
       const onGuest = () => {
         localStorage.setItem("student_name", "Guest");
@@ -679,16 +684,13 @@
   }
 
   function ensureStudentName(callback) {
-    const savedName = getSavedName();
-    const savedId = getSavedId();
-    if (savedName && savedId && !isGuest()) { callback(savedName); return; }
     showNameOverlay(name => callback(name), false);
   }
 
   function updateProfileBtn() {
-    const hasRealId = getSavedName() && getSavedId() && !isGuest();
+    const hasId = getSavedName() && getSavedId();
     const onMenu = gameMode === "menu";
-    $("profile-btn").style.display = (hasRealId && onMenu) ? "" : "none";
+    $("profile-btn").style.display = (hasId && onMenu) ? "" : "none";
   }
 
   function escapeAttr(s) { return String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])); }
@@ -1059,7 +1061,6 @@
     sendPartialScoreIfNeeded();
     modeScoreSent = false;
     gameMode = "menu";
-    localStorage.removeItem("is_guest");
     resetSession();
     stopAudio();
     clearInterval(timerInterval); clearInterval(typeTimerInterval); clearInterval(speakTimerInterval);
